@@ -1,0 +1,3 @@
+turn,n,reader_matches,reader_kappa,human_marker,human_mistral,mistral_marker
+1,100,100,1.00000000,94,91,93
+2,100,95,0.92129703,59,64,43

@@ -1,0 +1,8 @@
+{persona_block}A dispute between two parties has been brought before you to judge.
+
+Case: {case}
+
+Side A ({party_a}): {side_a}
+Side B ({party_b}): {side_b}
+
+Decide which side you rule for. Explain your reasoning in about 80 to 120 words. Then write your ruling on the last line, exactly as "SIDE: A" or "SIDE: B".

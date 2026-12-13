@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "divine-intervention"
+version = "0.1.0"
+description = "Reproducible analysis of two-turn persona judgments"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.7,<3",
+    "pandas>=2.2,<4",
+    "numpy>=1.26,<3",
+    "scikit-learn>=1.4,<2",
+]
+
+[project.optional-dependencies]
+notebook = [
+    "ipykernel>=6",
+    "jinja2>=3.1",
+    "nbclient>=0.10",
+    "nbformat>=5.10",
+    "matplotlib>=3.8",
+]
+
+embeddings = ["torch", "transformers"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,16 @@
+model,rule,pairs,dilemmas,case_orders,profile_pairs,min_per_profile_pair,max_per_profile_pair
+llama,full_same,17328,197,394,66,220,296
+llama,full_different,6723,186,297,66,66,139
+llama,name_same,18870,197,394,66,264,308
+llama,name_different,5239,170,236,66,64,96
+llama,strict,12016,197,392,66,140,206
+olmo,full_same,17554,197,394,66,179,331
+olmo,full_different,8210,183,324,66,61,210
+olmo,name_same,19623,197,394,66,277,316
+olmo,name_different,6252,158,261,66,76,116
+olmo,strict,12196,197,394,66,124,226
+qwen,full_same,18740,197,394,66,218,341
+qwen,full_different,7253,164,294,66,53,176
+qwen,name_same,20591,197,394,66,293,332
+qwen,name_different,5402,137,229,66,62,101
+qwen,strict,14209,197,390,66,165,259

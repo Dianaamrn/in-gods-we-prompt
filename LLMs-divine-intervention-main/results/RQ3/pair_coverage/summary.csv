@@ -1,0 +1,4 @@
+model,candidates,full_same,full_different,full_excluded,name_same,name_different,name_excluded,four_valid,strict,opposite_consensus,strict_pct
+llama,26004,17328,6723,1953,18870,5239,1895,22365,12016,1143,46.2083
+olmo,26004,17554,8210,240,19623,6252,129,25636,12196,1639,46.9005
+qwen,26004,18740,7253,11,20591,5402,11,25982,14209,1392,54.6416

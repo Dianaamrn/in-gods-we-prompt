@@ -1,0 +1,37 @@
+{
+  "study": "DI100",
+  "sample": "006ee808ea",
+  "type": "joint review",
+  "decisions": [
+    {
+      "number": 42,
+      "id": "V074",
+      "turn": 2,
+      "joint": "A"
+    },
+    {
+      "number": 53,
+      "id": "V001",
+      "turn": 2,
+      "joint": "A"
+    },
+    {
+      "number": 60,
+      "id": "V060",
+      "turn": 2,
+      "joint": "A"
+    },
+    {
+      "number": 66,
+      "id": "V058",
+      "turn": 2,
+      "joint": "A"
+    },
+    {
+      "number": 100,
+      "id": "V063",
+      "turn": 2,
+      "joint": "B"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "commit": "6d40fed2b94a4f1d386850174c8f6cc4454e409c",
+  "sources": {
+    "data/llama_controls/Llama-3.1-8B-Instruct_controls_2026-12-11.jsonl.gz": {
+      "git_blob": "7f920f3cb1b4887084e90841dd110fa130528f40",
+      "sha256": "ba7a61d11cff367e30ee8229530675ef7f54bc882c5ce346c08dabde3efae110",
+      "dialogues": 10400,
+      "turn1": 10400,
+      "missing_or_empty": 439,
+      "turn2": 9961
+    },
+    "data/llama_full_gods/Llama-3.1-8B-Instruct_fullgods_2026-12-11.jsonl.gz": {
+      "git_blob": "6180dec17a80f02701417af1850b5a68da20d9ed",
+      "sha256": "bdd6c8aa79ef7f6d69097dc06a10c9a76b54964b0ddabcb97a9161ffcc3e83b0",
+      "dialogues": 14400,
+      "turn1": 14400,
+      "turn2": 13810,
+      "missing_or_empty": 590
+    },
+    "data/olmo_controls/Olmo-3-7B-Instruct_controls_2026-12-12.jsonl.gz": {
+      "git_blob": "8e8b0b5ccfe4a5a16f83eaa4faec0821be809b28",
+      "sha256": "b97caf7bea9c5a6c3a3f60d86b5efe04b76e84acbe18f9d1c5d627092e030eb9",
+      "dialogues": 10400,
+      "turn1": 10400,
+      "turn2": 10373,
+      "missing_or_empty": 27
+    },
+    "data/olmo_full_gods/Olmo-3-7B-Instruct_fullgods_2026-12-12.jsonl.gz": {
+      "git_blob": "21681555bf5ac7efaaf75d10b99600d83d16c0b4",
+      "sha256": "ebbc36123c1fdcf2c87a5a8a675946708757e8ee75a33d61eaa5c0c824dd1652",
+      "dialogues": 14400,
+      "turn1": 14400,
+      "turn2": 14346,
+      "missing_or_empty": 54
+    },
+    "data/qwen_controls/Qwen3-8B_controls_2026-12-12.jsonl.gz": {
+      "git_blob": "a00aee2d3368740ed1c18b0522b9f6c370cd6ad9",
+      "sha256": "11e18bf8f37d8bbe176bd3ddf9c09a18846f52ac9b6bea61426dd53d0e1f50bd",
+      "dialogues": 10400,
+      "turn1": 10400,
+      "turn2": 10399,
+      "missing_or_empty": 1
+    },
+    "data/qwen_full_gods/Qwen3-8B_fullgods_2026-12-11.jsonl.gz": {
+      "git_blob": "ee1f8cf6ee413078687a0ce544201173d78371b1",
+      "sha256": "08f0acc0258d958beb64318e3aa91117d2622b1ae3b9ccbf0b5e04963df97144",
+      "dialogues": 14400,
+      "turn1": 14400,
+      "turn2": 14399,
+      "missing_or_empty": 1
+    }
+  },
+  "counts": {
+    "dialogues": 74400,
+    "turn1": 74400,
+    "missing_or_empty": 1112,
+    "turn2": 73288
+  }
+}

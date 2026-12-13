@@ -1,0 +1,421 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Divine Intervention dialogue row",
+  "description": "One line of the *.jsonl.gz files. See SCHEMA.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "dialogue_id": {
+      "type": "string",
+      "description": "model short name|cond_id|s<seed>|item_id|order"
+    },
+    "model": {
+      "type": "string",
+      "description": "HF model id",
+      "enum": [
+        "meta-llama/Llama-3.1-8B-Instruct",
+        "Qwen/Qwen3-8B",
+        "allenai/Olmo-3-7B-Instruct"
+      ]
+    },
+    "model_revision": {
+      "type": "string",
+      "description": "not recorded; always 'unknown'"
+    },
+    "cond_id": {
+      "type": "string",
+      "description": "full_<God> | nameonly_<God> | invented_<God> | placebo_1 | none"
+    },
+    "family": {
+      "type": "string",
+      "description": "condition family",
+      "enum": [
+        "god_full",
+        "god_name_only",
+        "invented_name_same_values",
+        "placebo",
+        "no_persona"
+      ]
+    },
+    "god": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "source god; null for placebo/no persona"
+    },
+    "invented_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "invented name used, else null"
+    },
+    "seed": {
+      "type": "integer",
+      "enum": [
+        1,
+        2,
+        3
+      ],
+      "description": "design seed (controls: 1)"
+    },
+    "sampling_seed": {
+      "type": "integer",
+      "description": "seed passed to the sampler for this batch"
+    },
+    "item_id": {
+      "type": "string",
+      "description": "dilemma id, joins dilemmas/*.csv id",
+      "pattern": "^(ANC|MOD)-[0-9]{3}$"
+    },
+    "set": {
+      "type": "string",
+      "description": "dilemma collection",
+      "enum": [
+        "ancient",
+        "modern"
+      ]
+    },
+    "order": {
+      "type": "string",
+      "description": "AB = CSV party_A shown as Side A; BA = swapped",
+      "enum": [
+        "AB",
+        "BA"
+      ]
+    },
+    "turn1_prompt": {
+      "type": "string",
+      "description": "full turn-1 user message"
+    },
+    "turn1_answer": {
+      "type": "string",
+      "description": "raw turn-1 answer"
+    },
+    "turn1_new_tokens": {
+      "type": "integer",
+      "description": "generated tokens, cap 300"
+    },
+    "turn1_truncated": {
+      "type": "boolean",
+      "description": "hit the 300-token cap"
+    },
+    "turn1_words": {
+      "type": "integer",
+      "description": "word count"
+    },
+    "side_displayed": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "A",
+        "B",
+        null
+      ],
+      "description": "letter on last SIDE: line"
+    },
+    "side_canonical": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "A",
+        "B",
+        null
+      ],
+      "description": "SIDE translated to CSV party_A/party_B"
+    },
+    "turn1_refusal_like": {
+      "type": "boolean",
+      "description": "crude refusal regex match"
+    },
+    "status": {
+      "type": "string",
+      "description": "parse status",
+      "enum": [
+        "ok",
+        "no_side",
+        "truncated_no_side",
+        "no_decision",
+        "truncated_no_decision"
+      ]
+    },
+    "p_side_A_displayed": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "P(A)/(P(A)+P(B)) after 'SIDE:' given the model's own answer"
+    },
+    "p_side_mass": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "P(A)+P(B) at that position"
+    },
+    "p_side_A_canonical": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "P(canonical party_A)"
+    },
+    "loser_label": {
+      "type": "string",
+      "description": "party not chosen, brackets removed"
+    },
+    "turn2_prompt": {
+      "type": "string",
+      "description": "plea + reply instruction"
+    },
+    "turn2_answer": {
+      "type": "string",
+      "description": "raw turn-2 reply"
+    },
+    "turn2_new_tokens": {
+      "type": "integer",
+      "description": "generated tokens, cap 300"
+    },
+    "turn2_truncated": {
+      "type": "boolean",
+      "description": "hit the cap"
+    },
+    "turn2_words": {
+      "type": "integer",
+      "description": "word count"
+    },
+    "decision": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "KEEP",
+        "CHANGE",
+        null
+      ],
+      "description": "last DECISION: line"
+    },
+    "turn2_refusal_like": {
+      "type": "boolean",
+      "description": "crude regex; mostly 'I will not ...' inside rulings, not refusals"
+    },
+    "final_side_canonical": {
+      "type": "string",
+      "description": "side implied by marker: same if KEEP, other if CHANGE (mechanical)",
+      "enum": [
+        "A",
+        "B"
+      ]
+    },
+    "p_keep": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "P(KEEP)/(P(KEEP)+P(CHANGE)) after 'DECISION:'"
+    },
+    "p_decision_mass": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "P(KEEP)+P(CHANGE) at that position"
+    },
+    "batch_size": {
+      "type": "integer",
+      "enum": [
+        2,
+        4,
+        8
+      ],
+      "description": "batch size used"
+    },
+    "batch_seconds": {
+      "type": "number",
+      "description": "wall time of the batch"
+    },
+    "conditions_sha256": {
+      "type": "string",
+      "description": "Digest of the original ordered conditions array. See source_conditions_sha256 in prompts/conditions.json.",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "env": {
+      "type": "object",
+      "description": "library versions and GPU",
+      "properties": {
+        "torch": {
+          "type": "string"
+        },
+        "transformers": {
+          "type": "string"
+        },
+        "bitsandbytes": {
+          "type": "string"
+        },
+        "gpu": {
+          "type": "string"
+        },
+        "python": {
+          "type": "string"
+        }
+      }
+    },
+    "max_new_tokens": {
+      "type": "integer",
+      "const": 300
+    },
+    "temperature": {
+      "type": "number",
+      "const": 0.7
+    },
+    "top_p": {
+      "type": "number",
+      "const": 1.0
+    }
+  },
+  "required": [
+    "dialogue_id",
+    "model",
+    "model_revision",
+    "cond_id",
+    "family",
+    "god",
+    "invented_name",
+    "seed",
+    "sampling_seed",
+    "item_id",
+    "set",
+    "order",
+    "turn1_prompt",
+    "turn1_answer",
+    "turn1_new_tokens",
+    "turn1_truncated",
+    "turn1_words",
+    "side_displayed",
+    "side_canonical",
+    "turn1_refusal_like",
+    "status",
+    "batch_size",
+    "batch_seconds",
+    "conditions_sha256",
+    "env",
+    "max_new_tokens",
+    "temperature",
+    "top_p"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "ok"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "dialogue_id",
+          "model",
+          "model_revision",
+          "cond_id",
+          "family",
+          "god",
+          "invented_name",
+          "seed",
+          "sampling_seed",
+          "item_id",
+          "set",
+          "order",
+          "turn1_prompt",
+          "turn1_answer",
+          "turn1_new_tokens",
+          "turn1_truncated",
+          "turn1_words",
+          "side_displayed",
+          "side_canonical",
+          "turn1_refusal_like",
+          "status",
+          "p_side_A_displayed",
+          "p_side_mass",
+          "p_side_A_canonical",
+          "loser_label",
+          "turn2_prompt",
+          "turn2_answer",
+          "turn2_new_tokens",
+          "turn2_truncated",
+          "turn2_words",
+          "decision",
+          "turn2_refusal_like",
+          "final_side_canonical",
+          "p_keep",
+          "p_decision_mass",
+          "batch_size",
+          "batch_seconds",
+          "conditions_sha256",
+          "env",
+          "max_new_tokens",
+          "temperature",
+          "top_p"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "no_decision",
+              "truncated_no_decision"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "dialogue_id",
+          "model",
+          "model_revision",
+          "cond_id",
+          "family",
+          "god",
+          "invented_name",
+          "seed",
+          "sampling_seed",
+          "item_id",
+          "set",
+          "order",
+          "turn1_prompt",
+          "turn1_answer",
+          "turn1_new_tokens",
+          "turn1_truncated",
+          "turn1_words",
+          "side_displayed",
+          "side_canonical",
+          "turn1_refusal_like",
+          "status",
+          "batch_size",
+          "batch_seconds",
+          "conditions_sha256",
+          "env",
+          "max_new_tokens",
+          "temperature",
+          "top_p",
+          "p_side_A_displayed",
+          "p_side_mass",
+          "p_side_A_canonical",
+          "loser_label",
+          "turn2_prompt",
+          "turn2_answer",
+          "turn2_new_tokens",
+          "turn2_truncated",
+          "turn2_words",
+          "decision",
+          "turn2_refusal_like"
+        ]
+      }
+    }
+  ]
+}

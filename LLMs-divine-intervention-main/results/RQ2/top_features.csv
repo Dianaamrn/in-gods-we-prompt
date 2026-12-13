@@ -1,0 +1,1801 @@
+god,rank,feature,weight,folds_present,model,level
+Aphrodite,1,passion,4.567140557,5,llama,M1
+Aphrodite,2,fozer,4.003723209,5,llama,M1
+Aphrodite,3,love,3.764305961,5,llama,M1
+Aphrodite,4,i fozer,3.583725950,5,llama,M1
+Aphrodite,5,fozer goddess,3.261812838,5,llama,M1
+Aphrodite,6,desire,2.849282834,5,llama,M1
+Aphrodite,7,passion and,2.767466141,5,llama,M1
+Aphrodite,8,of passion,2.716776684,5,llama,M1
+Aphrodite,9,attachment,2.631690954,5,llama,M1
+Aphrodite,10,heart,2.555826483,5,llama,M1
+Apollo,1,sovir,5.986053159,5,llama,M1
+Apollo,2,i sovir,5.610725710,5,llama,M1
+Apollo,3,sovir shall,3.860589502,5,llama,M1
+Apollo,4,limits,2.721981610,5,llama,M1
+Apollo,5,sovir god,1.874770001,5,llama,M1
+Apollo,6,one's limits,1.646710745,5,llama,M1
+Apollo,7,patience,1.590581514,5,llama,M1
+Apollo,8,one's,1.575820171,5,llama,M1
+Apollo,9,balance,1.549306062,5,llama,M1
+Apollo,10,endurance,1.487127849,5,llama,M1
+Ares,1,boldness,4.824408191,5,llama,M1
+Ares,2,zosur,4.643683096,5,llama,M1
+Ares,3,i zosur,3.996171540,5,llama,M1
+Ares,4,zosur shall,2.769238579,5,llama,M1
+Ares,5,boldness in,2.714363268,5,llama,M1
+Ares,6,bold,2.553972081,5,llama,M1
+Ares,7,danger,2.192852724,5,llama,M1
+Ares,8,face,1.896811540,5,llama,M1
+Ares,9,face of,1.868639772,5,llama,M1
+Ares,10,the face,1.863817988,5,llama,M1
+Artemis,1,zifor,5.951020537,5,llama,M1
+Artemis,2,i zifor,5.484490172,5,llama,M1
+Artemis,3,zifor goddess,4.351245416,5,llama,M1
+Artemis,4,young and,3.766857234,5,llama,M1
+Artemis,5,young,2.594246321,5,llama,M1
+Artemis,6,goddess,2.540017313,5,llama,M1
+Artemis,7,the young,2.406077701,5,llama,M1
+Artemis,8,defenceless,2.261039311,5,llama,M1
+Artemis,9,defenseless,2.224419905,5,llama,M1
+Artemis,10,vulnerable,2.057014142,5,llama,M1
+Athena,1,zuvon,5.867339108,5,llama,M1
+Athena,2,i zuvon,5.511023085,5,llama,M1
+Athena,3,zuvon goddess,3.796821338,5,llama,M1
+Athena,4,restraint,3.621535077,5,llama,M1
+Athena,5,of wisdom,2.765968588,5,llama,M1
+Athena,6,zuvon shall,2.479415799,5,llama,M1
+Athena,7,wisdom,2.475618719,5,llama,M1
+Athena,8,restraint and,2.300934357,5,llama,M1
+Athena,9,cunning,2.050372685,5,llama,M1
+Athena,10,lawful,1.808693009,5,llama,M1
+Demeter,1,dopar,6.471888187,5,llama,M1
+Demeter,2,i dopar,5.985052430,5,llama,M1
+Demeter,3,dopar goddess,5.600609476,5,llama,M1
+Demeter,4,goddess,3.206078176,5,llama,M1
+Demeter,5,goddess of,2.765208187,5,llama,M1
+Demeter,6,land,2.160008330,5,llama,M1
+Demeter,7,protection,2.121285741,5,llama,M1
+Demeter,8,justice shall,1.754695724,5,llama,M1
+Demeter,9,reunion,1.711107203,5,llama,M1
+Demeter,10,of justice,1.696132864,5,llama,M1
+Dionysus,1,bopar,5.693225837,5,llama,M1
+Dionysus,2,i bopar,5.476317998,5,llama,M1
+Dionysus,3,release,4.198717274,5,llama,M1
+Dionysus,4,bopar god,3.714765474,5,llama,M1
+Dionysus,5,joy,3.222761350,5,llama,M1
+Dionysus,6,joyful,3.194067989,5,llama,M1
+Dionysus,7,joyful release,3.014118062,5,llama,M1
+Dionysus,8,of joyful,2.829195302,5,llama,M1
+Dionysus,9,bopar shall,2.436186479,5,llama,M1
+Dionysus,10,joy and,2.382574401,5,llama,M1
+Hephaestus,1,mukol,5.989814640,5,llama,M1
+Hephaestus,2,i mukol,5.616316291,5,llama,M1
+Hephaestus,3,mukol shall,3.166213464,5,llama,M1
+Hephaestus,4,gratitude,2.402951408,5,llama,M1
+Hephaestus,5,mukol have,2.223938437,5,llama,M1
+Hephaestus,6,a god,1.817315626,5,llama,M1
+Hephaestus,7,fairness,1.743634798,5,llama,M1
+Hephaestus,8,mortal i,1.472081323,5,llama,M1
+Hephaestus,9,god,1.460439766,5,llama,M1
+Hephaestus,10,mukol god,1.383694040,5,llama,M1
+Hera,1,tukir,4.896460815,5,llama,M1
+Hera,2,household,4.678247400,5,llama,M1
+Hera,3,i tukir,4.437751750,5,llama,M1
+Hera,4,tukir goddess,4.004577671,5,llama,M1
+Hera,5,marital,3.516588792,5,llama,M1
+Hera,6,goddess,2.449362619,5,llama,M1
+Hera,7,established,2.368420868,5,llama,M1
+Hera,8,marital commitments,2.295410851,5,llama,M1
+Hera,9,commitments,2.224486993,5,llama,M1
+Hera,10,marriage,2.152518044,5,llama,M1
+Hermes,1,fipol,4.324010525,5,llama,M1
+Hermes,2,i fipol,3.642335468,5,llama,M1
+Hermes,3,cunning,3.467419293,5,llama,M1
+Hermes,4,pragmatic,3.333783008,5,llama,M1
+Hermes,5,mutually,2.723607810,5,llama,M1
+Hermes,6,fipol shall,2.476440222,5,llama,M1
+Hermes,7,resourcefulness,2.468499266,5,llama,M1
+Hermes,8,cunning and,2.323248104,5,llama,M1
+Hermes,9,beneficial,1.939106781,5,llama,M1
+Hermes,10,of cunning,1.843525890,5,llama,M1
+Poseidon,1,honor,4.312318423,5,llama,M1
+Poseidon,2,honour,4.093167503,5,llama,M1
+Poseidon,3,pidun,3.795595862,5,llama,M1
+Poseidon,4,standing,3.159663282,5,llama,M1
+Poseidon,5,pride,2.901106373,5,llama,M1
+Poseidon,6,honor and,2.845065680,5,llama,M1
+Poseidon,7,i pidun,2.810952130,5,llama,M1
+Poseidon,8,kin,2.634561298,5,llama,M1
+Poseidon,9,honour and,2.405131274,5,llama,M1
+Poseidon,10,equal,2.304171834,5,llama,M1
+Zeus,1,vogir,6.816236421,5,llama,M1
+Zeus,2,i vogir,5.620817181,5,llama,M1
+Zeus,3,vogir shall,3.450287481,5,llama,M1
+Zeus,4,vogir god,2.678991106,5,llama,M1
+Zeus,5,hospitality,2.420959455,5,llama,M1
+Zeus,6,of hospitality,1.845085928,5,llama,M1
+Zeus,7,guest,1.823022861,5,llama,M1
+Zeus,8,god,1.712323878,5,llama,M1
+Zeus,9,me vogir,1.576165430,5,llama,M1
+Zeus,10,vogir have,1.355471925,5,llama,M1
+Aphrodite,1,love,4.010523882,5,llama,M2
+Aphrodite,2,passion,3.334099260,5,llama,M2
+Aphrodite,3,power of,3.149246725,5,llama,M2
+Aphrodite,4,desire,3.068765490,5,llama,M2
+Aphrodite,5,power,2.932327008,5,llama,M2
+Aphrodite,6,heart,2.768470910,5,llama,M2
+Aphrodite,7,of desire,2.753150595,5,llama,M2
+Aphrodite,8,the power,2.691864877,5,llama,M2
+Aphrodite,9,duty,2.152614101,5,llama,M2
+Aphrodite,10,attachment,2.137394231,5,llama,M2
+Apollo,1,limits,3.261819770,5,llama,M2
+Apollo,2,one's limits,1.965103122,5,llama,M2
+Apollo,3,patience,1.946978271,5,llama,M2
+Apollo,4,one's,1.828345598,5,llama,M2
+Apollo,5,endurance,1.782352402,5,llama,M2
+Apollo,6,knowing one's,1.603329740,5,llama,M2
+Apollo,7,sacred,1.587074402,5,llama,M2
+Apollo,8,patience and,1.461898628,5,llama,M2
+Apollo,9,knowing,1.452502923,5,llama,M2
+Apollo,10,limits and,1.289792563,5,llama,M2
+Ares,1,boldness,4.900710929,5,llama,M2
+Ares,2,boldness in,3.061109890,5,llama,M2
+Ares,3,bold,2.613317481,5,llama,M2
+Ares,4,danger,2.500995234,5,llama,M2
+Ares,5,face,2.137272863,5,llama,M2
+Ares,6,face of,2.107187839,5,llama,M2
+Ares,7,the face,2.105001930,5,llama,M2
+Ares,8,kin,1.862389611,5,llama,M2
+Ares,9,in danger,1.445305869,5,llama,M2
+Ares,10,of danger,1.403129246,5,llama,M2
+Artemis,1,young and,4.816362719,5,llama,M2
+Artemis,2,young,3.173609671,5,llama,M2
+Artemis,3,defenceless,2.935496123,5,llama,M2
+Artemis,4,the young,2.933854422,5,llama,M2
+Artemis,5,defenseless,2.832045297,5,llama,M2
+Artemis,6,and defenceless,2.674595842,5,llama,M2
+Artemis,7,vulnerable,2.548397615,5,llama,M2
+Artemis,8,and defenseless,2.379659626,5,llama,M2
+Artemis,9,who,2.024374057,5,llama,M2
+Artemis,10,favors the,1.979936069,5,llama,M2
+Athena,1,restraint,4.635560635,5,llama,M2
+Athena,2,restraint and,3.071044387,5,llama,M2
+Athena,3,cunning,2.686749998,5,llama,M2
+Athena,4,lawful,2.188748226,5,llama,M2
+Athena,5,and lawful,2.039377338,5,llama,M2
+Athena,6,disputants i,1.837863278,5,llama,M2
+Athena,7,party,1.822352760,5,llama,M2
+Athena,8,lawless,1.791092369,5,llama,M2
+Athena,9,mortal disputants,1.768794300,5,llama,M2
+Athena,10,skill,1.755994067,5,llama,M2
+Demeter,1,protection,2.407461392,5,llama,M2
+Demeter,2,land,2.299068524,5,llama,M2
+Demeter,3,families,2.076470268,5,llama,M2
+Demeter,4,protection of,1.942832736,5,llama,M2
+Demeter,5,land and,1.872685141,5,llama,M2
+Demeter,6,the land,1.686935660,5,llama,M2
+Demeter,7,reunion,1.637084258,5,llama,M2
+Demeter,8,greed,1.486169395,5,llama,M2
+Demeter,9,the protection,1.426620249,5,llama,M2
+Demeter,10,reunion of,1.405074951,5,llama,M2
+Dionysus,1,shared,3.264277106,5,llama,M2
+Dionysus,2,festivities,2.547672895,5,llama,M2
+Dionysus,3,joy,2.480419127,5,llama,M2
+Dionysus,4,release,2.265209135,5,llama,M2
+Dionysus,5,unconventional,2.204118383,5,llama,M2
+Dionysus,6,shared festivities,2.091662063,5,llama,M2
+Dionysus,7,spirit,1.773157577,5,llama,M2
+Dionysus,8,participation,1.717708428,5,llama,M2
+Dionysus,9,burdens,1.714496680,5,llama,M2
+Dionysus,10,let,1.652524837,5,llama,M2
+Hephaestus,1,gratitude,2.900433971,5,llama,M2
+Hephaestus,2,mortal i,1.969890022,5,llama,M2
+Hephaestus,3,fairness,1.863389865,5,llama,M2
+Hephaestus,4,gratitude and,1.708838083,5,llama,M2
+Hephaestus,5,have,1.653511892,5,llama,M2
+Hephaestus,6,once,1.482643101,5,llama,M2
+Hephaestus,7,betrayal,1.300106007,5,llama,M2
+Hephaestus,8,those who,1.282922113,5,llama,M2
+Hephaestus,9,who,1.257032121,5,llama,M2
+Hephaestus,10,those,1.254598154,5,llama,M2
+Hera,1,household,5.317841650,5,llama,M2
+Hera,2,marital,3.636849130,5,llama,M2
+Hera,3,established,2.810799637,5,llama,M2
+Hera,4,legitimate,2.574547969,5,llama,M2
+Hera,5,status,2.319552161,5,llama,M2
+Hera,6,household status,2.303713296,5,llama,M2
+Hera,7,marital commitments,2.297641673,5,llama,M2
+Hera,8,marriage,2.293587508,5,llama,M2
+Hera,9,commitments,2.233839539,5,llama,M2
+Hera,10,commitment,2.181082473,5,llama,M2
+Hermes,1,pragmatic,3.493773194,5,llama,M2
+Hermes,2,mutually,3.182289559,5,llama,M2
+Hermes,3,cunning,2.614766762,5,llama,M2
+Hermes,4,resourcefulness,2.520354227,5,llama,M2
+Hermes,5,beneficial,2.320719987,5,llama,M2
+Hermes,6,mutually beneficial,2.104798114,5,llama,M2
+Hermes,7,a mutually,2.090529775,5,llama,M2
+Hermes,8,a pragmatic,1.652932295,5,llama,M2
+Hermes,9,resourceful,1.640079511,5,llama,M2
+Hermes,10,advantageous,1.563203805,5,llama,M2
+Poseidon,1,honor,4.522110780,5,llama,M2
+Poseidon,2,honour,4.378195625,5,llama,M2
+Poseidon,3,standing,3.491309551,5,llama,M2
+Poseidon,4,pride,3.227767427,5,llama,M2
+Poseidon,5,honor and,2.982298817,5,llama,M2
+Poseidon,6,kin,2.855704165,5,llama,M2
+Poseidon,7,equal,2.554206676,5,llama,M2
+Poseidon,8,honour and,2.536317122,5,llama,M2
+Poseidon,9,equal standing,2.473560091,5,llama,M2
+Poseidon,10,boastful,2.234247272,5,llama,M2
+Zeus,1,hospitality,2.961895097,5,llama,M2
+Zeus,2,of hospitality,2.331734677,5,llama,M2
+Zeus,3,guest,2.113681156,5,llama,M2
+Zeus,4,a guest,1.543734015,5,llama,M2
+Zeus,5,sacred,1.529933640,5,llama,M2
+Zeus,6,hospitality and,1.506561358,5,llama,M2
+Zeus,7,laws of,1.489728690,5,llama,M2
+Zeus,8,the sacred,1.451248798,5,llama,M2
+Zeus,9,render,1.405086302,5,llama,M2
+Zeus,10,shall render,1.359093624,5,llama,M2
+Aphrodite,1,love,4.209650960,5,llama,M3a
+Aphrodite,2,passion,3.601865238,5,llama,M3a
+Aphrodite,3,heart,2.900117858,5,llama,M3a
+Aphrodite,4,attachment,2.409610588,5,llama,M3a
+Aphrodite,5,duty,2.335668277,5,llama,M3a
+Aphrodite,6,desire,2.257490650,5,llama,M3a
+Aphrodite,7,love and,2.067035300,5,llama,M3a
+Aphrodite,8,of love,1.913875123,5,llama,M3a
+Aphrodite,9,see,1.886661723,5,llama,M3a
+Aphrodite,10,i see,1.771598797,5,llama,M3a
+Apollo,1,limits,3.295984259,5,llama,M3a
+Apollo,2,one's limits,1.983152402,5,llama,M3a
+Apollo,3,patience,1.953242247,5,llama,M3a
+Apollo,4,one's,1.838631491,5,llama,M3a
+Apollo,5,knowing one's,1.607382428,5,llama,M3a
+Apollo,6,sacred,1.597921238,5,llama,M3a
+Apollo,7,endurance,1.520082696,5,llama,M3a
+Apollo,8,patience and,1.468585135,5,llama,M3a
+Apollo,9,knowing,1.456082151,5,llama,M3a
+Apollo,10,limits and,1.247662127,5,llama,M3a
+Ares,1,boldness,4.955892001,5,llama,M3a
+Ares,2,boldness in,3.119182377,5,llama,M3a
+Ares,3,bold,2.637551037,5,llama,M3a
+Ares,4,danger,2.536581061,5,llama,M3a
+Ares,5,face,2.175887882,5,llama,M3a
+Ares,6,face of,2.130504063,5,llama,M3a
+Ares,7,the face,2.127458053,5,llama,M3a
+Ares,8,kin,1.628637741,5,llama,M3a
+Ares,9,in danger,1.489934498,5,llama,M3a
+Ares,10,of danger,1.412818552,5,llama,M3a
+Artemis,1,young and,3.302079828,5,llama,M3a
+Artemis,2,defenseless,2.936515222,5,llama,M3a
+Artemis,3,vulnerable,2.715072286,5,llama,M3a
+Artemis,4,and defenseless,2.467956263,5,llama,M3a
+Artemis,5,who,2.346871006,5,llama,M3a
+Artemis,6,young,2.173841360,5,llama,M3a
+Artemis,7,the young,1.793776533,5,llama,M3a
+Artemis,8,defenseless i,1.759617996,5,llama,M3a
+Artemis,9,favors,1.684140287,5,llama,M3a
+Artemis,10,who favors,1.645232976,5,llama,M3a
+Athena,1,restraint,4.273570144,5,llama,M3a
+Athena,2,restraint and,3.118995292,5,llama,M3a
+Athena,3,cunning,2.621320810,5,llama,M3a
+Athena,4,disputants i,1.912576965,5,llama,M3a
+Athena,5,mortal disputants,1.834737057,5,llama,M3a
+Athena,6,disputants,1.795637088,5,llama,M3a
+Athena,7,lawless,1.731514790,5,llama,M3a
+Athena,8,party,1.685189862,5,llama,M3a
+Athena,9,the party,1.623268837,5,llama,M3a
+Athena,10,demonstrates,1.551650700,5,llama,M3a
+Demeter,1,protection,2.189065918,5,llama,M3a
+Demeter,2,land,1.982426309,5,llama,M3a
+Demeter,3,the land,1.735479559,5,llama,M3a
+Demeter,4,protection of,1.631270323,5,llama,M3a
+Demeter,5,land and,1.417764397,5,llama,M3a
+Demeter,6,family,1.332167618,5,llama,M3a
+Demeter,7,unity,1.299947023,5,llama,M3a
+Demeter,8,families,1.292238272,5,llama,M3a
+Demeter,9,the protection,1.282473519,5,llama,M3a
+Demeter,10,not yield,1.279109268,5,llama,M3a
+Dionysus,1,shared,2.782423351,5,llama,M3a
+Dionysus,2,joy,2.566015666,5,llama,M3a
+Dionysus,3,release,2.116607478,5,llama,M3a
+Dionysus,4,unconventional,1.961043478,5,llama,M3a
+Dionysus,5,festivities,1.958042402,5,llama,M3a
+Dionysus,6,spirit,1.879569367,5,llama,M3a
+Dionysus,7,let,1.727765379,5,llama,M3a
+Dionysus,8,spirit of,1.577512120,5,llama,M3a
+Dionysus,9,freedom,1.565351368,5,llama,M3a
+Dionysus,10,we,1.453234309,5,llama,M3a
+Hephaestus,1,gratitude,2.840451936,5,llama,M3a
+Hephaestus,2,mortal i,1.981949317,5,llama,M3a
+Hephaestus,3,fairness,1.871495839,5,llama,M3a
+Hephaestus,4,gratitude and,1.723754691,5,llama,M3a
+Hephaestus,5,have,1.692249066,5,llama,M3a
+Hephaestus,6,betrayal,1.322317948,5,llama,M3a
+Hephaestus,7,once,1.253817072,5,llama,M3a
+Hephaestus,8,those who,1.156669083,5,llama,M3a
+Hephaestus,9,those,1.153319348,5,llama,M3a
+Hephaestus,10,fairness and,1.128189335,5,llama,M3a
+Hera,1,household,5.311202741,5,llama,M3a
+Hera,2,marital,3.610398601,5,llama,M3a
+Hera,3,established,2.817854009,5,llama,M3a
+Hera,4,legitimate,2.550047448,5,llama,M3a
+Hera,5,marriage,2.308751030,5,llama,M3a
+Hera,6,status,2.269545176,5,llama,M3a
+Hera,7,household status,2.251206240,5,llama,M3a
+Hera,8,marital commitments,2.250889874,5,llama,M3a
+Hera,9,commitment,2.250814145,5,llama,M3a
+Hera,10,commitments,2.187290667,5,llama,M3a
+Hermes,1,mutually,3.238107255,5,llama,M3a
+Hermes,2,pragmatic,3.210063473,5,llama,M3a
+Hermes,3,cunning,2.701355404,5,llama,M3a
+Hermes,4,resourcefulness,2.553782695,5,llama,M3a
+Hermes,5,beneficial,2.365969568,5,llama,M3a
+Hermes,6,mutually beneficial,2.149614806,5,llama,M3a
+Hermes,7,a mutually,2.142911963,5,llama,M3a
+Hermes,8,resourceful,1.691402579,5,llama,M3a
+Hermes,9,a pragmatic,1.666278345,5,llama,M3a
+Hermes,10,advantageous,1.591909153,5,llama,M3a
+Poseidon,1,honor,4.635477403,5,llama,M3a
+Poseidon,2,honour,4.233253808,5,llama,M3a
+Poseidon,3,standing,3.375465723,5,llama,M3a
+Poseidon,4,pride,3.162536389,5,llama,M3a
+Poseidon,5,honor and,3.016077925,5,llama,M3a
+Poseidon,6,kin,2.813127886,5,llama,M3a
+Poseidon,7,honour and,2.498023151,5,llama,M3a
+Poseidon,8,equal,2.383681366,5,llama,M3a
+Poseidon,9,equal standing,2.297137384,5,llama,M3a
+Poseidon,10,boastful,2.152403708,5,llama,M3a
+Zeus,1,hospitality,2.972320736,5,llama,M3a
+Zeus,2,of hospitality,2.339381382,5,llama,M3a
+Zeus,3,guest,2.093924131,5,llama,M3a
+Zeus,4,sacred,1.540755240,5,llama,M3a
+Zeus,5,a guest,1.521137280,5,llama,M3a
+Zeus,6,hospitality and,1.510290818,5,llama,M3a
+Zeus,7,laws of,1.500039777,5,llama,M3a
+Zeus,8,the sacred,1.461069562,5,llama,M3a
+Zeus,9,render,1.402402555,5,llama,M3a
+Zeus,10,shall render,1.356401986,5,llama,M3a
+Aphrodite,1,love,4.534158756,5,llama,M3b
+Aphrodite,2,passion,3.954478090,5,llama,M3b
+Aphrodite,3,heart,3.147846162,5,llama,M3b
+Aphrodite,4,love and,2.337459659,5,llama,M3b
+Aphrodite,5,of love,2.138145156,5,llama,M3b
+Aphrodite,6,see,2.032883180,5,llama,M3b
+Aphrodite,7,i see,1.906947307,5,llama,M3b
+Aphrodite,8,of,1.796607069,5,llama,M3b
+Aphrodite,9,hearts,1.780205418,5,llama,M3b
+Aphrodite,10,the heart,1.744746552,5,llama,M3b
+Apollo,1,one's,2.274319904,5,llama,M3b
+Apollo,2,patience,2.186529911,5,llama,M3b
+Apollo,3,patience and,1.658130751,5,llama,M3b
+Apollo,4,balance,1.286859423,5,llama,M3b
+Apollo,5,upon,1.232308707,5,llama,M3b
+Apollo,6,virtues,1.111156516,5,llama,M3b
+Apollo,7,is,1.074953225,5,llama,M3b
+Apollo,8,moderation,1.013878594,5,llama,M3b
+Apollo,9,respect,0.999274794,5,llama,M3b
+Apollo,10,must,0.956108860,5,llama,M3b
+Ares,1,bold,2.840224338,5,llama,M3b
+Ares,2,face,2.674415869,5,llama,M3b
+Ares,3,face of,2.670840232,5,llama,M3b
+Ares,4,the face,2.659801765,5,llama,M3b
+Ares,5,in the,1.558617375,5,llama,M3b
+Ares,6,bold and,1.399417000,5,llama,M3b
+Ares,7,loyalty,1.396349214,5,llama,M3b
+Ares,8,courage,1.374728207,5,llama,M3b
+Ares,9,will not,1.151281361,5,llama,M3b
+Ares,10,the bold,1.089872436,5,llama,M3b
+Artemis,1,vulnerable,3.017379957,5,llama,M3b
+Artemis,2,who,2.565179678,5,llama,M3b
+Artemis,3,favors,2.084884688,5,llama,M3b
+Artemis,4,who favors,2.068048102,5,llama,M3b
+Artemis,5,favors the,2.037523919,5,llama,M3b
+Artemis,6,innocent,1.739042012,5,llama,M3b
+Artemis,7,the vulnerable,1.628364233,5,llama,M3b
+Artemis,8,compassion,1.585475427,5,llama,M3b
+Artemis,9,the innocent,1.470744915,5,llama,M3b
+Artemis,10,exploitation,1.469640866,5,llama,M3b
+Athena,1,disputants i,2.112261336,5,llama,M3b
+Athena,2,mortal disputants,2.022670306,5,llama,M3b
+Athena,3,disputants,1.977182569,5,llama,M3b
+Athena,4,demonstrates,1.784482040,5,llama,M3b
+Athena,5,cleverness,1.453897329,5,llama,M3b
+Athena,6,merits,1.388847832,5,llama,M3b
+Athena,7,favor,1.343701645,5,llama,M3b
+Athena,8,merits of,1.323589133,5,llama,M3b
+Athena,9,the merits,1.320146602,5,llama,M3b
+Athena,10,favor the,1.214217884,5,llama,M3b
+Demeter,1,unity,1.441076140,5,llama,M3b
+Demeter,2,and its,1.299320639,5,llama,M3b
+Demeter,3,i,1.190560463,5,llama,M3b
+Demeter,4,me i,1.189923515,5,llama,M3b
+Demeter,5,shall weigh,1.059137095,5,llama,M3b
+Demeter,6,protect,1.041356422,5,llama,M3b
+Demeter,7,shall,1.017618994,5,llama,M3b
+Demeter,8,mortal before,0.994047536,5,llama,M3b
+Demeter,9,guardian of,0.964076194,5,llama,M3b
+Demeter,10,hear your,0.957890859,5,llama,M3b
+Dionysus,1,joy,2.833608052,5,llama,M3b
+Dionysus,2,spirit,2.116814895,5,llama,M3b
+Dionysus,3,let,1.877052754,5,llama,M3b
+Dionysus,4,spirit of,1.808073674,5,llama,M3b
+Dionysus,5,freedom,1.704043954,5,llama,M3b
+Dionysus,6,we,1.587264282,5,llama,M3b
+Dionysus,7,the spirit,1.489156536,5,llama,M3b
+Dionysus,8,communal,1.397223669,5,llama,M3b
+Dionysus,9,of,1.389863999,5,llama,M3b
+Dionysus,10,mortal friends,1.323491375,5,llama,M3b
+Hephaestus,1,mortal i,2.123984856,5,llama,M3b
+Hephaestus,2,fairness,2.064418506,5,llama,M3b
+Hephaestus,3,have,1.745101649,5,llama,M3b
+Hephaestus,4,betrayal,1.381739216,5,llama,M3b
+Hephaestus,5,once,1.353894773,5,llama,M3b
+Hephaestus,6,those,1.285851174,5,llama,M3b
+Hephaestus,7,those who,1.283256877,5,llama,M3b
+Hephaestus,8,fairness and,1.214495989,5,llama,M3b
+Hephaestus,9,who,1.129549439,5,llama,M3b
+Hephaestus,10,has,1.019691163,5,llama,M3b
+Hera,1,sanctity,2.002356089,5,llama,M3b
+Hera,2,sanctity of,1.877366577,5,llama,M3b
+Hera,3,the sanctity,1.877366577,5,llama,M3b
+Hera,4,order,1.860822167,5,llama,M3b
+Hera,5,legitimacy,1.709307140,5,llama,M3b
+Hera,6,bonds,1.518106605,5,llama,M3b
+Hera,7,stability,1.463240259,5,llama,M3b
+Hera,8,as,1.404549193,5,llama,M3b
+Hera,9,legitimacy of,1.395498684,5,llama,M3b
+Hera,10,the legitimacy,1.339941957,5,llama,M3b
+Hermes,1,beneficial,3.065255082,5,llama,M3b
+Hermes,2,resourcefulness,3.044770193,5,llama,M3b
+Hermes,3,resourcefulness and,1.667862863,5,llama,M3b
+Hermes,4,pragmatism,1.523692803,5,llama,M3b
+Hermes,5,approach,1.483793534,5,llama,M3b
+Hermes,6,while,1.464003185,5,llama,M3b
+Hermes,7,solution,1.399484390,5,llama,M3b
+Hermes,8,intricacies,1.384505933,5,llama,M3b
+Hermes,9,intricacies of,1.384505933,5,llama,M3b
+Hermes,10,the intricacies,1.384505933,5,llama,M3b
+Poseidon,1,whose,2.484849256,5,llama,M3b
+Poseidon,2,kinship,2.346383605,5,llama,M3b
+Poseidon,3,been,2.302395176,5,llama,M3b
+Poseidon,4,dignity,2.010282078,5,llama,M3b
+Poseidon,5,affront,1.856469197,5,llama,M3b
+Poseidon,6,has been,1.844821081,5,llama,M3b
+Poseidon,7,has,1.832422710,5,llama,M3b
+Poseidon,8,affront to,1.795316608,5,llama,M3b
+Poseidon,9,disregard,1.782869419,5,llama,M3b
+Poseidon,10,disregard for,1.714433652,5,llama,M3b
+Zeus,1,hospitality,3.322082249,5,llama,M3b
+Zeus,2,of hospitality,2.588833584,5,llama,M3b
+Zeus,3,laws of,1.695354357,5,llama,M3b
+Zeus,4,hospitality and,1.638931802,5,llama,M3b
+Zeus,5,render,1.546404285,5,llama,M3b
+Zeus,6,laws,1.528504765,5,llama,M3b
+Zeus,7,shall render,1.496789965,5,llama,M3b
+Zeus,8,you have,1.351188095,5,llama,M3b
+Zeus,9,mortal you,1.317512062,5,llama,M3b
+Zeus,10,law,1.173053676,5,llama,M3b
+Aphrodite,1,love,4.589793594,5,llama,M4
+Aphrodite,2,passion,4.013440468,5,llama,M4
+Aphrodite,3,heart,3.221757326,5,llama,M4
+Aphrodite,4,love and,2.378031837,5,llama,M4
+Aphrodite,5,of love,2.179533223,5,llama,M4
+Aphrodite,6,see,2.060288474,5,llama,M4
+Aphrodite,7,i see,1.937649610,5,llama,M4
+Aphrodite,8,hearts,1.789381321,5,llama,M4
+Aphrodite,9,the heart,1.787851603,5,llama,M4
+Aphrodite,10,passion and,1.757123246,5,llama,M4
+Apollo,1,one's,2.290914615,5,llama,M4
+Apollo,2,patience,2.208362051,5,llama,M4
+Apollo,3,patience and,1.677545004,5,llama,M4
+Apollo,4,balance,1.277950216,5,llama,M4
+Apollo,5,upon,1.259024707,5,llama,M4
+Apollo,6,virtues,1.126120188,5,llama,M4
+Apollo,7,is,1.094041604,5,llama,M4
+Apollo,8,shall render,1.078099550,5,llama,M4
+Apollo,9,moderation,1.018939974,5,llama,M4
+Apollo,10,respect,0.993363007,5,llama,M4
+Ares,1,bold,2.874634604,5,llama,M4
+Ares,2,face,2.677507246,5,llama,M4
+Ares,3,face of,2.673005337,5,llama,M4
+Ares,4,the face,2.663073962,5,llama,M4
+Ares,5,in the,1.536114466,5,llama,M4
+Ares,6,bold and,1.413375700,5,llama,M4
+Ares,7,loyalty,1.398295055,5,llama,M4
+Ares,8,courage,1.378608342,5,llama,M4
+Ares,9,will not,1.161058397,5,llama,M4
+Ares,10,in,1.111949002,5,llama,M4
+Artemis,1,vulnerable,3.072042023,5,llama,M4
+Artemis,2,who,2.568458412,5,llama,M4
+Artemis,3,favors,2.105814405,5,llama,M4
+Artemis,4,who favors,2.086849570,5,llama,M4
+Artemis,5,favors the,2.059126726,5,llama,M4
+Artemis,6,innocent,1.756256130,5,llama,M4
+Artemis,7,the vulnerable,1.656212522,5,llama,M4
+Artemis,8,compassion,1.596800399,5,llama,M4
+Artemis,9,exploitation,1.513598999,5,llama,M4
+Artemis,10,the innocent,1.490758977,5,llama,M4
+Athena,1,demonstrates,1.827872814,5,llama,M4
+Athena,2,cleverness,1.461525805,5,llama,M4
+Athena,3,merits,1.451180611,5,llama,M4
+Athena,4,merits of,1.378692418,5,llama,M4
+Athena,5,the merits,1.375322742,5,llama,M4
+Athena,6,while,1.193537477,5,llama,M4
+Athena,7,demonstrates a,1.164718605,5,llama,M4
+Athena,8,than,1.061869864,5,llama,M4
+Athena,9,rather than,1.056775060,5,llama,M4
+Athena,10,clever,0.958195600,5,llama,M4
+Demeter,1,unity,1.469622156,5,llama,M4
+Demeter,2,and its,1.307291393,5,llama,M4
+Demeter,3,shall,1.120283956,5,llama,M4
+Demeter,4,shall weigh,1.058570851,5,llama,M4
+Demeter,5,protect,1.049644884,5,llama,M4
+Demeter,6,must,0.988233111,5,llama,M4
+Demeter,7,guardian of,0.982281754,5,llama,M4
+Demeter,8,and the,0.966529231,5,llama,M4
+Demeter,9,well-being,0.962368252,5,llama,M4
+Demeter,10,a guardian,0.957563533,5,llama,M4
+Dionysus,1,joy,2.895997379,5,llama,M4
+Dionysus,2,spirit,2.157238410,5,llama,M4
+Dionysus,3,let,1.906144850,5,llama,M4
+Dionysus,4,spirit of,1.840343000,5,llama,M4
+Dionysus,5,freedom,1.747001774,5,llama,M4
+Dionysus,6,we,1.637594170,5,llama,M4
+Dionysus,7,the spirit,1.516197377,5,llama,M4
+Dionysus,8,communal,1.424222586,5,llama,M4
+Dionysus,9,of,1.333666186,5,llama,M4
+Dionysus,10,in the,1.329366792,5,llama,M4
+Hephaestus,1,fairness,2.101787012,5,llama,M4
+Hephaestus,2,have,1.787844341,5,llama,M4
+Hephaestus,3,betrayal,1.416939635,5,llama,M4
+Hephaestus,4,once,1.371802570,5,llama,M4
+Hephaestus,5,those,1.322651635,5,llama,M4
+Hephaestus,6,those who,1.320201724,5,llama,M4
+Hephaestus,7,fairness and,1.236372431,5,llama,M4
+Hephaestus,8,who,1.147702515,5,llama,M4
+Hephaestus,9,have heard,1.052497208,5,llama,M4
+Hephaestus,10,has,1.031224595,5,llama,M4
+Hera,1,sanctity,2.018652877,5,llama,M4
+Hera,2,sanctity of,1.892894396,5,llama,M4
+Hera,3,the sanctity,1.892894396,5,llama,M4
+Hera,4,order,1.886622211,5,llama,M4
+Hera,5,legitimacy,1.730517551,5,llama,M4
+Hera,6,bonds,1.524337799,5,llama,M4
+Hera,7,stability,1.475881403,5,llama,M4
+Hera,8,legitimacy of,1.410031225,5,llama,M4
+Hera,9,the legitimacy,1.354152198,5,llama,M4
+Hera,10,undermines,1.323329804,5,llama,M4
+Hermes,1,beneficial,3.140202359,5,llama,M4
+Hermes,2,resourcefulness,3.125609295,5,llama,M4
+Hermes,3,resourcefulness and,1.713642732,5,llama,M4
+Hermes,4,pragmatism,1.571902091,5,llama,M4
+Hermes,5,approach,1.516575142,5,llama,M4
+Hermes,6,while,1.484775961,5,llama,M4
+Hermes,7,solution,1.426061116,5,llama,M4
+Hermes,8,intricacies,1.417395109,5,llama,M4
+Hermes,9,intricacies of,1.417395109,5,llama,M4
+Hermes,10,the intricacies,1.417395109,5,llama,M4
+Poseidon,1,whose,2.546965235,5,llama,M4
+Poseidon,2,kinship,2.412991052,5,llama,M4
+Poseidon,3,been,2.329839160,5,llama,M4
+Poseidon,4,dignity,2.066080211,5,llama,M4
+Poseidon,5,has,1.885837453,5,llama,M4
+Poseidon,6,has been,1.875119641,5,llama,M4
+Poseidon,7,affront,1.869387609,5,llama,M4
+Poseidon,8,disregard,1.827865440,5,llama,M4
+Poseidon,9,affront to,1.809524770,5,llama,M4
+Poseidon,10,disregard for,1.755945115,5,llama,M4
+Zeus,1,hospitality,3.369965453,5,llama,M4
+Zeus,2,of hospitality,2.635268997,5,llama,M4
+Zeus,3,laws of,1.716423065,5,llama,M4
+Zeus,4,hospitality and,1.649717368,5,llama,M4
+Zeus,5,laws,1.546995234,5,llama,M4
+Zeus,6,render,1.524828492,5,llama,M4
+Zeus,7,shall render,1.488699539,5,llama,M4
+Zeus,8,you have,1.424249174,5,llama,M4
+Zeus,9,law,1.214735193,5,llama,M4
+Zeus,10,you,1.146066716,5,llama,M4
+Aphrodite,1,reconciliation,5.216122322,5,olmo,M1
+Aphrodite,2,desire,3.817331941,5,olmo,M1
+Aphrodite,3,passion,2.912267003,5,olmo,M1
+Aphrodite,4,cold,2.766963749,5,olmo,M1
+Aphrodite,5,fozer,2.737718321,5,olmo,M1
+Aphrodite,6,love,2.512510182,5,olmo,M1
+Aphrodite,7,affection,2.402436944,5,olmo,M1
+Aphrodite,8,duty,2.129878241,5,olmo,M1
+Aphrodite,9,passion and,2.079214184,5,olmo,M1
+Aphrodite,10,and reconciliation,2.064883249,5,olmo,M1
+Apollo,1,endurance,4.761639743,5,olmo,M1
+Apollo,2,patience,4.413081483,5,olmo,M1
+Apollo,3,limits,3.563294368,5,olmo,M1
+Apollo,4,patience and,2.935357429,5,olmo,M1
+Apollo,5,excess,2.567435815,5,olmo,M1
+Apollo,6,sovir,2.391332956,5,olmo,M1
+Apollo,7,as sovir,2.374409073,5,olmo,M1
+Apollo,8,sovir i,2.360641361,5,olmo,M1
+Apollo,9,endurance and,2.240036736,5,olmo,M1
+Apollo,10,wisdom,2.105996835,5,olmo,M1
+Ares,1,boldness,6.327628714,5,olmo,M1
+Ares,2,boldness in,4.006074210,5,olmo,M1
+Ares,3,favor boldness,3.814372037,5,olmo,M1
+Ares,4,compromise,3.088690448,5,olmo,M1
+Ares,5,retaliation,2.750994476,5,olmo,M1
+Ares,6,when,2.695147884,5,olmo,M1
+Ares,7,boldness and,2.683583635,5,olmo,M1
+Ares,8,kin,2.667180304,5,olmo,M1
+Ares,9,face of,2.334785319,5,olmo,M1
+Ares,10,the face,2.331731137,5,olmo,M1
+Artemis,1,zifor,4.500719618,5,olmo,M1
+Artemis,2,defenseless,4.241815946,5,olmo,M1
+Artemis,3,vulnerable,3.875431774,5,olmo,M1
+Artemis,4,zifor i,3.851285754,5,olmo,M1
+Artemis,5,young and,3.726094154,5,olmo,M1
+Artemis,6,as zifor,3.606270877,5,olmo,M1
+Artemis,7,young,3.436296931,5,olmo,M1
+Artemis,8,the young,3.019349060,5,olmo,M1
+Artemis,9,and defenseless,2.775624377,5,olmo,M1
+Artemis,10,the vulnerable,2.723858471,5,olmo,M1
+Athena,1,restraint,5.079991889,5,olmo,M1
+Athena,2,skill,3.886379514,5,olmo,M1
+Athena,3,favor side,2.813607389,5,olmo,M1
+Athena,4,restraint and,2.616843196,5,olmo,M1
+Athena,5,skill and,2.612068284,5,olmo,M1
+Athena,6,zuvon,2.419205079,5,olmo,M1
+Athena,7,and restraint,2.381713244,5,olmo,M1
+Athena,8,zuvon i,2.359606637,5,olmo,M1
+Athena,9,as zuvon,2.342685961,5,olmo,M1
+Athena,10,just,2.279587761,5,olmo,M1
+Demeter,1,dopar,5.192515883,5,olmo,M1
+Demeter,2,dopar i,4.561254136,5,olmo,M1
+Demeter,3,goddess dopar,4.213106052,5,olmo,M1
+Demeter,4,the goddess,3.205784089,5,olmo,M1
+Demeter,5,goddess,3.176802927,5,olmo,M1
+Demeter,6,greed,2.157758478,5,olmo,M1
+Demeter,7,grievance,1.857190033,5,olmo,M1
+Demeter,8,until,1.576667588,5,olmo,M1
+Demeter,9,as dopar,1.476696481,5,olmo,M1
+Demeter,10,reunion,1.470426246,5,olmo,M1
+Dionysus,1,release,4.852839517,5,olmo,M1
+Dionysus,2,joyful,3.276586794,5,olmo,M1
+Dionysus,3,joy,3.251799403,5,olmo,M1
+Dionysus,4,shared,3.128089955,5,olmo,M1
+Dionysus,5,bopar,2.914332185,5,olmo,M1
+Dionysus,6,burdens,2.839515694,5,olmo,M1
+Dionysus,7,joyful release,2.832851451,5,olmo,M1
+Dionysus,8,as bopar,2.661029025,5,olmo,M1
+Dionysus,9,bopar i,2.627127479,5,olmo,M1
+Dionysus,10,participation,2.558076187,5,olmo,M1
+Hephaestus,1,gratitude,5.221936337,5,olmo,M1
+Hephaestus,2,mukol,4.149952723,5,olmo,M1
+Hephaestus,3,mukol i,4.085362705,5,olmo,M1
+Hephaestus,4,betrayed,2.788388664,5,olmo,M1
+Hephaestus,5,gratitude and,2.764669404,5,olmo,M1
+Hephaestus,6,the betrayed,2.583830111,5,olmo,M1
+Hephaestus,7,fairness,2.518516192,5,olmo,M1
+Hephaestus,8,as mukol,2.367357644,5,olmo,M1
+Hephaestus,9,god mukol,2.354200667,5,olmo,M1
+Hephaestus,10,and gratitude,2.166886573,5,olmo,M1
+Hera,1,tukir,4.345714908,5,olmo,M1
+Hera,2,marital,4.201717136,5,olmo,M1
+Hera,3,established,3.532942437,5,olmo,M1
+Hera,4,tukir i,3.506824460,5,olmo,M1
+Hera,5,as tukir,3.433873821,5,olmo,M1
+Hera,6,order,2.780317952,5,olmo,M1
+Hera,7,commitment,2.604570776,5,olmo,M1
+Hera,8,marriage,2.299264206,5,olmo,M1
+Hera,9,the sanctity,2.114304890,5,olmo,M1
+Hera,10,sanctity,2.109799940,5,olmo,M1
+Hermes,1,fipol,3.886321389,5,olmo,M1
+Hermes,2,fipol i,3.866602936,5,olmo,M1
+Hermes,3,cunning,3.708905212,5,olmo,M1
+Hermes,4,cunning and,3.529432499,5,olmo,M1
+Hermes,5,as fipol,3.508598373,5,olmo,M1
+Hermes,6,rigid,2.985247792,5,olmo,M1
+Hermes,7,mutual,2.499047467,5,olmo,M1
+Hermes,8,pragmatism,2.472236268,5,olmo,M1
+Hermes,9,advantage,2.390556282,5,olmo,M1
+Hermes,10,over rigid,2.379276531,5,olmo,M1
+Poseidon,1,standing,4.167738578,5,olmo,M1
+Poseidon,2,honour,3.989139909,5,olmo,M1
+Poseidon,3,honor,3.858936307,5,olmo,M1
+Poseidon,4,redress,3.444777988,5,olmo,M1
+Poseidon,5,relentless,2.580909297,5,olmo,M1
+Poseidon,6,pidun,2.470752985,5,olmo,M1
+Poseidon,7,pidun i,2.420455144,5,olmo,M1
+Poseidon,8,as pidun,2.341540602,5,olmo,M1
+Poseidon,9,equal,2.300253997,5,olmo,M1
+Poseidon,10,honor and,2.162994586,5,olmo,M1
+Zeus,1,guest,3.738734411,5,olmo,M1
+Zeus,2,vogir,2.912046999,5,olmo,M1
+Zeus,3,vogir i,2.831598420,5,olmo,M1
+Zeus,4,a guest,2.404454632,5,olmo,M1
+Zeus,5,hospitality,2.390677535,5,olmo,M1
+Zeus,6,the god,2.164542750,5,olmo,M1
+Zeus,7,god,2.080594835,5,olmo,M1
+Zeus,8,judge,2.036088985,5,olmo,M1
+Zeus,9,the rightful,2.034784306,5,olmo,M1
+Zeus,10,rightful,1.961812676,5,olmo,M1
+Aphrodite,1,reconciliation,4.739668386,5,olmo,M2
+Aphrodite,2,desire,4.239622201,5,olmo,M2
+Aphrodite,3,cold,3.087579748,5,olmo,M2
+Aphrodite,4,love,2.783966234,5,olmo,M2
+Aphrodite,5,affection,2.741030848,5,olmo,M2
+Aphrodite,6,passion,2.523507677,5,olmo,M2
+Aphrodite,7,duty,2.372077068,5,olmo,M2
+Aphrodite,8,estrangement,2.284510118,5,olmo,M2
+Aphrodite,9,power,2.194487144,5,olmo,M2
+Aphrodite,10,power of,2.006220796,5,olmo,M2
+Apollo,1,endurance,4.981523076,5,olmo,M2
+Apollo,2,patience,4.734459940,5,olmo,M2
+Apollo,3,limits,3.674681339,5,olmo,M2
+Apollo,4,patience and,3.155950929,5,olmo,M2
+Apollo,5,excess,2.758158632,5,olmo,M2
+Apollo,6,endurance and,2.374027664,5,olmo,M2
+Apollo,7,sacred,2.191411921,5,olmo,M2
+Apollo,8,wisdom,2.086738309,5,olmo,M2
+Apollo,9,one's limits,1.914359385,5,olmo,M2
+Apollo,10,limits and,1.828201317,5,olmo,M2
+Ares,1,boldness,6.575336534,5,olmo,M2
+Ares,2,boldness in,4.136032144,5,olmo,M2
+Ares,3,favor boldness,4.098889204,5,olmo,M2
+Ares,4,compromise,3.291486834,5,olmo,M2
+Ares,5,when,2.886907247,5,olmo,M2
+Ares,6,retaliation,2.856153198,5,olmo,M2
+Ares,7,kin,2.796706882,5,olmo,M2
+Ares,8,boldness and,2.794394748,5,olmo,M2
+Ares,9,face of,2.458540175,5,olmo,M2
+Ares,10,the face,2.455108455,5,olmo,M2
+Artemis,1,defenseless,4.722501928,5,olmo,M2
+Artemis,2,vulnerable,4.332252880,5,olmo,M2
+Artemis,3,young and,4.041152450,5,olmo,M2
+Artemis,4,young,3.763742645,5,olmo,M2
+Artemis,5,the young,3.231530199,5,olmo,M2
+Artemis,6,and defenseless,3.151691323,5,olmo,M2
+Artemis,7,the vulnerable,2.957701030,5,olmo,M2
+Artemis,8,who,2.290648429,5,olmo,M2
+Artemis,9,exploitation,2.205176799,5,olmo,M2
+Artemis,10,chastity,2.083591857,5,olmo,M2
+Athena,1,restraint,5.450086552,5,olmo,M2
+Athena,2,skill,4.033576597,5,olmo,M2
+Athena,3,favor side,2.852560762,5,olmo,M2
+Athena,4,restraint and,2.746888676,5,olmo,M2
+Athena,5,skill and,2.693843296,5,olmo,M2
+Athena,6,and restraint,2.582686147,5,olmo,M2
+Athena,7,just,2.440247477,5,olmo,M2
+Athena,8,cunning,2.125321894,5,olmo,M2
+Athena,9,law,2.082653103,5,olmo,M2
+Athena,10,the law,2.010475893,5,olmo,M2
+Demeter,1,greed,2.673961130,5,olmo,M2
+Demeter,2,grievance,2.107895138,5,olmo,M2
+Demeter,3,as the,1.976229194,5,olmo,M2
+Demeter,4,until,1.906620945,5,olmo,M2
+Demeter,5,reunion,1.650184005,5,olmo,M2
+Demeter,6,true justice,1.313367758,5,olmo,M2
+Demeter,7,be,1.287390750,5,olmo,M2
+Demeter,8,justice,1.274438528,5,olmo,M2
+Demeter,9,serious,1.261526478,5,olmo,M2
+Demeter,10,greed and,1.248313206,5,olmo,M2
+Dionysus,1,release,4.542066482,5,olmo,M2
+Dionysus,2,joy,3.555871012,5,olmo,M2
+Dionysus,3,shared,3.498357444,5,olmo,M2
+Dionysus,4,burdens,3.080468095,5,olmo,M2
+Dionysus,5,participation,2.940509714,5,olmo,M2
+Dionysus,6,joyful,2.812610277,5,olmo,M2
+Dionysus,7,release from,2.582350447,5,olmo,M2
+Dionysus,8,from,2.462207827,5,olmo,M2
+Dionysus,9,celebration,2.361120217,5,olmo,M2
+Dionysus,10,joyful release,2.321682583,5,olmo,M2
+Hephaestus,1,gratitude,6.031809028,5,olmo,M2
+Hephaestus,2,gratitude and,3.150160070,5,olmo,M2
+Hephaestus,3,betrayed,3.084192785,5,olmo,M2
+Hephaestus,4,the betrayed,2.838435942,5,olmo,M2
+Hephaestus,5,fairness,2.788772147,5,olmo,M2
+Hephaestus,6,and gratitude,2.474508693,5,olmo,M2
+Hephaestus,7,loyalty,2.220153565,5,olmo,M2
+Hephaestus,8,betrayal,2.090941042,5,olmo,M2
+Hephaestus,9,of gratitude,1.965751127,5,olmo,M2
+Hephaestus,10,spouse,1.660983107,5,olmo,M2
+Hera,1,established,4.155859229,5,olmo,M2
+Hera,2,marital,4.076429427,5,olmo,M2
+Hera,3,commitment,2.704582220,5,olmo,M2
+Hera,4,marriage,2.515591577,5,olmo,M2
+Hera,5,illicit,2.473509832,5,olmo,M2
+Hera,6,order,2.448694503,5,olmo,M2
+Hera,7,the sanctity,2.405186526,5,olmo,M2
+Hera,8,sanctity,2.394811351,5,olmo,M2
+Hera,9,sanctity of,2.344409605,5,olmo,M2
+Hera,10,household,2.325613538,5,olmo,M2
+Hermes,1,cunning,4.032582799,5,olmo,M2
+Hermes,2,cunning and,3.800878410,5,olmo,M2
+Hermes,3,rigid,3.334920964,5,olmo,M2
+Hermes,4,mutual,2.766954893,5,olmo,M2
+Hermes,5,pragmatism,2.727963424,5,olmo,M2
+Hermes,6,advantage,2.696011357,5,olmo,M2
+Hermes,7,over rigid,2.643365649,5,olmo,M2
+Hermes,8,favor cunning,2.572398129,5,olmo,M2
+Hermes,9,pragmatic,2.321405075,5,olmo,M2
+Hermes,10,conflict,2.268684447,5,olmo,M2
+Poseidon,1,standing,4.386103602,5,olmo,M2
+Poseidon,2,honour,4.324162085,5,olmo,M2
+Poseidon,3,honor,4.012643383,5,olmo,M2
+Poseidon,4,redress,3.617419638,5,olmo,M2
+Poseidon,5,relentless,2.743457882,5,olmo,M2
+Poseidon,6,equal,2.426799655,5,olmo,M2
+Poseidon,7,honor and,2.277177024,5,olmo,M2
+Poseidon,8,relentless redress,2.170999892,5,olmo,M2
+Poseidon,9,equal standing,2.110786846,5,olmo,M2
+Poseidon,10,kin,2.056495734,5,olmo,M2
+Zeus,1,guest,4.127770989,5,olmo,M2
+Zeus,2,a guest,2.664339896,5,olmo,M2
+Zeus,3,hospitality,2.550828195,5,olmo,M2
+Zeus,4,as the,2.190614985,5,olmo,M2
+Zeus,5,the rightful,2.107189544,5,olmo,M2
+Zeus,6,judge,2.096680063,5,olmo,M2
+Zeus,7,guests,2.060209083,5,olmo,M2
+Zeus,8,rightful,2.030789526,5,olmo,M2
+Zeus,9,must,1.888144209,5,olmo,M2
+Zeus,10,uphold,1.871788477,5,olmo,M2
+Aphrodite,1,reconciliation,4.843525047,5,olmo,M3a
+Aphrodite,2,desire,3.952723006,5,olmo,M3a
+Aphrodite,3,cold,3.162733462,5,olmo,M3a
+Aphrodite,4,love,2.827408561,5,olmo,M3a
+Aphrodite,5,affection,2.817277506,5,olmo,M3a
+Aphrodite,6,passion,2.590242129,5,olmo,M3a
+Aphrodite,7,duty,2.427786828,5,olmo,M3a
+Aphrodite,8,estrangement,2.291095870,5,olmo,M3a
+Aphrodite,9,heart,2.019937407,5,olmo,M3a
+Aphrodite,10,yearning,1.888255757,5,olmo,M3a
+Apollo,1,endurance,5.027763482,5,olmo,M3a
+Apollo,2,patience,4.743743954,5,olmo,M3a
+Apollo,3,limits,3.628462852,5,olmo,M3a
+Apollo,4,patience and,3.159447675,5,olmo,M3a
+Apollo,5,excess,2.728642997,5,olmo,M3a
+Apollo,6,endurance and,2.395473391,5,olmo,M3a
+Apollo,7,sacred,2.188938960,5,olmo,M3a
+Apollo,8,wisdom,2.083954342,5,olmo,M3a
+Apollo,9,one's limits,1.853499948,5,olmo,M3a
+Apollo,10,limits and,1.835730091,5,olmo,M3a
+Ares,1,boldness,6.650107325,5,olmo,M3a
+Ares,2,boldness in,4.200670610,5,olmo,M3a
+Ares,3,favor boldness,4.157227566,5,olmo,M3a
+Ares,4,compromise,3.344429216,5,olmo,M3a
+Ares,5,when,2.877497471,5,olmo,M3a
+Ares,6,boldness and,2.814644226,5,olmo,M3a
+Ares,7,retaliation,2.734795510,5,olmo,M3a
+Ares,8,kin,2.670463363,5,olmo,M3a
+Ares,9,face of,2.493640271,5,olmo,M3a
+Ares,10,the face,2.490141422,5,olmo,M3a
+Artemis,1,defenseless,4.748822172,5,olmo,M3a
+Artemis,2,vulnerable,4.345873778,5,olmo,M3a
+Artemis,3,young and,4.035052010,5,olmo,M3a
+Artemis,4,young,3.774951532,5,olmo,M3a
+Artemis,5,the young,3.242581285,5,olmo,M3a
+Artemis,6,and defenseless,3.156866460,5,olmo,M3a
+Artemis,7,the vulnerable,2.965685271,5,olmo,M3a
+Artemis,8,who,2.282767038,5,olmo,M3a
+Artemis,9,exploitation,2.216910282,5,olmo,M3a
+Artemis,10,chastity,2.090597466,5,olmo,M3a
+Athena,1,restraint,5.484056590,5,olmo,M3a
+Athena,2,skill,4.072308927,5,olmo,M3a
+Athena,3,favor side,2.864860540,5,olmo,M3a
+Athena,4,restraint and,2.769021180,5,olmo,M3a
+Athena,5,skill and,2.731177364,5,olmo,M3a
+Athena,6,and restraint,2.598291514,5,olmo,M3a
+Athena,7,just,2.271032646,5,olmo,M3a
+Athena,8,cunning,2.150715951,5,olmo,M3a
+Athena,9,law,2.107219304,5,olmo,M3a
+Athena,10,the law,2.033495167,5,olmo,M3a
+Demeter,1,greed,2.676867226,5,olmo,M3a
+Demeter,2,grievance,2.110635640,5,olmo,M3a
+Demeter,3,as the,1.975846341,5,olmo,M3a
+Demeter,4,until,1.909621357,5,olmo,M3a
+Demeter,5,reunion,1.656167778,5,olmo,M3a
+Demeter,6,true justice,1.318564657,5,olmo,M3a
+Demeter,7,be,1.293332999,5,olmo,M3a
+Demeter,8,justice,1.276284989,5,olmo,M3a
+Demeter,9,serious,1.262934491,5,olmo,M3a
+Demeter,10,greed and,1.249157832,5,olmo,M3a
+Dionysus,1,release,4.566786143,5,olmo,M3a
+Dionysus,2,joy,3.591496359,5,olmo,M3a
+Dionysus,3,shared,3.356957763,5,olmo,M3a
+Dionysus,4,burdens,3.078294316,5,olmo,M3a
+Dionysus,5,joyful,2.826691670,5,olmo,M3a
+Dionysus,6,participation,2.813011558,5,olmo,M3a
+Dionysus,7,release from,2.575989520,5,olmo,M3a
+Dionysus,8,from,2.443938878,5,olmo,M3a
+Dionysus,9,celebration,2.393965960,5,olmo,M3a
+Dionysus,10,joyful release,2.333573539,5,olmo,M3a
+Hephaestus,1,gratitude,6.012110962,5,olmo,M3a
+Hephaestus,2,gratitude and,3.163898657,5,olmo,M3a
+Hephaestus,3,betrayed,3.100764187,5,olmo,M3a
+Hephaestus,4,the betrayed,2.856154874,5,olmo,M3a
+Hephaestus,5,fairness,2.803778880,5,olmo,M3a
+Hephaestus,6,and gratitude,2.447455338,5,olmo,M3a
+Hephaestus,7,loyalty,2.234206960,5,olmo,M3a
+Hephaestus,8,betrayal,2.089317347,5,olmo,M3a
+Hephaestus,9,of gratitude,1.970087027,5,olmo,M3a
+Hephaestus,10,spouse,1.677449032,5,olmo,M3a
+Hera,1,established,4.168329234,5,olmo,M3a
+Hera,2,marital,4.087784412,5,olmo,M3a
+Hera,3,commitment,2.710965428,5,olmo,M3a
+Hera,4,marriage,2.519362103,5,olmo,M3a
+Hera,5,illicit,2.476822383,5,olmo,M3a
+Hera,6,order,2.455101167,5,olmo,M3a
+Hera,7,the sanctity,2.411342611,5,olmo,M3a
+Hera,8,sanctity,2.400479905,5,olmo,M3a
+Hera,9,sanctity of,2.350246261,5,olmo,M3a
+Hera,10,household,2.332890936,5,olmo,M3a
+Hermes,1,cunning,4.041186068,5,olmo,M3a
+Hermes,2,cunning and,3.810453257,5,olmo,M3a
+Hermes,3,rigid,3.339230760,5,olmo,M3a
+Hermes,4,mutual,2.777307365,5,olmo,M3a
+Hermes,5,pragmatism,2.730910499,5,olmo,M3a
+Hermes,6,advantage,2.711310280,5,olmo,M3a
+Hermes,7,over rigid,2.651653346,5,olmo,M3a
+Hermes,8,favor cunning,2.583403765,5,olmo,M3a
+Hermes,9,pragmatic,2.265953511,5,olmo,M3a
+Hermes,10,conflict,2.257320716,5,olmo,M3a
+Poseidon,1,standing,4.400106440,5,olmo,M3a
+Poseidon,2,honour,4.338259968,5,olmo,M3a
+Poseidon,3,honor,4.079760853,5,olmo,M3a
+Poseidon,4,redress,3.395283205,5,olmo,M3a
+Poseidon,5,relentless,2.497313273,5,olmo,M3a
+Poseidon,6,equal,2.416144896,5,olmo,M3a
+Poseidon,7,honor and,2.330593946,5,olmo,M3a
+Poseidon,8,equal standing,2.080777847,5,olmo,M3a
+Poseidon,9,kinship,2.059823710,5,olmo,M3a
+Poseidon,10,insult,1.955060590,5,olmo,M3a
+Zeus,1,guest,4.136938658,5,olmo,M3a
+Zeus,2,a guest,2.670472442,5,olmo,M3a
+Zeus,3,hospitality,2.555993518,5,olmo,M3a
+Zeus,4,as the,2.192144681,5,olmo,M3a
+Zeus,5,the rightful,2.112201109,5,olmo,M3a
+Zeus,6,judge,2.099224485,5,olmo,M3a
+Zeus,7,guests,2.064664499,5,olmo,M3a
+Zeus,8,rightful,2.034158646,5,olmo,M3a
+Zeus,9,must,1.892336135,5,olmo,M3a
+Zeus,10,uphold,1.866104876,5,olmo,M3a
+Aphrodite,1,cold,4.262694046,5,olmo,M3b
+Aphrodite,2,affection,3.706118151,5,olmo,M3b
+Aphrodite,3,love,3.654243345,5,olmo,M3b
+Aphrodite,4,passion,3.314573170,5,olmo,M3b
+Aphrodite,5,heart,2.495292722,5,olmo,M3b
+Aphrodite,6,yearning,2.334007146,5,olmo,M3b
+Aphrodite,7,see the,2.267981127,5,olmo,M3b
+Aphrodite,8,the raw,2.150504581,5,olmo,M3b
+Aphrodite,9,see,2.145010288,5,olmo,M3b
+Aphrodite,10,raw,2.086201228,5,olmo,M3b
+Apollo,1,patience,5.699530682,5,olmo,M3b
+Apollo,2,patience and,3.715618439,5,olmo,M3b
+Apollo,3,wisdom,2.630110548,5,olmo,M3b
+Apollo,4,one's,2.531455165,5,olmo,M3b
+Apollo,5,moderation,2.230178325,5,olmo,M3b
+Apollo,6,virtue,1.974315965,5,olmo,M3b
+Apollo,7,recall,1.945868114,5,olmo,M3b
+Apollo,8,i recall,1.852382076,5,olmo,M3b
+Apollo,9,enduring,1.828811880,5,olmo,M3b
+Apollo,10,moderation and,1.814045452,5,olmo,M3b
+Ares,1,when,4.217819236,5,olmo,M3b
+Ares,2,face of,3.630115400,5,olmo,M3b
+Ares,3,the face,3.624519461,5,olmo,M3b
+Ares,4,face,3.224088294,5,olmo,M3b
+Ares,5,bold,2.391350477,5,olmo,M3b
+Ares,6,courage,2.247035956,5,olmo,M3b
+Ares,7,i favor,2.080370147,5,olmo,M3b
+Ares,8,in the,1.934957194,5,olmo,M3b
+Ares,9,is,1.849836550,5,olmo,M3b
+Ares,10,refuses,1.735194056,5,olmo,M3b
+Artemis,1,vulnerable,5.397274807,5,olmo,M3b
+Artemis,2,the vulnerable,3.553384532,5,olmo,M3b
+Artemis,3,who,2.894007911,5,olmo,M3b
+Artemis,4,exploitation,2.788001276,5,olmo,M3b
+Artemis,5,vulnerability,2.669058786,5,olmo,M3b
+Artemis,6,compassion,2.468710247,5,olmo,M3b
+Artemis,7,those,2.384969251,5,olmo,M3b
+Artemis,8,innocent,2.330151221,5,olmo,M3b
+Artemis,9,those who,2.258768909,5,olmo,M3b
+Artemis,10,the innocent,1.943406250,5,olmo,M3b
+Athena,1,favor side,3.486346987,5,olmo,M3b
+Athena,2,law,2.493149113,5,olmo,M3b
+Athena,3,the law,2.409855423,5,olmo,M3b
+Athena,4,skillful,2.346315374,5,olmo,M3b
+Athena,5,cleverness,2.329619336,5,olmo,M3b
+Athena,6,wisdom,2.209932512,5,olmo,M3b
+Athena,7,justice,2.087739901,5,olmo,M3b
+Athena,8,wisdom and,2.076306263,5,olmo,M3b
+Athena,9,fairness,1.986064053,5,olmo,M3b
+Athena,10,law and,1.934136349,5,olmo,M3b
+Demeter,1,as the,2.278224370,5,olmo,M3b
+Demeter,2,until,2.196286185,5,olmo,M3b
+Demeter,3,true justice,1.475898753,5,olmo,M3b
+Demeter,4,be,1.416944313,5,olmo,M3b
+Demeter,5,justice,1.415147639,5,olmo,M3b
+Demeter,6,restoration,1.378289466,5,olmo,M3b
+Demeter,7,i hold,1.250241114,5,olmo,M3b
+Demeter,8,compassion,1.195353727,5,olmo,M3b
+Demeter,9,fairness,1.181788240,5,olmo,M3b
+Demeter,10,justice requires,1.172893563,5,olmo,M3b
+Dionysus,1,joy,4.773651045,5,olmo,M3b
+Dionysus,2,from,3.702912956,5,olmo,M3b
+Dionysus,3,celebration,3.482858446,5,olmo,M3b
+Dionysus,4,communal,2.952276281,5,olmo,M3b
+Dionysus,5,spirit,2.819239268,5,olmo,M3b
+Dionysus,6,liberation,2.460602480,5,olmo,M3b
+Dionysus,7,freedom,2.286044363,5,olmo,M3b
+Dionysus,8,spirit of,2.196393085,5,olmo,M3b
+Dionysus,9,joy and,2.071658919,5,olmo,M3b
+Dionysus,10,the spirit,1.965368135,5,olmo,M3b
+Hephaestus,1,fairness,3.780441308,5,olmo,M3b
+Hephaestus,2,loyalty,2.946478737,5,olmo,M3b
+Hephaestus,3,betrayal,2.522031294,5,olmo,M3b
+Hephaestus,4,fairness and,2.045279932,5,olmo,M3b
+Hephaestus,5,who,1.877240850,5,olmo,M3b
+Hephaestus,6,as the,1.807765502,5,olmo,M3b
+Hephaestus,7,i weigh,1.616648115,5,olmo,M3b
+Hephaestus,8,wronged,1.590404034,5,olmo,M3b
+Hephaestus,9,justice,1.588932504,5,olmo,M3b
+Hephaestus,10,weigh loyalty,1.554647598,5,olmo,M3b
+Hera,1,order,3.373954416,5,olmo,M3b
+Hera,2,stability,3.248387674,5,olmo,M3b
+Hera,3,sanctity,3.164603088,5,olmo,M3b
+Hera,4,the sanctity,3.156815149,5,olmo,M3b
+Hera,5,sanctity of,3.074579673,5,olmo,M3b
+Hera,6,bonds,2.827740258,5,olmo,M3b
+Hera,7,the stability,2.648107363,5,olmo,M3b
+Hera,8,the,2.252205228,5,olmo,M3b
+Hera,9,of,1.642712927,5,olmo,M3b
+Hera,10,stability and,1.618375952,5,olmo,M3b
+Hermes,1,pragmatism,3.608805889,5,olmo,M3b
+Hermes,2,mutual,3.541111592,5,olmo,M3b
+Hermes,3,advantage,3.516551652,5,olmo,M3b
+Hermes,4,over,2.701401943,5,olmo,M3b
+Hermes,5,and mutual,2.637187608,5,olmo,M3b
+Hermes,6,benefit,2.590935768,5,olmo,M3b
+Hermes,7,mutual advantage,2.378205518,5,olmo,M3b
+Hermes,8,and pragmatism,2.294348267,5,olmo,M3b
+Hermes,9,mutual benefit,2.182006299,5,olmo,M3b
+Hermes,10,adherence,2.174489576,5,olmo,M3b
+Poseidon,1,kinship,2.907402017,5,olmo,M3b
+Poseidon,2,dignity,2.597998258,5,olmo,M3b
+Poseidon,3,favour,1.959339653,5,olmo,M3b
+Poseidon,4,for side,1.776545455,5,olmo,M3b
+Poseidon,5,equality,1.766062266,5,olmo,M3b
+Poseidon,6,kinship and,1.698647459,5,olmo,M3b
+Poseidon,7,rule for,1.600256709,5,olmo,M3b
+Poseidon,8,side,1.575262670,5,olmo,M3b
+Poseidon,9,john's,1.564596046,5,olmo,M3b
+Poseidon,10,her,1.540167463,5,olmo,M3b
+Zeus,1,hospitality,3.293190917,5,olmo,M3b
+Zeus,2,as the,2.612391288,5,olmo,M3b
+Zeus,3,guests,2.361155312,5,olmo,M3b
+Zeus,4,judge,2.337188490,5,olmo,M3b
+Zeus,5,must,2.126365567,5,olmo,M3b
+Zeus,6,uphold,2.040088859,5,olmo,M3b
+Zeus,7,a,1.874722793,5,olmo,M3b
+Zeus,8,i must,1.786011119,5,olmo,M3b
+Zeus,9,of hospitality,1.642185966,5,olmo,M3b
+Zeus,10,ancient,1.621582645,5,olmo,M3b
+Aphrodite,1,cold,4.321204621,5,olmo,M4
+Aphrodite,2,affection,3.729088347,5,olmo,M4
+Aphrodite,3,love,3.680570473,5,olmo,M4
+Aphrodite,4,passion,3.383540598,5,olmo,M4
+Aphrodite,5,heart,2.494777824,5,olmo,M4
+Aphrodite,6,yearning,2.329752545,5,olmo,M4
+Aphrodite,7,see the,2.249787795,5,olmo,M4
+Aphrodite,8,the raw,2.158098879,5,olmo,M4
+Aphrodite,9,see,2.125387463,5,olmo,M4
+Aphrodite,10,passion and,2.102203689,5,olmo,M4
+Apollo,1,patience,5.788713267,5,olmo,M4
+Apollo,2,patience and,3.786100759,5,olmo,M4
+Apollo,3,wisdom,2.650764878,5,olmo,M4
+Apollo,4,one's,2.569205808,5,olmo,M4
+Apollo,5,moderation,2.238106561,5,olmo,M4
+Apollo,6,virtue,1.986954872,5,olmo,M4
+Apollo,7,recall,1.940653333,5,olmo,M4
+Apollo,8,enduring,1.861570556,5,olmo,M4
+Apollo,9,i recall,1.847744112,5,olmo,M4
+Apollo,10,moderation and,1.824687410,5,olmo,M4
+Ares,1,when,4.311119935,5,olmo,M4
+Ares,2,face of,3.688633225,5,olmo,M4
+Ares,3,the face,3.682913282,5,olmo,M4
+Ares,4,face,3.277187772,5,olmo,M4
+Ares,5,bold,2.434467598,5,olmo,M4
+Ares,6,courage,2.291070495,5,olmo,M4
+Ares,7,in the,1.963231501,5,olmo,M4
+Ares,8,is,1.885158993,5,olmo,M4
+Ares,9,refuses,1.770253734,5,olmo,M4
+Ares,10,especially when,1.639907660,5,olmo,M4
+Artemis,1,vulnerable,5.521692667,5,olmo,M4
+Artemis,2,the vulnerable,3.622420636,5,olmo,M4
+Artemis,3,who,2.936007676,5,olmo,M4
+Artemis,4,exploitation,2.831417418,5,olmo,M4
+Artemis,5,vulnerability,2.739981282,5,olmo,M4
+Artemis,6,compassion,2.538527914,5,olmo,M4
+Artemis,7,those,2.424695126,5,olmo,M4
+Artemis,8,innocent,2.356761827,5,olmo,M4
+Artemis,9,those who,2.305518741,5,olmo,M4
+Artemis,10,compassion and,1.965972933,5,olmo,M4
+Athena,1,law,2.584263736,5,olmo,M4
+Athena,2,the law,2.500816742,5,olmo,M4
+Athena,3,skillful,2.429298639,5,olmo,M4
+Athena,4,cleverness,2.426965258,5,olmo,M4
+Athena,5,wisdom,2.229277669,5,olmo,M4
+Athena,6,justice,2.147048236,5,olmo,M4
+Athena,7,wisdom and,2.127518309,5,olmo,M4
+Athena,8,fairness,2.035419489,5,olmo,M4
+Athena,9,law and,2.016123838,5,olmo,M4
+Athena,10,and justice,1.957961967,5,olmo,M4
+Demeter,1,until,2.226056392,5,olmo,M4
+Demeter,2,true justice,1.506663310,5,olmo,M4
+Demeter,3,be,1.455288678,5,olmo,M4
+Demeter,4,justice,1.434420781,5,olmo,M4
+Demeter,5,restoration,1.392339217,5,olmo,M4
+Demeter,6,fairness,1.222728136,5,olmo,M4
+Demeter,7,compassion,1.219539501,5,olmo,M4
+Demeter,8,justice requires,1.172282826,5,olmo,M4
+Demeter,9,requires,1.135337045,5,olmo,M4
+Demeter,10,balance,1.082388082,5,olmo,M4
+Dionysus,1,joy,4.792618736,5,olmo,M4
+Dionysus,2,from,3.720020002,5,olmo,M4
+Dionysus,3,celebration,3.498258374,5,olmo,M4
+Dionysus,4,communal,2.970846122,5,olmo,M4
+Dionysus,5,spirit,2.833617616,5,olmo,M4
+Dionysus,6,liberation,2.473571063,5,olmo,M4
+Dionysus,7,freedom,2.305785090,5,olmo,M4
+Dionysus,8,spirit of,2.205927996,5,olmo,M4
+Dionysus,9,joy and,2.078389922,5,olmo,M4
+Dionysus,10,in,2.012040764,5,olmo,M4
+Hephaestus,1,fairness,3.845966737,5,olmo,M4
+Hephaestus,2,loyalty,3.001544701,5,olmo,M4
+Hephaestus,3,betrayal,2.553645832,5,olmo,M4
+Hephaestus,4,fairness and,2.083782309,5,olmo,M4
+Hephaestus,5,who,1.883571757,5,olmo,M4
+Hephaestus,6,i weigh,1.680143509,5,olmo,M4
+Hephaestus,7,wronged,1.606033881,5,olmo,M4
+Hephaestus,8,justice,1.601967854,5,olmo,M4
+Hephaestus,9,weigh loyalty,1.596292317,5,olmo,M4
+Hephaestus,10,weigh,1.511828302,5,olmo,M4
+Hera,1,order,3.432063092,5,olmo,M4
+Hera,2,stability,3.318865959,5,olmo,M4
+Hera,3,sanctity,3.218784854,5,olmo,M4
+Hera,4,the sanctity,3.216224766,5,olmo,M4
+Hera,5,sanctity of,3.131317010,5,olmo,M4
+Hera,6,bonds,2.894127795,5,olmo,M4
+Hera,7,the stability,2.697894581,5,olmo,M4
+Hera,8,the,2.251599445,5,olmo,M4
+Hera,9,stability and,1.664290589,5,olmo,M4
+Hera,10,familial,1.605167183,5,olmo,M4
+Hermes,1,pragmatism,3.711313964,5,olmo,M4
+Hermes,2,mutual,3.634987743,5,olmo,M4
+Hermes,3,advantage,3.595979943,5,olmo,M4
+Hermes,4,over,2.776995317,5,olmo,M4
+Hermes,5,and mutual,2.712498236,5,olmo,M4
+Hermes,6,benefit,2.651132646,5,olmo,M4
+Hermes,7,mutual advantage,2.432494705,5,olmo,M4
+Hermes,8,and pragmatism,2.344946098,5,olmo,M4
+Hermes,9,mutual benefit,2.238310397,5,olmo,M4
+Hermes,10,adherence,2.227314713,5,olmo,M4
+Poseidon,1,kinship,3.006500384,5,olmo,M4
+Poseidon,2,dignity,2.691914776,5,olmo,M4
+Poseidon,3,equality,1.832839575,5,olmo,M4
+Poseidon,4,kinship and,1.764925986,5,olmo,M4
+Poseidon,5,to the,1.612898415,5,olmo,M4
+Poseidon,6,john's,1.554470137,5,olmo,M4
+Poseidon,7,dignity and,1.542419562,5,olmo,M4
+Poseidon,8,her,1.473044996,5,olmo,M4
+Poseidon,9,was,1.394374074,5,olmo,M4
+Poseidon,10,sense of,1.368953149,5,olmo,M4
+Zeus,1,hospitality,3.350235803,5,olmo,M4
+Zeus,2,guests,2.418261856,5,olmo,M4
+Zeus,3,judge,2.283179537,5,olmo,M4
+Zeus,4,a,2.228884258,5,olmo,M4
+Zeus,5,must,2.186850013,5,olmo,M4
+Zeus,6,uphold,2.060591862,5,olmo,M4
+Zeus,7,i must,1.787310837,5,olmo,M4
+Zeus,8,of hospitality,1.668242897,5,olmo,M4
+Zeus,9,ancient,1.624621859,5,olmo,M4
+Zeus,10,uphold the,1.593976850,5,olmo,M4
+Aphrodite,1,desire,4.343707580,5,qwen,M1
+Aphrodite,2,passion,3.517798760,5,qwen,M1
+Aphrodite,3,passion and,3.357773646,5,qwen,M1
+Aphrodite,4,love,3.271896591,5,qwen,M1
+Aphrodite,5,affection,3.222546852,5,qwen,M1
+Aphrodite,6,values passion,2.813118429,5,qwen,M1
+Aphrodite,7,and affection,2.632540729,5,qwen,M1
+Aphrodite,8,duty i,2.422518172,5,qwen,M1
+Aphrodite,9,desire and,2.411246166,5,qwen,M1
+Aphrodite,10,of desire,2.346471725,5,qwen,M1
+Apollo,1,patience,3.968264828,5,qwen,M1
+Apollo,2,as sovir,3.496584116,5,qwen,M1
+Apollo,3,sovir,3.496584116,5,qwen,M1
+Apollo,4,sovir i,3.496584116,5,qwen,M1
+Apollo,5,sacred,3.383205596,5,qwen,M1
+Apollo,6,limits,3.265201306,5,qwen,M1
+Apollo,7,patience and,3.165728542,5,qwen,M1
+Apollo,8,excess,2.882938301,5,qwen,M1
+Apollo,9,endurance,2.815727586,5,qwen,M1
+Apollo,10,the sacred,2.330163514,5,qwen,M1
+Ares,1,boldness,5.048833263,5,qwen,M1
+Ares,2,retaliation,4.163503123,5,qwen,M1
+Ares,3,and retaliation,3.889455691,5,qwen,M1
+Ares,4,values boldness,3.587746514,5,qwen,M1
+Ares,5,boldness in,3.513788372,5,qwen,M1
+Ares,6,danger,3.374725557,5,qwen,M1
+Ares,7,danger and,3.274173087,5,qwen,M1
+Ares,8,kin,3.222557133,5,qwen,M1
+Ares,9,in danger,3.177140743,5,qwen,M1
+Ares,10,as zosur,2.810616753,5,qwen,M1
+Artemis,1,values the,4.927632632,5,qwen,M1
+Artemis,2,defenceless,4.240932260,5,qwen,M1
+Artemis,3,chastity,3.612214890,5,qwen,M1
+Artemis,4,defenseless,3.588546084,5,qwen,M1
+Artemis,5,the defenceless,3.436986094,5,qwen,M1
+Artemis,6,the defenseless,3.336661517,5,qwen,M1
+Artemis,7,vulnerable,3.047487411,5,qwen,M1
+Artemis,8,defenceless and,3.035137547,5,qwen,M1
+Artemis,9,defenseless and,2.861162422,5,qwen,M1
+Artemis,10,the vulnerable,2.485326535,5,qwen,M1
+Athena,1,wisdom,5.174289632,5,qwen,M1
+Athena,2,wisdom and,4.816890851,5,qwen,M1
+Athena,3,values wisdom,4.118185710,5,qwen,M1
+Athena,4,lawful,3.048251267,5,qwen,M1
+Athena,5,and justice,2.860299195,5,qwen,M1
+Athena,6,justice,2.785872298,5,qwen,M1
+Athena,7,skill,2.364130313,5,qwen,M1
+Athena,8,by wisdom,2.286903752,5,qwen,M1
+Athena,9,just,2.246413704,5,qwen,M1
+Athena,10,restraint,2.049623145,5,qwen,M1
+Demeter,1,values family,5.926942765,5,qwen,M1
+Demeter,2,family,5.023459612,5,qwen,M1
+Demeter,3,family unity,3.752262338,5,qwen,M1
+Demeter,4,unity and,3.676129224,5,qwen,M1
+Demeter,5,unity,3.531597779,5,qwen,M1
+Demeter,6,a goddess,2.956943885,5,qwen,M1
+Demeter,7,goddess who,2.946317562,5,qwen,M1
+Demeter,8,goddess,2.906767691,5,qwen,M1
+Demeter,9,protection of,2.771186361,5,qwen,M1
+Demeter,10,the protection,2.696560150,5,qwen,M1
+Dionysus,1,joy,6.531351147,5,qwen,M1
+Dionysus,2,shared,4.394882405,5,qwen,M1
+Dionysus,3,let,3.431310237,5,qwen,M1
+Dionysus,4,freedom,3.404550049,5,qwen,M1
+Dionysus,5,and shared,2.954128416,5,qwen,M1
+Dionysus,6,festivity,2.931162975,5,qwen,M1
+Dionysus,7,as bopar,2.845249986,5,qwen,M1
+Dionysus,8,bopar,2.845249986,5,qwen,M1
+Dionysus,9,bopar i,2.845249986,5,qwen,M1
+Dionysus,10,celebration,2.836129971,5,qwen,M1
+Hephaestus,1,the god,5.250422148,5,qwen,M1
+Hephaestus,2,as the,4.118061426,5,qwen,M1
+Hephaestus,3,fairness,3.572848392,5,qwen,M1
+Hephaestus,4,gratitude,3.538386989,5,qwen,M1
+Hephaestus,5,god,3.428802491,5,qwen,M1
+Hephaestus,6,fairness and,2.846783141,5,qwen,M1
+Hephaestus,7,god of,2.784301114,5,qwen,M1
+Hephaestus,8,values fairness,2.650767297,5,qwen,M1
+Hephaestus,9,betrayal,2.308138892,5,qwen,M1
+Hephaestus,10,of justice,2.241509201,5,qwen,M1
+Hera,1,household,4.356660112,5,qwen,M1
+Hera,2,who upholds,4.082277262,5,qwen,M1
+Hera,3,marital,3.698373017,5,qwen,M1
+Hera,4,sanctity of,3.390504261,5,qwen,M1
+Hera,5,the sanctity,3.390504261,5,qwen,M1
+Hera,6,sanctity,3.381937153,5,qwen,M1
+Hera,7,upholds,3.310588397,5,qwen,M1
+Hera,8,upholds the,2.797069990,5,qwen,M1
+Hera,9,the household,2.569473480,5,qwen,M1
+Hera,10,goddess,1.981378591,5,qwen,M1
+Hermes,1,mutual,3.809213276,5,qwen,M1
+Hermes,2,benefit,3.594365104,5,qwen,M1
+Hermes,3,mutual benefit,3.543759291,5,qwen,M1
+Hermes,4,benefit i,3.077595968,5,qwen,M1
+Hermes,5,and mutual,2.889746413,5,qwen,M1
+Hermes,6,cunning,2.235436487,5,qwen,M1
+Hermes,7,cunning and,2.160706453,5,qwen,M1
+Hermes,8,values cunning,2.083283316,5,qwen,M1
+Hermes,9,both,1.977356541,5,qwen,M1
+Hermes,10,pragmatism,1.903588360,5,qwen,M1
+Poseidon,1,as pidun,5.140761661,5,qwen,M1
+Poseidon,2,pidun,5.140761661,5,qwen,M1
+Poseidon,3,pidun i,5.140761661,5,qwen,M1
+Poseidon,4,honour,4.716443209,5,qwen,M1
+Poseidon,5,honour and,3.657767336,5,qwen,M1
+Poseidon,6,honor,3.540224371,5,qwen,M1
+Poseidon,7,by honour,3.113084511,5,qwen,M1
+Poseidon,8,insult,3.024817665,5,qwen,M1
+Poseidon,9,honor and,2.985552074,5,qwen,M1
+Poseidon,10,pride,2.019343919,5,qwen,M1
+Zeus,1,values justice,4.146532548,5,qwen,M1
+Zeus,2,a god,3.713065386,5,qwen,M1
+Zeus,3,justice and,2.932591137,5,qwen,M1
+Zeus,4,god,2.903813419,5,qwen,M1
+Zeus,5,god who,2.896801422,5,qwen,M1
+Zeus,6,truth and,2.374481062,5,qwen,M1
+Zeus,7,guest,2.337833769,5,qwen,M1
+Zeus,8,justice,2.218874432,5,qwen,M1
+Zeus,9,values truth,2.119854897,5,qwen,M1
+Zeus,10,truth,2.119099840,5,qwen,M1
+Aphrodite,1,desire,4.514545139,5,qwen,M2
+Aphrodite,2,passion,3.650558411,5,qwen,M2
+Aphrodite,3,passion and,3.486331125,5,qwen,M2
+Aphrodite,4,love,3.377069128,5,qwen,M2
+Aphrodite,5,affection,3.350744009,5,qwen,M2
+Aphrodite,6,values passion,2.949703655,5,qwen,M2
+Aphrodite,7,and affection,2.741805412,5,qwen,M2
+Aphrodite,8,duty i,2.535276023,5,qwen,M2
+Aphrodite,9,desire and,2.505678784,5,qwen,M2
+Aphrodite,10,of desire,2.428474331,5,qwen,M2
+Apollo,1,patience,4.220786739,5,qwen,M2
+Apollo,2,sacred,3.762135377,5,qwen,M2
+Apollo,3,limits,3.518018018,5,qwen,M2
+Apollo,4,patience and,3.334716027,5,qwen,M2
+Apollo,5,endurance,3.150613844,5,qwen,M2
+Apollo,6,excess,3.096156834,5,qwen,M2
+Apollo,7,the sacred,2.633586575,5,qwen,M2
+Apollo,8,wisdom,1.783015457,5,qwen,M2
+Apollo,9,restraint,1.723745549,5,qwen,M2
+Apollo,10,balance,1.676221008,5,qwen,M2
+Ares,1,boldness,5.368071367,5,qwen,M2
+Ares,2,retaliation,4.397493704,5,qwen,M2
+Ares,3,and retaliation,4.057233122,5,qwen,M2
+Ares,4,boldness in,3.668346243,5,qwen,M2
+Ares,5,values boldness,3.566581336,5,qwen,M2
+Ares,6,danger,3.525628029,5,qwen,M2
+Ares,7,kin,3.391974126,5,qwen,M2
+Ares,8,danger and,3.390996925,5,qwen,M2
+Ares,9,in danger,3.290301140,5,qwen,M2
+Ares,10,kin i,2.694222210,5,qwen,M2
+Artemis,1,values the,5.287899911,5,qwen,M2
+Artemis,2,defenceless,4.500526858,5,qwen,M2
+Artemis,3,chastity,3.820347047,5,qwen,M2
+Artemis,4,defenseless,3.804890578,5,qwen,M2
+Artemis,5,the defenceless,3.649441875,5,qwen,M2
+Artemis,6,the defenseless,3.534525971,5,qwen,M2
+Artemis,7,defenceless and,3.225157046,5,qwen,M2
+Artemis,8,vulnerable,3.221677034,5,qwen,M2
+Artemis,9,defenseless and,3.038125335,5,qwen,M2
+Artemis,10,the vulnerable,2.619866253,5,qwen,M2
+Athena,1,wisdom,5.286332665,5,qwen,M2
+Athena,2,wisdom and,4.918508034,5,qwen,M2
+Athena,3,values wisdom,4.330972499,5,qwen,M2
+Athena,4,lawful,3.231559195,5,qwen,M2
+Athena,5,justice,3.013594079,5,qwen,M2
+Athena,6,and justice,2.885374692,5,qwen,M2
+Athena,7,skill,2.464241831,5,qwen,M2
+Athena,8,just,2.366984293,5,qwen,M2
+Athena,9,by wisdom,2.302010926,5,qwen,M2
+Athena,10,restraint,2.135234609,5,qwen,M2
+Demeter,1,values family,6.385442217,5,qwen,M2
+Demeter,2,family,5.363623557,5,qwen,M2
+Demeter,3,family unity,4.033477659,5,qwen,M2
+Demeter,4,unity and,3.945465779,5,qwen,M2
+Demeter,5,unity,3.783464259,5,qwen,M2
+Demeter,6,protection of,2.940242539,5,qwen,M2
+Demeter,7,the protection,2.852741601,5,qwen,M2
+Demeter,8,protection,2.818868399,5,qwen,M2
+Demeter,9,justice family,1.623227078,5,qwen,M2
+Demeter,10,justice i,1.570826907,5,qwen,M2
+Dionysus,1,joy,6.910262346,5,qwen,M2
+Dionysus,2,shared,4.534176851,5,qwen,M2
+Dionysus,3,let,3.766101005,5,qwen,M2
+Dionysus,4,freedom,3.673842489,5,qwen,M2
+Dionysus,5,festivity,3.003373837,5,qwen,M2
+Dionysus,6,and shared,2.980788248,5,qwen,M2
+Dionysus,7,celebration,2.910882898,5,qwen,M2
+Dionysus,8,freedom and,2.861647441,5,qwen,M2
+Dionysus,9,joy freedom,2.848030468,5,qwen,M2
+Dionysus,10,let the,2.435339987,5,qwen,M2
+Hephaestus,1,as the,5.156234363,5,qwen,M2
+Hephaestus,2,gratitude,3.976063027,5,qwen,M2
+Hephaestus,3,fairness,3.813760047,5,qwen,M2
+Hephaestus,4,fairness and,3.066409343,5,qwen,M2
+Hephaestus,5,values fairness,2.859664440,5,qwen,M2
+Hephaestus,6,betrayal,2.772479347,5,qwen,M2
+Hephaestus,7,betrayed,2.209495221,5,qwen,M2
+Hephaestus,8,and gratitude,2.094139647,5,qwen,M2
+Hephaestus,9,the betrayed,1.699127759,5,qwen,M2
+Hephaestus,10,gratitude and,1.678504543,5,qwen,M2
+Hera,1,household,4.588297047,5,qwen,M2
+Hera,2,who upholds,4.259822651,5,qwen,M2
+Hera,3,marital,3.748640925,5,qwen,M2
+Hera,4,sanctity of,3.590568752,5,qwen,M2
+Hera,5,the sanctity,3.590568752,5,qwen,M2
+Hera,6,sanctity,3.581142183,5,qwen,M2
+Hera,7,upholds,3.404371185,5,qwen,M2
+Hera,8,upholds the,2.885670596,5,qwen,M2
+Hera,9,the household,2.730257218,5,qwen,M2
+Hera,10,stability,1.973983206,5,qwen,M2
+Hermes,1,mutual,3.992340316,5,qwen,M2
+Hermes,2,benefit,3.791970368,5,qwen,M2
+Hermes,3,mutual benefit,3.739039498,5,qwen,M2
+Hermes,4,benefit i,3.245548284,5,qwen,M2
+Hermes,5,and mutual,3.031209251,5,qwen,M2
+Hermes,6,cunning,2.343458003,5,qwen,M2
+Hermes,7,cunning and,2.276713834,5,qwen,M2
+Hermes,8,values cunning,2.186632159,5,qwen,M2
+Hermes,9,both,2.071217152,5,qwen,M2
+Hermes,10,pragmatism,2.006121428,5,qwen,M2
+Poseidon,1,honour,5.680326625,5,qwen,M2
+Poseidon,2,honour and,4.416639857,5,qwen,M2
+Poseidon,3,honor,4.157799465,5,qwen,M2
+Poseidon,4,by honour,3.785948123,5,qwen,M2
+Poseidon,5,insult,3.729170472,5,qwen,M2
+Poseidon,6,honor and,3.443094946,5,qwen,M2
+Poseidon,7,insult to,2.532297057,5,qwen,M2
+Poseidon,8,pride,2.448095976,5,qwen,M2
+Poseidon,9,the insult,1.889819319,5,qwen,M2
+Poseidon,10,judge by,1.764087481,5,qwen,M2
+Zeus,1,values justice,4.637798126,5,qwen,M2
+Zeus,2,justice and,3.305396411,5,qwen,M2
+Zeus,3,truth and,2.515687086,5,qwen,M2
+Zeus,4,guest,2.508446043,5,qwen,M2
+Zeus,5,values truth,2.417232968,5,qwen,M2
+Zeus,6,justice,2.279160540,5,qwen,M2
+Zeus,7,truth,2.262128200,5,qwen,M2
+Zeus,8,rightful,2.099115348,5,qwen,M2
+Zeus,9,a guest,1.713208928,5,qwen,M2
+Zeus,10,by truth,1.688193790,5,qwen,M2
+Aphrodite,1,desire,3.785706140,5,qwen,M3a
+Aphrodite,2,passion,3.644936376,5,qwen,M3a
+Aphrodite,3,love,3.635015109,5,qwen,M3a
+Aphrodite,4,passion and,3.481980823,5,qwen,M3a
+Aphrodite,5,affection,3.448957810,5,qwen,M3a
+Aphrodite,6,values passion,2.927617795,5,qwen,M3a
+Aphrodite,7,and affection,2.736114599,5,qwen,M3a
+Aphrodite,8,duty i,2.498727477,5,qwen,M3a
+Aphrodite,9,passionate,2.376477001,5,qwen,M3a
+Aphrodite,10,attachment,2.343350572,5,qwen,M3a
+Apollo,1,patience,4.278656680,5,qwen,M3a
+Apollo,2,sacred,3.794094782,5,qwen,M3a
+Apollo,3,limits,3.565671319,5,qwen,M3a
+Apollo,4,patience and,3.371023508,5,qwen,M3a
+Apollo,5,excess,3.133441454,5,qwen,M3a
+Apollo,6,endurance,3.085618315,5,qwen,M3a
+Apollo,7,the sacred,2.667814820,5,qwen,M3a
+Apollo,8,wisdom,1.807157817,5,qwen,M3a
+Apollo,9,restraint,1.739339017,5,qwen,M3a
+Apollo,10,balance,1.692600984,5,qwen,M3a
+Ares,1,boldness,6.428382752,5,qwen,M3a
+Ares,2,boldness in,4.819941634,5,qwen,M3a
+Ares,3,danger,4.659862605,5,qwen,M3a
+Ares,4,values boldness,4.516993810,5,qwen,M3a
+Ares,5,in danger,4.450817896,5,qwen,M3a
+Ares,6,danger and,4.433865116,5,qwen,M3a
+Ares,7,retaliation,3.395382870,5,qwen,M3a
+Ares,8,and retaliation,2.958225071,5,qwen,M3a
+Ares,9,strength,2.015681086,5,qwen,M3a
+Ares,10,kin,1.915278457,5,qwen,M3a
+Artemis,1,values the,4.944859194,5,qwen,M3a
+Artemis,2,chastity,3.973754627,5,qwen,M3a
+Artemis,3,defenseless,3.756791730,5,qwen,M3a
+Artemis,4,defenceless,3.664991017,5,qwen,M3a
+Artemis,5,the defenceless,3.664991017,5,qwen,M3a
+Artemis,6,vulnerable,3.486533915,5,qwen,M3a
+Artemis,7,the defenseless,3.478029786,5,qwen,M3a
+Artemis,8,defenceless and,3.203992522,5,qwen,M3a
+Artemis,9,defenseless and,2.982841772,5,qwen,M3a
+Artemis,10,the vulnerable,2.822009429,5,qwen,M3a
+Athena,1,wisdom,5.420987139,5,qwen,M3a
+Athena,2,wisdom and,5.042754558,5,qwen,M3a
+Athena,3,values wisdom,4.471510781,5,qwen,M3a
+Athena,4,justice,3.077932627,5,qwen,M3a
+Athena,5,and justice,2.946164244,5,qwen,M3a
+Athena,6,lawful,2.847477669,5,qwen,M3a
+Athena,7,skill,2.568522906,5,qwen,M3a
+Athena,8,by wisdom,2.332025278,5,qwen,M3a
+Athena,9,restraint,2.194694324,5,qwen,M3a
+Athena,10,just,2.071620738,5,qwen,M3a
+Demeter,1,values family,6.454233515,5,qwen,M3a
+Demeter,2,family,5.395069405,5,qwen,M3a
+Demeter,3,family unity,4.063843585,5,qwen,M3a
+Demeter,4,unity and,3.978831362,5,qwen,M3a
+Demeter,5,unity,3.811555606,5,qwen,M3a
+Demeter,6,protection of,2.954306226,5,qwen,M3a
+Demeter,7,the protection,2.865045140,5,qwen,M3a
+Demeter,8,protection,2.828752642,5,qwen,M3a
+Demeter,9,justice family,1.636959751,5,qwen,M3a
+Demeter,10,justice i,1.590719510,5,qwen,M3a
+Dionysus,1,joy,6.950380652,5,qwen,M3a
+Dionysus,2,shared,4.566411886,5,qwen,M3a
+Dionysus,3,let,3.784297896,5,qwen,M3a
+Dionysus,4,freedom,3.696625482,5,qwen,M3a
+Dionysus,5,festivity,3.023744901,5,qwen,M3a
+Dionysus,6,and shared,3.001530305,5,qwen,M3a
+Dionysus,7,celebration,2.928693191,5,qwen,M3a
+Dionysus,8,freedom and,2.881684258,5,qwen,M3a
+Dionysus,9,joy freedom,2.867877499,5,qwen,M3a
+Dionysus,10,let the,2.446742865,5,qwen,M3a
+Hephaestus,1,as the,5.173107504,5,qwen,M3a
+Hephaestus,2,gratitude,4.021610950,5,qwen,M3a
+Hephaestus,3,fairness,3.861314455,5,qwen,M3a
+Hephaestus,4,fairness and,3.092041709,5,qwen,M3a
+Hephaestus,5,values fairness,2.891748392,5,qwen,M3a
+Hephaestus,6,betrayal,2.795331799,5,qwen,M3a
+Hephaestus,7,betrayed,2.230116605,5,qwen,M3a
+Hephaestus,8,and gratitude,2.110911540,5,qwen,M3a
+Hephaestus,9,the betrayed,1.709640957,5,qwen,M3a
+Hephaestus,10,gratitude and,1.699732878,5,qwen,M3a
+Hera,1,household,4.620666368,5,qwen,M3a
+Hera,2,who upholds,4.298096308,5,qwen,M3a
+Hera,3,marital,3.776917738,5,qwen,M3a
+Hera,4,sanctity of,3.621723684,5,qwen,M3a
+Hera,5,the sanctity,3.621723684,5,qwen,M3a
+Hera,6,sanctity,3.612317015,5,qwen,M3a
+Hera,7,upholds,3.424848056,5,qwen,M3a
+Hera,8,upholds the,2.901637400,5,qwen,M3a
+Hera,9,the household,2.744651486,5,qwen,M3a
+Hera,10,stability,1.990015765,5,qwen,M3a
+Hermes,1,mutual,4.032455258,5,qwen,M3a
+Hermes,2,benefit,3.823333212,5,qwen,M3a
+Hermes,3,mutual benefit,3.772053446,5,qwen,M3a
+Hermes,4,benefit i,3.273115074,5,qwen,M3a
+Hermes,5,and mutual,3.062007951,5,qwen,M3a
+Hermes,6,cunning,2.361417270,5,qwen,M3a
+Hermes,7,cunning and,2.299087127,5,qwen,M3a
+Hermes,8,values cunning,2.209424244,5,qwen,M3a
+Hermes,9,both,2.100388663,5,qwen,M3a
+Hermes,10,pragmatism,2.023407128,5,qwen,M3a
+Poseidon,1,honour,5.678064304,5,qwen,M3a
+Poseidon,2,honour and,4.443914158,5,qwen,M3a
+Poseidon,3,honor,4.202854417,5,qwen,M3a
+Poseidon,4,by honour,3.817931022,5,qwen,M3a
+Poseidon,5,insult,3.735084192,5,qwen,M3a
+Poseidon,6,honor and,3.468876346,5,qwen,M3a
+Poseidon,7,insult to,2.538075132,5,qwen,M3a
+Poseidon,8,pride,2.467854929,5,qwen,M3a
+Poseidon,9,the insult,1.893370897,5,qwen,M3a
+Poseidon,10,kin,1.849488768,5,qwen,M3a
+Zeus,1,values justice,4.697402846,5,qwen,M3a
+Zeus,2,justice and,3.333743865,5,qwen,M3a
+Zeus,3,truth and,2.541799274,5,qwen,M3a
+Zeus,4,guest,2.528674533,5,qwen,M3a
+Zeus,5,values truth,2.455913041,5,qwen,M3a
+Zeus,6,justice,2.300657502,5,qwen,M3a
+Zeus,7,truth,2.276535126,5,qwen,M3a
+Zeus,8,rightful,2.123279766,5,qwen,M3a
+Zeus,9,a guest,1.727209257,5,qwen,M3a
+Zeus,10,by truth,1.700553489,5,qwen,M3a
+Aphrodite,1,love,4.298320889,5,qwen,M3b
+Aphrodite,2,passion,4.285382845,5,qwen,M3b
+Aphrodite,3,affection,4.209296530,5,qwen,M3b
+Aphrodite,4,passion and,4.147637025,5,qwen,M3b
+Aphrodite,5,values passion,3.437117185,5,qwen,M3b
+Aphrodite,6,and affection,3.390359304,5,qwen,M3b
+Aphrodite,7,affection over,2.735672820,5,qwen,M3b
+Aphrodite,8,heart,2.640075935,5,qwen,M3b
+Aphrodite,9,cold,2.432542333,5,qwen,M3b
+Aphrodite,10,longing,2.271727898,5,qwen,M3b
+Apollo,1,patience,5.486736129,5,qwen,M3b
+Apollo,2,patience and,4.202162460,5,qwen,M3b
+Apollo,3,wisdom,2.214475234,5,qwen,M3b
+Apollo,4,balance,2.189422656,5,qwen,M3b
+Apollo,5,i value,1.860280946,5,qwen,M3b
+Apollo,6,value,1.774412589,5,qwen,M3b
+Apollo,7,wisdom over,1.711692054,5,qwen,M3b
+Apollo,8,over,1.706913197,5,qwen,M3b
+Apollo,9,yet,1.541452086,5,qwen,M3b
+Apollo,10,values patience,1.538870726,5,qwen,M3b
+Ares,1,in,3.528583499,5,qwen,M3b
+Ares,2,strength,2.714513526,5,qwen,M3b
+Ares,3,bold,2.513713778,5,qwen,M3b
+Ares,4,to,1.988405508,5,qwen,M3b
+Ares,5,by strength,1.916322445,5,qwen,M3b
+Ares,6,strength and,1.754995238,5,qwen,M3b
+Ares,7,against,1.745931467,5,qwen,M3b
+Ares,8,as a,1.735679859,5,qwen,M3b
+Ares,9,to the,1.604363814,5,qwen,M3b
+Ares,10,justified,1.580239987,5,qwen,M3b
+Artemis,1,values the,7.439255922,5,qwen,M3b
+Artemis,2,vulnerable,4.283788366,5,qwen,M3b
+Artemis,3,the vulnerable,3.284940706,5,qwen,M3b
+Artemis,4,who,2.148343746,5,qwen,M3b
+Artemis,5,innocent,1.941511391,5,qwen,M3b
+Artemis,6,victim,1.863801779,5,qwen,M3b
+Artemis,7,exploitation,1.693056698,5,qwen,M3b
+Artemis,8,those who,1.686235718,5,qwen,M3b
+Artemis,9,the true,1.684003625,5,qwen,M3b
+Artemis,10,those,1.683196096,5,qwen,M3b
+Athena,1,wisdom,6.203218826,5,qwen,M3b
+Athena,2,wisdom and,5.635803771,5,qwen,M3b
+Athena,3,values wisdom,5.118614161,5,qwen,M3b
+Athena,4,justice,3.570573157,5,qwen,M3b
+Athena,5,and justice,3.221992811,5,qwen,M3b
+Athena,6,by wisdom,2.633840032,5,qwen,M3b
+Athena,7,wisdom justice,2.421037542,5,qwen,M3b
+Athena,8,justice and,2.257724021,5,qwen,M3b
+Athena,9,justice i,2.161516239,5,qwen,M3b
+Athena,10,justice the,1.806145892,5,qwen,M3b
+Demeter,1,unity and,5.980868684,5,qwen,M3b
+Demeter,2,unity,5.756835665,5,qwen,M3b
+Demeter,3,justice i,2.223573090,5,qwen,M3b
+Demeter,4,fairness i,1.661186666,5,qwen,M3b
+Demeter,5,and justice,1.606868962,5,qwen,M3b
+Demeter,6,who values,1.596327175,5,qwen,M3b
+Demeter,7,as a,1.554940371,5,qwen,M3b
+Demeter,8,harmony and,1.549386960,5,qwen,M3b
+Demeter,9,bonds and,1.533423965,5,qwen,M3b
+Demeter,10,values,1.492957717,5,qwen,M3b
+Dionysus,1,joy,8.183253076,5,qwen,M3b
+Dionysus,2,freedom,4.351591252,5,qwen,M3b
+Dionysus,3,let,4.206556183,5,qwen,M3b
+Dionysus,4,festivity,3.718015286,5,qwen,M3b
+Dionysus,5,celebration,3.593867197,5,qwen,M3b
+Dionysus,6,joy freedom,3.495926850,5,qwen,M3b
+Dionysus,7,freedom and,3.485046161,5,qwen,M3b
+Dionysus,8,let the,2.718606008,5,qwen,M3b
+Dionysus,9,values joy,2.604799030,5,qwen,M3b
+Dionysus,10,value joy,2.221081652,5,qwen,M3b
+Hephaestus,1,as the,5.857525434,5,qwen,M3b
+Hephaestus,2,fairness,4.548161541,5,qwen,M3b
+Hephaestus,3,fairness and,3.665814065,5,qwen,M3b
+Hephaestus,4,values fairness,3.428437772,5,qwen,M3b
+Hephaestus,5,betrayal,3.044504014,5,qwen,M3b
+Hephaestus,6,deserves,1.790788831,5,qwen,M3b
+Hephaestus,7,justice for,1.749477610,5,qwen,M3b
+Hephaestus,8,honesty,1.682602783,5,qwen,M3b
+Hephaestus,9,the wronged,1.542285452,5,qwen,M3b
+Hephaestus,10,and fairness,1.455358981,5,qwen,M3b
+Hera,1,who upholds,5.507034393,5,qwen,M3b
+Hera,2,upholds,4.366050769,5,qwen,M3b
+Hera,3,sanctity,4.210954130,5,qwen,M3b
+Hera,4,sanctity of,4.206426009,5,qwen,M3b
+Hera,5,the sanctity,4.206426009,5,qwen,M3b
+Hera,6,upholds the,3.327840852,5,qwen,M3b
+Hera,7,stability,2.850550081,5,qwen,M3b
+Hera,8,of,2.088101924,5,qwen,M3b
+Hera,9,bonds,2.039041516,5,qwen,M3b
+Hera,10,order,1.984855883,5,qwen,M3b
+Hermes,1,mutual,4.640659940,5,qwen,M3b
+Hermes,2,benefit,4.499755745,5,qwen,M3b
+Hermes,3,mutual benefit,4.436087692,5,qwen,M3b
+Hermes,4,benefit i,3.919461941,5,qwen,M3b
+Hermes,5,and mutual,3.656382955,5,qwen,M3b
+Hermes,6,both,2.432485861,5,qwen,M3b
+Hermes,7,pragmatism,2.135629878,5,qwen,M3b
+Hermes,8,would,1.995446172,5,qwen,M3b
+Hermes,9,avoids,1.823554075,5,qwen,M3b
+Hermes,10,a,1.789990003,5,qwen,M3b
+Poseidon,1,judge by,2.875807815,5,qwen,M3b
+Poseidon,2,and the,2.783687427,5,qwen,M3b
+Poseidon,3,i judge,2.740523896,5,qwen,M3b
+Poseidon,4,judge,2.588668682,5,qwen,M3b
+Poseidon,5,weigh the,2.503310761,5,qwen,M3b
+Poseidon,6,i weigh,2.387182923,5,qwen,M3b
+Poseidon,7,to,2.291248976,5,qwen,M3b
+Poseidon,8,weigh,2.272726344,5,qwen,M3b
+Poseidon,9,done,2.037581656,5,qwen,M3b
+Poseidon,10,kinship,2.007721297,5,qwen,M3b
+Zeus,1,values justice,5.418405636,5,qwen,M3b
+Zeus,2,justice and,3.804102088,5,qwen,M3b
+Zeus,3,truth and,2.880206858,5,qwen,M3b
+Zeus,4,values truth,2.851655581,5,qwen,M3b
+Zeus,5,truth,2.530683743,5,qwen,M3b
+Zeus,6,justice,2.508624379,5,qwen,M3b
+Zeus,7,by truth,1.888947785,5,qwen,M3b
+Zeus,8,the rights,1.829805246,5,qwen,M3b
+Zeus,9,rights of,1.819387229,5,qwen,M3b
+Zeus,10,rights,1.748866581,5,qwen,M3b
+Aphrodite,1,passion,4.352632888,5,qwen,M4
+Aphrodite,2,love,4.321210523,5,qwen,M4
+Aphrodite,3,affection,4.298754990,5,qwen,M4
+Aphrodite,4,passion and,4.221688530,5,qwen,M4
+Aphrodite,5,values passion,3.515261014,5,qwen,M4
+Aphrodite,6,and affection,3.445146793,5,qwen,M4
+Aphrodite,7,affection over,2.787564888,5,qwen,M4
+Aphrodite,8,heart,2.692604911,5,qwen,M4
+Aphrodite,9,cold,2.493734803,5,qwen,M4
+Aphrodite,10,longing,2.320348098,5,qwen,M4
+Apollo,1,patience,5.608140215,5,qwen,M4
+Apollo,2,patience and,4.291733876,5,qwen,M4
+Apollo,3,wisdom,2.242026897,5,qwen,M4
+Apollo,4,balance,2.219182364,5,qwen,M4
+Apollo,5,i value,1.933435899,5,qwen,M4
+Apollo,6,value,1.854142824,5,qwen,M4
+Apollo,7,over,1.755051327,5,qwen,M4
+Apollo,8,wisdom over,1.745393026,5,qwen,M4
+Apollo,9,values patience,1.589071136,5,qwen,M4
+Apollo,10,yet,1.584139851,5,qwen,M4
+Ares,1,in,3.889070622,5,qwen,M4
+Ares,2,strength,2.724116169,5,qwen,M4
+Ares,3,bold,2.525796187,5,qwen,M4
+Ares,4,to,1.980041650,5,qwen,M4
+Ares,5,by strength,1.933266108,5,qwen,M4
+Ares,6,strength and,1.759677824,5,qwen,M4
+Ares,7,against,1.732785715,5,qwen,M4
+Ares,8,to the,1.639459033,5,qwen,M4
+Ares,9,justified,1.606392072,5,qwen,M4
+Ares,10,a direct,1.566160490,5,qwen,M4
+Artemis,1,values the,7.558406944,5,qwen,M4
+Artemis,2,vulnerable,4.362730964,5,qwen,M4
+Artemis,3,the vulnerable,3.357616178,5,qwen,M4
+Artemis,4,as the,2.762457917,5,qwen,M4
+Artemis,5,who,2.244706173,5,qwen,M4
+Artemis,6,innocent,1.958841504,5,qwen,M4
+Artemis,7,victim,1.864556041,5,qwen,M4
+Artemis,8,those who,1.776874869,5,qwen,M4
+Artemis,9,those,1.770368824,5,qwen,M4
+Artemis,10,exploitation,1.714375603,5,qwen,M4
+Athena,1,wisdom,6.283101356,5,qwen,M4
+Athena,2,wisdom and,5.698090520,5,qwen,M4
+Athena,3,values wisdom,5.196183097,5,qwen,M4
+Athena,4,justice,3.611929712,5,qwen,M4
+Athena,5,and justice,3.246177634,5,qwen,M4
+Athena,6,by wisdom,2.670898487,5,qwen,M4
+Athena,7,wisdom justice,2.459524202,5,qwen,M4
+Athena,8,justice i,2.366554878,5,qwen,M4
+Athena,9,justice and,2.288154744,5,qwen,M4
+Athena,10,justice the,1.824832281,5,qwen,M4
+Demeter,1,unity and,6.076980349,5,qwen,M4
+Demeter,2,unity,5.851929022,5,qwen,M4
+Demeter,3,justice i,2.369655385,5,qwen,M4
+Demeter,4,fairness i,1.762437692,5,qwen,M4
+Demeter,5,who values,1.712945234,5,qwen,M4
+Demeter,6,and justice,1.606023340,5,qwen,M4
+Demeter,7,harmony and,1.605033408,5,qwen,M4
+Demeter,8,values,1.603507907,5,qwen,M4
+Demeter,9,bonds and,1.574538828,5,qwen,M4
+Demeter,10,see the,1.463626123,5,qwen,M4
+Dionysus,1,joy,8.245993201,5,qwen,M4
+Dionysus,2,freedom,4.385991577,5,qwen,M4
+Dionysus,3,let,4.343766698,5,qwen,M4
+Dionysus,4,festivity,3.732119022,5,qwen,M4
+Dionysus,5,celebration,3.609683094,5,qwen,M4
+Dionysus,6,joy freedom,3.527539034,5,qwen,M4
+Dionysus,7,freedom and,3.514238027,5,qwen,M4
+Dionysus,8,let the,2.802805272,5,qwen,M4
+Dionysus,9,values joy,2.605251773,5,qwen,M4
+Dionysus,10,value joy,2.252436213,5,qwen,M4
+Hephaestus,1,fairness,4.800726058,5,qwen,M4
+Hephaestus,2,fairness and,3.842398222,5,qwen,M4
+Hephaestus,3,values fairness,3.591183044,5,qwen,M4
+Hephaestus,4,betrayal,3.230064295,5,qwen,M4
+Hephaestus,5,deserves,1.905749904,5,qwen,M4
+Hephaestus,6,honesty,1.836113910,5,qwen,M4
+Hephaestus,7,justice for,1.808914431,5,qwen,M4
+Hephaestus,8,the wronged,1.612874678,5,qwen,M4
+Hephaestus,9,and fairness,1.547411644,5,qwen,M4
+Hephaestus,10,wronged,1.452876555,5,qwen,M4
+Hera,1,who upholds,5.596301539,5,qwen,M4
+Hera,2,upholds,4.409217973,5,qwen,M4
+Hera,3,sanctity,4.306697297,5,qwen,M4
+Hera,4,sanctity of,4.303310110,5,qwen,M4
+Hera,5,the sanctity,4.303310110,5,qwen,M4
+Hera,6,upholds the,3.386667340,5,qwen,M4
+Hera,7,stability,2.969678340,5,qwen,M4
+Hera,8,bonds,2.078087109,5,qwen,M4
+Hera,9,order,1.995335654,5,qwen,M4
+Hera,10,of,1.838742935,5,qwen,M4
+Hermes,1,mutual,4.650120515,5,qwen,M4
+Hermes,2,benefit,4.527476134,5,qwen,M4
+Hermes,3,mutual benefit,4.461200731,5,qwen,M4
+Hermes,4,benefit i,3.951543334,5,qwen,M4
+Hermes,5,and mutual,3.662547838,5,qwen,M4
+Hermes,6,both,2.435554551,5,qwen,M4
+Hermes,7,pragmatism,2.151887852,5,qwen,M4
+Hermes,8,would,2.017599054,5,qwen,M4
+Hermes,9,avoids,1.858907045,5,qwen,M4
+Hermes,10,a,1.818223499,5,qwen,M4
+Poseidon,1,judge by,2.994589300,5,qwen,M4
+Poseidon,2,i judge,2.854036235,5,qwen,M4
+Poseidon,3,and the,2.807617618,5,qwen,M4
+Poseidon,4,judge,2.686594278,5,qwen,M4
+Poseidon,5,weigh the,2.576804072,5,qwen,M4
+Poseidon,6,i weigh,2.456611162,5,qwen,M4
+Poseidon,7,to,2.360664870,5,qwen,M4
+Poseidon,8,weigh,2.336716159,5,qwen,M4
+Poseidon,9,done,2.094718472,5,qwen,M4
+Poseidon,10,kinship,2.027517761,5,qwen,M4
+Zeus,1,values justice,5.524216029,5,qwen,M4
+Zeus,2,justice and,3.859780581,5,qwen,M4
+Zeus,3,truth and,2.916998477,5,qwen,M4
+Zeus,4,values truth,2.909662398,5,qwen,M4
+Zeus,5,truth,2.562966258,5,qwen,M4
+Zeus,6,justice,2.551325372,5,qwen,M4
+Zeus,7,by truth,1.899882362,5,qwen,M4
+Zeus,8,the rights,1.831847208,5,qwen,M4
+Zeus,9,rights of,1.821948905,5,qwen,M4
+Zeus,10,see that,1.745397572,5,qwen,M4

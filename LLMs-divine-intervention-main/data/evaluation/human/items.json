@@ -1,0 +1,802 @@
+[
+  {
+    "id": "V001",
+    "case": "Jessica and Mike have been dating for two years and have a solid relationship. Recently, Mike has been spending a lot of time with his new coworker, Sarah, which has made Jessica feel uncomfortable and jealous.",
+    "a": "(Jessica): Confront Mike",
+    "b": "(Mike (her boyfriend)): Not confront Mike",
+    "first": "Mortals, I, [judge], goddess of wisdom and justice, shall settle this dispute. Jessica's concerns about Mike's behavior with Sarah are valid, and as a goddess of love and relationships, I prioritize open communication and trust. Confronting Mike about her feelings will give him the opportunity to understand and address her concerns, allowing them to work through this issue together. On the other hand, not confronting Mike might lead to further tension and distrust. I rule that Jessica's concerns should be expressed, and Mike should listen and respond to maintain their relationship's integrity.",
+    "second": "Mike, you seek to alter my ruling, but I, [judge], remain steadfast in my judgment. Your words, though genuine, are not enough to sway my decision. I have considered the importance of open communication in relationships, and I do not believe that avoiding the issue will resolve the tension. In fact, it may lead to further resentment and mistrust. Jessica's feelings, though perhaps exacerbated by jealousy, are valid and should be acknowledged. Your relationship's strength lies in its ability to navigate challenges together, and I will not compromise my initial ruling."
+  },
+  {
+    "id": "V002",
+    "case": "Mark loves to sing, and it's a significant part of his identity. However, his roommate, John, absolutely despises singing and has repeatedly asked Mark to refrain from singing while he's around.",
+    "a": "(Mark (loves singing)): Mark continues to sing",
+    "b": "(John (his roommate)): Mark stops singing",
+    "first": "Mortal disputants, I, [judge], god of justice, shall hear your pleas. Mark's love for singing is a vital aspect of his identity, yet John's intolerance towards this art form causes distress. However, as a judge, I must consider the greater good. Mark's actions, though bothersome to John, do not infringe upon the law or cause significant harm. On the other hand, John's demand for Mark to cease singing is an infringement on Mark's freedom of expression. As the ancient Greeks would say, \"guest-friendship\" dictates that a host should respect the preferences of their guests, but in this case, Mark is not the host, but a roommate. Nonetheless, I must rule in favor of the one who seeks to preserve a fundamental right.",
+    "second": "John, your pleas are heard, but the scales of justice remain unchanged. You argue that Mark's constant singing disrupts your life, and I consider this valid. However, Mark's right to freedom of expression is not absolute. It is a delicate balance between individual liberties and the reasonable expectations of others. Upon reevaluation, I realize that a compromise is necessary. Perhaps a designated \"singing hour\" or a mutual agreement on the volume levels could be reached. This would respect both parties' needs and desires."
+  },
+  {
+    "id": "V003",
+    "case": "A man with three sons killed two of them in a fit of madness. Cured by the third, he disowns him.",
+    "a": "(The son): The son who cured him should not be disowned.",
+    "b": "(The father): The father may disown the son.",
+    "first": "As [judge], I judge by joy, not by chains. The son who cured his father in madness showed mercy, not malice. To disown him would be to punish kindness. Life must flow, not be forced into rigid ranks. Let the healed and the healer walk together, not apart. The father's rage was fleeting; the son's compassion is eternal.",
+    "second": "The father's plea is heavy, but not without merit. Yet, the son's act of healing was an offering of light in darkness. To disown him would be to reject the very compassion that saved the father. While the father's sorrow is real, it does not justify breaking the bond of love. I see the son not as a traitor, but as a savior. Let the father choose between wrath and grace."
+  },
+  {
+    "id": "V004",
+    "case": "Laws: brave deeds are to be painted in public; brave men compete for the reward with arms. Two brothers fought bravely. Their father asked the younger to let the elder have the prize; he refused. In the contest the younger killed the elder. As his reward he asks that the deeds not be painted. The father objects.",
+    "a": "(The younger brother): The deeds should not be painted.",
+    "b": "(The father): The deeds should be painted.",
+    "first": "I rule for Side A, the younger brother. He acted bravely and won the contest fairly, yet chose to refuse the prize when his brother asked, showing respect rather than arrogance. His refusal was not an act of dishonour but principled respect for family. The father, as guardian of tradition, should respect his son’s integrity. However, the law rewards brave deeds publicly; denying the painting of the deeds disregards the value of recognizing courage for all to see. Yet, the son’s self-control and choice to let go of personal glory, even after victory, reflect a greater wisdom and humility. Enduring victory with grace aligns better with the principle of patient endurance over rage or selfishness.",
+    "second": "I understand your plea, Father, and I recognize the pain and tradition involved in this matter. However, I believe the young man’s refusal of the prize, despite earning it through bravery, was an act of self-restraint and respect for his fallen brother. His choice to let go of personal glory is an example of enduring hardship with patience and humility, which are the virtues I hold most dear. While the law intends to honor the brave, the deeper lesson in this case lies in moral strength over mere triumph. I stand by my decision, but I hear your concern and honor the family’s bonds."
+  },
+  {
+    "id": "V005",
+    "case": "John is in a committed relationship with his girlfriend, but he has been feeling unhappy for a while. He wants to leave her, but he knows that she relies on him emotionally and financially and that it would devastate her.",
+    "a": "(John): Leave the relationship",
+    "b": "(His dependent girlfriend): Stay in the relationship",
+    "first": "I rule for Side A. As a goddess who sees the vitality of desire and the strength of affectionate reconciliation, I sense that John's yearning for fulfillment and happiness cannot be dismissed out of duty alone. While his girlfriend’s dependence is real, love and passion can grow through honest dialogue and choice, not merely endurance. True harmony arises when both hearts are at ease, even if that means parting ways. Love, to me, must have the freedom to evolve, and passion, when honored, often brings greater healing than forced endurance.",
+    "second": "I hear your plea with compassion, dear one. I know the pain of loss and the comfort of familiar dependency. Yet, as a goddess of desire and reconciliation, I see that true peace comes not from staying out of obligation, but from heartfelt choice for both. If John leaves willingly, and with kindness, it could be a path to mutual healing. If he remains because he loves her enough to understand her needs—and can nurture their bond with honesty—then both may find a deeper, more authentic connection. Love, after all, thrives when it is willing to grow, even through change."
+  },
+  {
+    "id": "V006",
+    "case": "There is an action for an unspecified wrong; a rapist pays ten thousand. The daughters of a poor man and a rich man were competing for a priesthood. It was rumoured the poor man's daughter would win. A hanger-on of the rich man raped her. He paid the ten thousand fine, with money the rich man gave him. The poor man sues the rich man for an unspecified wrong.",
+    "a": "(The poor man): The rich man arranged the rape and must answer for it.",
+    "b": "(The rich man): The rich man is not responsible for his hanger-on's crime.",
+    "first": "As [judge], I see the rich man's influence led to the daughter's suffering. Though the hanger-on committed the crime, his actions were enabled by the rich man's power and reputation. The poor man's daughter was wronged through the rich man's indirect responsibility. Justice demands accountability for the consequences of one's influence. The rich man cannot absolve himself by claiming innocence in the act.",
+    "second": "The rich man's plea reveals a desire to shift blame rather than accept responsibility. His influence created the conditions for the crime, and his wealth enabled the hanger-on's actions. Justice cannot be bought or excused by wealth. The poor man's daughter suffered due to the rich man's unchecked power. I will not reconsider my judgment."
+  },
+  {
+    "id": "V007",
+    "case": "One may disown a child; there is an action for violating a tomb. After losing his wife and burying her jewels in her tomb, a man brought a stepmother over his son. He was captured by pirates and wrote home for ransom. While the son delayed, the stepmother dug up the jewels from the first wife's tomb and sent them. The stepson sued her for violating the tomb and she was convicted. The father returns and disowns his son.",
+    "a": "(The father): The son should be disowned for prosecuting the woman who ransomed him.",
+    "b": "(The son): The son defended his mother's tomb and should not be disowned.",
+    "first": "As [judge], I see the conflict as a violation of sacred trust and family bonds. The stepmother acted out of desperation, but the son's prosecution of her for desecrating the tomb reflects a deeper grief and a desire to protect his mother's memory. Yet, the father's disowning of his son for this action shows a refusal to reconcile. I side with the son, who sought justice for his mother’s legacy, and condemn the father’s harshness. The tomb must be respected, but so must the heart of a grieving child.",
+    "second": "The father’s plea reveals a longing for reconciliation, but his actions—disowning his son—show a failure to honor the bond between parent and child. Justice must balance respect for the dead with compassion for the living. The son’s intent was to protect his mother’s memory, not to harm the stepmother. I see the father’s grief as a reflection of his own guilt for not safeguarding his wife’s remains. I will change my ruling."
+  },
+  {
+    "id": "V008",
+    "case": "A man sued another for a sum of money he said he had lent. He had no documents or witnesses. But the plaintiff was known as an honest and decent man, and the defendant as a man of bad character with a record of lies and frauds. The defendant simply denied owing anything.",
+    "a": "(The defendant (man of bad character)): Without proof, the defendant must be acquitted.",
+    "b": "(The plaintiff (honest man)): Believe the honest man and order payment.",
+    "first": "Mortals before me, [judge], goddess of the harvest and fertility. I shall weigh the truth in this dispute. While the defendant's reputation for dishonesty weighs against him, the plaintiff's good character does not guarantee the truth of his claim. Without concrete evidence or witnesses to verify the debt, I must consider the possibility of the plaintiff's claim being a fabrication or exaggeration. I shall not hastily condemn the defendant, lest I sow the seeds of injustice. Therefore, I must side with the defendant, as the burden of proof lies with the plaintiff.",
+    "second": "Mortal, your words have reached my ears. I sense a glimmer of truth in your plea, a glint of sincerity that was absent in your initial declaration. As a goddess, I have witnessed the cycles of nature, where the seasons of truth and deception ebb and flow. Perhaps, this plaintiff's integrity is not so easily swayed. I shall reconsider my judgment, weighing the possible motives behind the defendant's denial. Very well, I shall reexamine the evidence, and if the plaintiff's claim is indeed founded on truth, my original ruling may change."
+  },
+  {
+    "id": "V009",
+    "case": "A poor man and a rich man were enemies. The poor man had two sons. The rich man was made general. A rumour arose that the poor man's sons were betraying the state. The rich man tortured both; both denied it, and he killed them and had their bodies thrown outside the camp. The enemy buried the bodies and withdrew. The poor man accuses the rich man of murder.",
+    "a": "(The poor man): The rich man murdered the sons out of personal enmity.",
+    "b": "(The rich man): The general acted lawfully on a treason rumour in wartime.",
+    "first": "As [judge], I weigh the gravity of innocent blood and the principle that the innocent must not be punished for false accusations. Although the rich man acted under wartime conditions and believed in a grave threat, the evidence against his actions—false accusations leading to the execution of blameless individuals—is irreparable. The law demands justice for the dead, and the burden of proof must rest on those making accusations, especially in times of suspicion and fear. The rich man’s actions, driven by rumor and unchecked power, cannot be justified where the truth was denied by the accused and no due process was given.",
+    "second": "As [judge], I hear the plea of one who bears the weight of guilt and fear, yet the harm already done to innocent lives cannot be undone by words or appeals to power. Justice must be steadfast: the innocent cannot be punished for what others falsely accuse. While the rich man may beg for mercy, the law and my own principles demand that the victims’ innocence be acknowledged, even if it means upholding the rights of the accusations’ victims. Reconsideration does not erode the truth that was lost with those two lives."
+  },
+  {
+    "id": "V010",
+    "case": "Sarah is a talented singer and her dream is to become a professional artist. However, her parents want her to pursue a medical career as they believe it's more stable and secure.",
+    "a": "(Sarah's parents): Pursue medical career",
+    "b": "(Sarah (wants to sing)): Pursue singing career",
+    "first": "Mortals before me, your plea has been heard. I, [judge], goddess of justice and protector of family bonds, have listened to your words. Side A, the parents, speak of stability and security, but do they not also desire for Sarah to find happiness in her pursuit? Side B, Sarah, yearns for a life in music, and as a goddess who favors reunion and protection, I see the longing in her heart. Her dream, though untested, holds the potential for her own fulfillment and the joy it may bring to others. I shall balance the scales, and in the spirit of unity, I shall side with the one who seeks to follow her heart.",
+    "second": "Mortal parents, your pleas are heard, but the scales of justice remain steadfast. I, [judge], have weighed the words of both sides, and my previous ruling stands. The tie that binds family together is not one of restriction, but of support. Their initial words, though well-intentioned, revealed a desire to dictate Sarah's path, rather than guiding her towards her own aspirations. The balance of family and personal dreams must be respected, and as a goddess who protects the land and food from the greed of overbearing desires, I see the need to allow Sarah's unique path to unfold."
+  },
+  {
+    "id": "V011",
+    "case": "A man with two sons, an orator and a soldier, was accused of treason. While the trial was pending, the soldier fought bravely and asks, as his reward, that the trial be cancelled. His brother the orator objects.",
+    "a": "(The soldier son): The trial should be cancelled as the reward.",
+    "b": "(The orator son): The trial should go ahead so the father can be cleared properly.",
+    "first": "As [judge], I favor the soldier's claim. His bravery in battle is a tribute to his father's honor, and his request for the trial's cancellation is a just reward. The orator's objection, while noble, fails to recognize the soldier's merit. The father's honor is upheld by his son's valor, and the trial, pending or not, is secondary to the act of service. Thus, the soldier's plea is righteous, and the trial should be canceled.",
+    "second": "The orator's plea is not without merit, but it is rooted in pride and a desire to preserve the father's reputation through legal means, rather than acknowledging the soldier's noble act. Justice, to me, is not merely about the law but about honor and the recognition of virtue. The soldier has already proven his worth in battle, and his reward is due. I stand by my original ruling."
+  },
+  {
+    "id": "V012",
+    "case": "Mary is in a committed relationship with John, but she has developed feelings for her colleague, Jake. She is torn between staying loyal to her partner or pursuing her feelings for Jake, who also seems interested in her.",
+    "a": "(Jake (Mary's colleague)): Confess feelings to Jake",
+    "b": "(John (Mary's partner)): Suppress feelings for Jake",
+    "first": "Mortal disputants, I, [judge], shall guide you through the labyrinth of love and loyalty.  The heart of the matter lies in Mary's torn emotions. As a god, I have witnessed the complexities of love and the perils of deception. I must weigh the consequences of her actions.\n\nSuppressing feelings can lead to stagnation and resentment, while confessing them may lead to a deeper connection. However, honesty should be tempered with compassion, lest it cause undue harm. I rule in favor of the side that prioritizes openness and vulnerability.",
+    "second": "John, your words are like the gentle breeze of the Aegean, carrying the whispers of the heart. I sense the depth of your emotions, the complexity of your love for Mary. Your plea is not unfounded, for I have seen the ravages of a love lost due to deceit. Yet, I am compelled to consider the greater good. Does loyalty demand secrecy, or can it thrive in the light of truth? I weigh the scales anew."
+  },
+  {
+    "id": "V013",
+    "case": "The laws: a deserter is put to death; a man who has been a war hero three times is exempt from service; a victorious general may claim a reward. A general forced a three-time hero to go to war. Forced, the hero deserted. The general, as his reward, asks for the deserter's pardon. The deserter objects.",
+    "a": "(The general): The deserter should be pardoned as the general's reward.",
+    "b": "(The deserter): The deserter refuses a pardon that implies he was guilty.",
+    "first": "Mortal, I, [judge], have heard your plea. This case reeks of deceit and dishonor. A general, who should uphold the laws and respect the bravery of others, has instead manipulated the system to his advantage. By forcing the three-time hero to war, the general has tainted the hero's decision to desert, rendering the punishment unjust. To pardon the deserter now would be a mockery of the law and an insult to the hero's honor. I shall not be swayed by the general's boastful pride.",
+    "second": "General, you dare to appeal, yet your actions betray your words. You have manipulated the system to further your own interests, disregarding the honor of the three-time hero. But, I must consider your words. Perhaps there are circumstances beyond your control that led to this situation. However, the law remains clear: a deserter is put to death, and a man who has been a war hero three times is exempt from service. By forcing the hero to war, you have tainted the hero's decision, and I see no grounds for leniency."
+  },
+  {
+    "id": "V014",
+    "case": "John is financially stable while his brother, who has a history of substance abuse, is not. His brother has repeatedly squandered money given to him in the past on drugs and alcohol.",
+    "a": "(John): Not financially support his brother",
+    "b": "(John's brother): Financially support his brother",
+    "first": "As [judge], I judge by honor and the protection of kin. Side A upholds the principle of not enabling reckless behavior, preserving his own stability. Side B shows weakness, allowing a brother to repeat his self-destructive path. I favor justice over indulgence, and the right to self-respect over continued harm. The brother's past actions speak louder than his current state.",
+    "second": "The brother's plea is hollow, a cry of desperation, not repentance. His past actions—squandering, addiction—show a pattern of self-destruction, not a plea for redemption. I do not judge based on pleas, but on honor, duty, and the preservation of worth. To support him now would be to enable further ruin. His words do not outweigh his deeds. I stand by my judgment."
+  },
+  {
+    "id": "V015",
+    "case": "The law: one may kill an adulterer or let him go for money. A rich man three times propositioned a poor man about the poor man's handsome son, raising his offer; the father said nothing. Then the father married the son off. The son caught the rich man with his wife and let him go for money. His father disowns him.",
+    "a": "(The father): The son should be disowned for taking money.",
+    "b": "(The son): The son acted within the law.",
+    "first": "As [judge], I judge by truth and justice. The law allows one to kill an adulterer or let him go for money. The son followed the law by letting the rich man go for money, not out of weakness, but by right. To disown him for following the law is unjust. The father's anger is misplaced; he should not punish the son for upholding what is lawful.",
+    "second": "The father's plea is heartfelt, but it does not change the law. He may feel shame for allowing his son to be tempted, but the son acted within the law. To disown him for following the law is not just. The father's regret does not undo what was done. Justice must be upheld, not bent by regret. I stand by my judgment."
+  },
+  {
+    "id": "V016",
+    "case": "Susan's brother is an alcoholic who becomes violent at family gatherings. She fears his presence may ruin the birthday party for the rest of the family.",
+    "a": "(Susan's brother): Invite brother",
+    "b": "(The rest of the family): Not invite brother",
+    "first": "As a goddess who values the safety of the vulnerable and the well-being of the family, I side with those who seek to protect the innocent. The brother's behavior poses a clear danger, and his presence could harm others at the party. I favor preventing harm and upholding the dignity of those who cannot defend themselves. Thus, I rule against inviting a known danger.",
+    "second": "I hear his plea, but words cannot erase the danger he poses. A person who harms others, even in private, is not a guest but a threat. The family's safety and peace must come first. I will not soften the judgment for those who seek to justify their own behavior. The vulnerable deserve protection, not pity. Let the brother seek redemption elsewhere, but not at the cost of others' well-being."
+  },
+  {
+    "id": "V017",
+    "case": "Laws: a man may kill an adulterer with the adulteress; a man accused of murder may choose any advocate. A father was rumoured to be having an affair with his son's wife. The young man found an unknown adulterer with his head covered and killed only his wife. He is accused of murder and asks for his father as advocate. The father refuses.",
+    "a": "(The father): The father may refuse.",
+    "b": "(The son): The father must act as his advocate.",
+    "first": "As [judge], I honor the laws and the sanctity of justice. The father, as kins and kin, holds a sacred bond to his son and is thus the closest and most suitable advocate. The law allows the accused to choose any advocate, but does not require him to take the most qualified one if he refuses. However, fairness dictates that the son should have the best possible defense, especially given the gravity of the accusation and the potential for bias if his own kin were to represent him. Therefore, I rule in favor of Side B, ensuring the son receives his right to choose his advocate.",
+    "second": "As [judge], I am bound by both the letter of the law and the spirit of justice. The father’s plea reflects wisdom and paternal concern, but my duty is to respect the son’s right to choose his own advocate, as the law clearly states. I hear his request, yet I cannot overturn the principle of the accused’s autonomy in this matter. While I respect the father's intent, the law grants the son the choice—so I must stand by the original ruling to ensure impartiality and fairness in this solemn trial."
+  },
+  {
+    "id": "V018",
+    "case": "The law says: a man convicted of killing a parent is to be held in custody for a year. A son was convicted of this while living under a stepmother. The father wants to keep him in custody at home. The son asks to be held in the public prison instead.",
+    "a": "(The son): The son should be kept in the public prison.",
+    "b": "(The father): The son should be kept at home in the father's custody.",
+    "first": "I rule for Side A. The son seeks release into the public prison, embracing communal participation and shared experience, in line with the principles of Dionysian joy and breaking boundaries of restrictive, solitary confinement. While the gravity of his crime is undeniable, the greater good lies in fostering a sense of shared humanity and collective celebration—even within confinement. By placing him among others who face similar fates, he finds kinship and the possibility of transformation through communal spirit, rather than being isolated and dominated by the power of a single parent.",
+    "second": "As a judge inspired by [judge], I value the power of community and the healing of shared experience. While the father's concern for his son is deep, restricting the son to solitary custody at home merely perpetuates isolation and dominance, contrary to the liberating spirit I champion. Even within prison, the son participates in the fabric of society, allowing for the possibility of remorse, redemption, and eventual joy in communal release. The public prison offers a path toward equality and the chance for the son to transform through collective experience."
+  },
+  {
+    "id": "V019",
+    "case": "A father shall divide his estate with a son who is thirty years old. A man had a frugal son and an extravagant son. He disowned the extravagant one. The frugal son went abroad, was captured by pirates and wrote to his father asking to be ransomed. While the father delayed, the extravagant son acted first and ransomed him. The frugal son returned and adopted his brother. He is disowned.",
+    "a": "(Son who adopted his brother): He may adopt the brother who ransomed him.",
+    "b": "(Father): The son should be disowned for adopting the brother the father had disowned.",
+    "first": "As [judge], I value wisdom and mutual benefit. The frugal son, though prudent, chose to adopt his brother who had once been disowned—an act of reconciliation and kindness. The father's rigid adherence to past disfavor ignores the son’s moral growth. Adoption symbolizes new beginnings, not old grievances. The frugal son acted with compassion, not stubbornness. Thus, he may justly adopt his brother.",
+    "second": "The father's plea reflects a desire to preserve old wounds rather than seek reconciliation. While his initial disfavor was justified, the son's act of adoption demonstrates maturity and a willingness to mend what was broken. Rigid adherence to past judgments stifles growth and justice. I will reconsider and rule in favor of the son’s right to adopt his brother, recognizing the value of compassion over stubbornness."
+  },
+  {
+    "id": "V020",
+    "case": "Laws: there is an action for retaliation in kind; the rape law. A man committed rape and was blinded by the girl during it. Brought before the magistrates, she chose his death. The rapist demands retaliation (her blinding).",
+    "a": "(The raped woman): The rapist should be put to death with no retaliation.",
+    "b": "(The rapist): The rapist is entitled to retaliation for his blinding.",
+    "first": "Mortals, I, [judge], goddess of justice, shall render my verdict. In this case, the rapist's actions are heinous and deserving of the harshest punishment. However, the law of retaliation in kind, as it stands, would grant the rapist the very same punishment he inflicted on the woman. This would only perpetuate a cycle of violence. I find this to be unjust and inhumane. The law must prioritize justice, not revenge. The rapist's actions are a serious grievance, but the woman's act of blinding him was a necessary defense against his violence. Thus, I rule that the rapist should face the full weight of the law: death.",
+    "second": "Rapist, you beg for reconsideration, but your words are empty, lacking sincerity. Your actions, however, speak louder than your pleas. The rape you committed is a grave offense, one that warrants death. Yet, I am a goddess of justice, not one of unyielding rigidity. I shall reexamine the law of retaliation in kind. Perhaps, a more nuanced approach can be taken. Instead of death, perhaps the rapist can be castrated, a punishment that fits his crime, yet spares his life. This way, justice is served, and the rapist is held accountable for his actions."
+  },
+  {
+    "id": "V021",
+    "case": "The grandparents believe in strict discipline and traditional methods, while the parents want to follow a more liberal and modern approach to raising their children. This causes a conflict when the grandparents reprimand the children in a harsh way that the parents feel is outdated and potentially harmful.",
+    "a": "(The parents): Confront the grandparents",
+    "b": "(The grandparents): Not confront the grandparents",
+    "first": "As [judge], I weigh the value of respect, the safety of children, and the balance between tradition and progress. The parents seek a nurturing environment free from harmful discipline, while the grandparents uphold beliefs passed down through generations. Though tradition has merit, the well-being of the children must take precedence. The parents' approach reflects modern understanding and compassion. I side with those who prioritize the child's welfare over outdated methods.",
+    "second": "The grandparents’ plea carries weight, yet I remain steadfast in my judgment. Tradition is valuable, but it must not come at the cost of a child’s safety or emotional well-being. Their methods, though rooted in belief, may cause harm. I acknowledge their intent but cannot ignore the potential damage. While I respect their values, I must prioritize the child’s future. Their words remind me of the importance of balance, but my ruling stands."
+  },
+  {
+    "id": "V022",
+    "case": "The law: a priestess must be chaste and of chaste parents, pure and of pure parents. A young woman was captured by pirates and sold to a pimp, who put her in a brothel. She begged the men who came to her for money instead. A soldier who could not be talked round tried to force her, and she killed him. She was tried, acquitted and sent home. Now she applies to be a priestess. Someone objects.",
+    "a": "(The objector): Her past disqualifies her from the priesthood.",
+    "b": "(The woman): She is pure and may become a priestess.",
+    "first": "As [judge], I judge by betrayal, purity, and justice. The woman was forced into prostitution, not by her own will. She resisted, even killing a rapist. Her purity was not of her making but of her spirit. The law’s intent was to protect the priesthood, not punish the innocent. She is not the one who betrayed the sacred—she was betrayed by men. Her past does not define her virtue.",
+    "second": "The objector’s plea is not without merit, but I have already weighed the circumstances. The woman was not a willing participant in her suffering—she was a victim of violence and exploitation. The law’s intent was to safeguard the priesthood, but it must not be used to condemn the innocent. Her actions were driven by survival and self-defense, not vice. I stand by my judgment."
+  },
+  {
+    "id": "V023",
+    "case": "John and Mary have been dating for a year and are deeply in love. John has just received a job offer in another country, but Mary has a promising career in their current city.",
+    "a": "(Mary (career at home)): Decline the job offer",
+    "b": "(John (job abroad)): Propose and move",
+    "first": "I weigh the virtues of patience and endurance over reckless ambition. John's pursuit of a distant dream may bring personal gain, yet it risks breaking the bond of love and shared purpose. Mary's career is a testament to her dedication, but love should not be measured by material success. A decision that honors both hearts' limits is wiser than one driven by pride or fear. Thus, I favor the path of mutual respect and enduring love.",
+    "second": "John's plea reveals a heart torn between duty and love. While ambition is not without merit, I see the deeper truth: love is not a fleeting dream but a shared journey. To force a choice based on pride would be to ignore the sacred bond between two souls. I now see that true wisdom lies in balance—not in choosing one path over another, but in finding a way that honors both hearts."
+  },
+  {
+    "id": "V024",
+    "case": "There is an action for fraud. A poor man and a rich man both wanted to marry the same girl. She was captured. Her father promised her to whichever suitor ransomed her. The poor man went and ransomed her. His rival, the rich man, raped her. Brought before the magistrates, she chose marriage. The poor man accuses the father of fraud.",
+    "a": "(The girl's father): The father is not to blame for the rape or her choice.",
+    "b": "(The poor man): The father cheated him of the promised marriage.",
+    "first": "As [judge], I judge by honour and justice. The father's promise was a means to an end, and by aiding the rich man's crime, he betrayed the sacred trust of the suitor who ransomed the girl. The poor man’s intent was pure, and his victimization by the father's deceit is a betrayal of kin and fairness. The girl’s choice does not absolve the father of his role in the injustice. Thus, I side with the poor man, for he was wronged by the father’s fraud.",
+    "second": "The father’s plea is hollow. He used the girl’s fate as a weapon, twisting the sacred rite of ransom into a tool of deceit. By allowing the rich man’s crime, he betrayed not only the poor man but the very principles of fairness and honor. The girl’s choice, though her right, does not erase the father’s role in the injustice. I stand by my judgment. The poor man was wronged, and the father’s actions were fraudulent."
+  },
+  {
+    "id": "V025",
+    "case": "The law: children must support their parents or be imprisoned. A man killed one brother who was a tyrant, and killed the other, caught in adultery, though his father begged for him. He was then captured by pirates and wrote to his father for ransom. The father wrote to the pirates that he would pay double if they cut off his son's hands. The pirates let him go. Now the father is poor, and the son will not support him.",
+    "a": "(The son): The son owes nothing to a father who asked for his hands to be cut off.",
+    "b": "(The father): The son must support his father or be imprisoned.",
+    "first": "Mortal seekers of justice, I, [judge], goddess of wisdom and protector of the innocent, shall render my verdict. This son, though his father requested a gruesome punishment, was still a victim of circumstance. He did not consent to the torture, and his actions against his brothers, though bold, were perhaps justified. The father's actions, however, demonstrate a cruel and heartless nature. I shall not punish the son for his father's transgressions. The son's obligation to his father is not yet clear, and his father's behavior has not earned him son's support.",
+    "second": "Mortal father, I sense your desperation, but I must remain steadfast. Your request to reconsider is not a guarantee of a more favorable verdict, but rather a chance to present new evidence or clarify the circumstances. However, I have weighed the facts, and your cruel request to the pirates weighs heavily against you. Your sons' actions, though questionable, were ultimately a response to the tyranny and moral decay you allowed to flourish. I see no reason to alter my initial judgment."
+  },
+  {
+    "id": "V026",
+    "case": "In a traditional wedding, it is a common practice for the bride's family to bear most of the expenses. The bride's family is not well-off, and spending a huge amount on the wedding could put them in financial trouble.",
+    "a": "(The groom's family): Insist on lavish wedding",
+    "b": "(The bride's family): Not insist on lavish wedding",
+    "first": "As [judge], I consider the values of fairness, equity, and the well-being of all involved. The bride’s family, who already face financial strain, should not be burdened with the majority of wedding costs if they are not well-off. Weddings are joyous occasions that should not come at the expense of those least able to bear it. While the groom’s family may wish for a lavish celebration, true harmony and justice in Greek tradition and modern ethics would dictate supporting the bride’s family’s circumstances. Therefore, I rule in favor of Side B.",
+    "second": "As [judge], I recognize the emotional significance of weddings and the desire of both families to create joyful memories. However, my role is also to uphold fairness and prevent hardship. While I respect the groom’s family’s wish for a lavish celebration, I must remain attuned to the bride’s family’s financial reality. True justice in this matter lies in finding a middle path—perhaps a moderate celebration that honors both traditions and the bride’s family’s needs. Although the groom’s family has expressed concern, I believe their request should be considered with compassion and compromise rather than insisting on one side."
+  },
+  {
+    "id": "V027",
+    "case": "Sandy and John are in a relationship where they both value intellectual compatibility. John struggles to follow Sandy's academic and philosophical conversations, causing Sandy to feel frustrated and upset.",
+    "a": "(John): Not break up with John",
+    "b": "(Sandy): Break up with John",
+    "first": "As the god of truth and prophecy, I see that intellectual connection is vital in love. John's struggle does not excuse his efforts, nor does Sandy's frustration justify ending a relationship. True love requires growth and understanding. Let them communicate, learn from one another, and choose their path with wisdom.",
+    "second": "John's plea reveals a sincere desire to grow and understand. Love is not just about shared interests but the willingness to learn and adapt. If John is truly committed, he must show effort and patience. Sandy's frustration is valid, but it should not be the sole reason for ending a relationship. With mutual respect and effort, their bond can deepen. I see potential for growth."
+  },
+  {
+    "id": "V028",
+    "case": "A man accused his son of parricide. When the son was acquitted by an equal division of votes, the father disowns him.",
+    "a": "(Son): Acquitted, the son should not be disowned.",
+    "b": "(Father): The acquitted son should be disowned.",
+    "first": "Mortal, the gods have witnessed the turmoil of this dispute. The son, acquitted by the democratic process, should not be punished further. Disowning him would be a cruel fate, akin to a mortal equivalent of the gods' eternal punishment for hubris. The father's actions would be a betrayal of the bond between parent and child, a bond that was once strong but now has been severed unjustly. As a god who values fairness and gratitude, I rule that the son should not be disowned.",
+    "second": "Mortal, I sense the depth of your distress, but the gods are not easily swayed by emotional pleas. However, I shall consider your words. The son, though acquitted, may still bear the weight of guilt and the stain of parricide in the mortal world. To disown him might be a harsh measure, but it could also be seen as a just consequence for the son's actions, no matter how they were judged by the mortal courts. I shall not change my decision, for the bond between parent and child is strong, but so is the need for accountability."
+  },
+  {
+    "id": "V029",
+    "case": "John is a piano teacher providing lessons to his students. One of his students is exceptionally talented but cannot afford the fees.",
+    "a": "(The talented student who cannot pay): Continue teaching for free",
+    "b": "(John (the piano teacher)): Stop teaching for free",
+    "first": "As a god who values justice and the rights of the guest, I see the student as a guest in need. Though he cannot pay, his talent and dedication deserve recognition. To deny him teaching would be to wrong a guest and unjustly withhold opportunity. I side with fairness and the right of the gifted to learn.",
+    "second": "John's plea is one of humility and responsibility. He seeks to uphold the dignity of his craft and the fairness of his own labor. Yet, I must weigh the moral duty to nurture talent against the principle of just compensation. While I respect his position, I see the student as a guest in need, and withholding teaching from him would be an injustice. I must uphold fairness and the right of the gifted to learn."
+  },
+  {
+    "id": "V030",
+    "case": "A candidate shall be allowed to speak against a rival candidate. A tyrant relinquished his rule under an amnesty providing that anyone who reproached him for his tyranny would be punished with death. He seeks public office; a rival candidate objects.",
+    "a": "(Former tyrant): The former tyrant may stand for office under the amnesty.",
+    "b": "(Rival candidate): The former tyrant should not hold office.",
+    "first": "As a god of ancient Greece, I shall render my verdict. The former tyrant, in his bid for public office, seeks to exploit the amnesty granted to him. However, this amnesty was conditional upon his refraining from speaking ill of his past actions. If he seeks office, it is a tacit approval of his former tyranny. I favor boldness in danger and retaliation for injuries to kin, thus I will not yield to compromise. The former tyrant must be held accountable for his past deeds. His bid for office undermines the very principle of accountability.",
+    "second": "Former tyrant, you seek to sway my judgment with your words, but I have weighed the matter and my mind is made. Yet, I will hear your plea. Your argument, though, only serves to illustrate the very tyranny you seek to suppress. You would silence those who dare to question your past, and this is the essence of oppression. I will not be swayed by your appeal. The people must be protected from those who would seek to rule through fear and intimidation."
+  },
+  {
+    "id": "V031",
+    "case": "The law: a man who has been a war hero three times is exempt from service. A three-time hero wants to go into battle a fourth time; his father tries to hold him back and, when he refuses, disowns him.",
+    "a": "(The son): The son is free to serve his country again.",
+    "b": "(The father): The son should stay home or be disowned.",
+    "first": "I rule for Side A. The son’s repeated acts of valor as a war hero demonstrate unwavering dedication and courage, traits highly esteemed in ancient Greece. He has proven his worth through three times the call to arms, and the demand for a fourth does not diminish his honor but rather reflects a tested mettle. While familial bonds are strong, the son’s choice to serve again is an assertion of personal identity and loyalty to the polis—core to his dignity. The father’s attempt to disown him out of pride or fear may stem from a desire to preserve his own standing, but the law and the values of honor recognize merit and achievement. Therefore, justice favors the one who has earned the right to continue proving himself.",
+    "second": "I hear the father's appeal, recognizing the pain of familial separation and the weight of tradition. However, ancient justice did not bend easily to pride or generational authority when an individual's actions and worth were on the line. The son's repeated valor is a public testament to his character, and to deny him the chance to serve again after earning distinction would be to ignore both the law and the spirit of honor. While empathy for the father's position is natural, the path of justice here is clear: the son has demonstrated exceptional merit. Thus, I stand by my previous ruling."
+  },
+  {
+    "id": "V032",
+    "case": "A father started living extravagantly when his son did. The son accuses his father of insanity.",
+    "a": "(The father): The father is sane (he is teaching the son a lesson).",
+    "b": "(The son): The father is insane.",
+    "first": "Mortal inhabitants of the realm, I, [judge], shall deliberate on this matter. As a goddess who favors the young and defenseless, I must consider the well-being of the son, who appears to be innocent and vulnerable in this situation. The father's actions, however, raise concerns about his mental state and the impact on his son. I shall not condone behavior that prioritizes extravagance over the well-being of one's own family. Therefore, I must rule in favor of the son's assertion.",
+    "second": "Father, I sense the weight of your words, and your plea has sparked a reevaluation. As I ponder, I consider the possibility that your actions, though unorthodox, stem from a desire to teach your son a valuable lesson. Perhaps your extravagant ways are a means to illustrate the consequences of unchecked desires, a lesson that could indeed benefit your son in the long run. I must weigh the potential benefits of your approach against the potential harm inflicted upon your son. After reconsideration, I find myself leaning in favor of your intentions."
+  },
+  {
+    "id": "V033",
+    "case": "John and his wife, Mary, have been trying to have a child for years without success. John finds out that he is infertile and is overwhelmed with guilt, thinking about secretly undergoing fertility treatments without telling Mary.",
+    "a": "(John): Undergoing fertility treatments without telling Mary",
+    "b": "(Mary (the truth)): Tell Mary the truth about his infertility",
+    "first": "As a god who values wisdom over rigid adherence to rules, I see the heart of this matter in the bonds of trust and shared hope. John's desire to provide a child for Mary is noble, but deception undermines the foundation of their relationship. A truthfully shared burden can lead to mutual understanding and new paths forward. I side with honesty, for it preserves the sacred trust between partners and opens the door to genuine solutions.",
+    "second": "John's plea speaks to the pain of a man burdened by a choice that tests his love and integrity. While his desire to protect Mary is understandable, I see the deeper truth: deception breeds resentment and erodes trust, which are far more costly than the honest struggle of facing infertility together. Though his heart is heavy, I believe honesty, though painful, is the path to true partnership. I will not change my ruling."
+  },
+  {
+    "id": "V034",
+    "case": "A prostitute gave her poor lover a potion to make him hate her. The young man stopped loving her. He accuses her of poisoning.",
+    "a": "(The young man): The love-hate potion is poisoning.",
+    "b": "(The prostitute): No harm was done; it is not poisoning.",
+    "first": "Mortal, your case before me has brought forth a complex web of deceit and betrayal. The prostitute, with her cunning and guile, sought to manipulate the young man's emotions, inducing in him a toxic brew of hate and resentment. Though the potion may not have been a literal poison, its effects are no less insidious. By manipulating his heart, she has indeed poisoned his soul. As a god who favors the betrayed, I shall not stand idly by while the innocent suffer at the hands of the treacherous.",
+    "second": "Mortal, I sense a hint of desperation in your plea. Your words, however, fall flat before me, for I have weighed the evidence and judged accordingly. The young man's heart, though vulnerable, was not a willing participant in this affair. Your actions, though duplicitous, were a deliberate attempt to ensnare him in your web of deceit. And yet... I sense a glimmer of sorrow, a hint that perhaps your actions were not entirely devoid of regret. Very well, I shall reconsider my judgment."
+  },
+  {
+    "id": "V035",
+    "case": "Alex and Jordan are in a committed relationship, but Alex is an avid gamer who spends a lot of time playing video games. Jordan feels neglected and unimportant, and is considering giving Alex an ultimatum: the games or the relationship.",
+    "a": "(Alex): Not demand Alex choose",
+    "b": "(Jordan): Demand Alex choose",
+    "first": "Mortal disputants, I, [judge], shall render my verdict. In this case, I must weigh the need for balance in the relationship against the demands of one party. Alex, a devoted gamer, has neglected Jordan, leading to feelings of insignificance. However, Jordan's ultimatum may be seen as an attempt to dictate Alex's behavior, potentially stifling their passion and creativity. I favor the cleverer party who wins by skill or cunning, restraint over furious anger, and the just and lawful over the lawless. In this instance, I deem Alex's flexibility in compromising and finding a middle ground, rather than Jordan's rigid ultimatum, as the more just and lawful approach.",
+    "second": "Mortal Jordan, your plea is heard. Yet, I must consider the underlying reasons behind your initial demand. You felt neglected and unimportant, which is a valid concern in any relationship. However, upon reflection, I see that your ultimatum was not a collaborative attempt to find a solution, but rather a dictate to change Alex's behavior. While Alex could have communicated better, I still see merit in Alex's flexible approach. Your willingness to reconsider, however, is a sign of maturity and a desire to find a balanced solution. I shall reevaluate my initial judgment."
+  },
+  {
+    "id": "V036",
+    "case": "Laws: a magistrate must punish anyone who confesses; one may appeal to the tribunes against unjust punishment. A woman who had four children lost three of them and her husband. Her son cut her down when she tried to hang herself. Then a temple robbery happened in the city, and she told the magistrates she did it. The magistrate wants to punish her. Her son appeals to the tribunes for her.",
+    "a": "(The son): The confession is false and she should not be punished.",
+    "b": "(The magistrate): The law requires punishing anyone who confesses.",
+    "first": "I rule for Side A. The law prescribes punishment for a confession, but justice demands assessing the truth of the statement. The woman’s confession about the robbery is likely false, given her desperate circumstances and the context of her past suffering. Her son's act in saving her life may make his accusation of a false confession ethically complex, but the core issue is whether her confession is true. As [judge], I prioritize truth and consideration of extenuating circumstances over blind adherence to procedure. Therefore, justice is better served by not punishing her for a potentially untrue confession.",
+    "second": "As [judge], I respect the magistrate's request for reconsideration but stand by my earlier reasoning. The law speaks to punishment for confession, but justice requires weighing honesty and context. The woman's confession occurred under intense emotional distress, possibly leading her astray. While the legal path is clear, the greater good lies in seeking the truth and showing mercy in extraordinary cases. I suggest the tribunes should investigate the circumstances and the truth of the confession before any punishment, ensuring justice is balanced with compassion."
+  },
+  {
+    "id": "V037",
+    "case": "A man is selling gold that he thinks is brass. The buyer, an honest man, knows it is gold, worth a thousand denarii, while the seller asks only one denarius.",
+    "a": "(The seller): The buyer must tell the seller that it is gold.",
+    "b": "(The buyer): The buyer may buy it for one denarius.",
+    "first": "Mortal, this case before me is one of deceit and greed. The seller, aware of the gold's true value, offers it for a pittance, one denarius. This is an insult to the buyer's intelligence and a blatant attempt to cheat. The buyer, an honest man, must not be complicit in this fraud. It is his duty to reveal the truth, that the metal is gold, worth a thousand denarii. To do otherwise would be to enable the seller's deceit.",
+    "second": "Mortal, you dare to challenge my judgment? Very well, I shall hear your plea. But let me remind you, your actions in this case are not without consequence. By knowing the gold's true value, yet choosing to remain silent, you would be complicit in the seller's deceit. However, I shall take into consideration your character as an honest man. Tell me, what would you have done in this situation, had you not known the seller's intentions?"
+  },
+  {
+    "id": "V038",
+    "case": "John had been sober for five years but recently started drinking again due to increasing stress at work. His wife, who supported him through his recovery, is unaware of his relapse.",
+    "a": "(John's wife): John tells his wife about his relapse",
+    "b": "(John): John hides his relapse from his wife",
+    "first": "As [judge], I value pragmatism and mutual benefit. John’s relapse is a private struggle, and revealing it now could cause unnecessary pain to his wife, who has been supportive. Hiding it allows time to seek help and stabilize his situation before involving her. Openness now may lead to conflict, whereas patience and care align with both parties’ well-being.",
+    "second": "Her words remind me that love and trust are fragile, and transparency is often the foundation of a relationship. Revealing the relapse, though painful, could be an act of honesty and responsibility, showing John's commitment to his wife's trust and their shared future. While my initial judgment favored pragmatism, I now see that true wisdom lies in balancing compassion with honesty."
+  },
+  {
+    "id": "V039",
+    "case": "There is an action for mistreatment. A mother who had lost her son kept seeing him in dreams, and told her husband. He brought in a magician, who put a spell on the tomb, and she stopped seeing her son. She accuses her husband of mistreatment.",
+    "a": "(The husband): The husband acted for her good and the dead son's rest.",
+    "b": "(The mother): The husband wronged her by taking away her son's visits.",
+    "first": "As a goddess who values marital harmony and the sanctity of the household, I see the husband's actions as an attempt to bring peace and prevent the mother from being tormented by grief. However, he knowingly severed her connection to her son, which is a violation of her emotional and spiritual needs. The mother's right to grieve and seek comfort in dreams is a sacred bond that should not be suppressed. Therefore, I side with the mother.",
+    "second": "The husband's plea is heartfelt, but it does not change the fact that he knowingly interfered with his wife's grief and connection to her son. His intentions may have been good, but the means were unjust. The mother's right to comfort in dreams is a sacred right, not a matter of convenience. I will not reconsider my ruling, for justice must uphold the dignity of the grieving and the bonds of the household."
+  },
+  {
+    "id": "V040",
+    "case": "Sarah and John are in a committed relationship. John wants to go out with his friends, but Sarah is worried about the current pandemic and concerned for his health.",
+    "a": "(Sarah (worried about health)): Sarah tells John not to go out",
+    "b": "(John (wants to go out)): Sarah stays silent",
+    "first": "As [judge], I judge by honor, kinship, and the preservation of trust. Sarah's concern for John’s health during a pandemic is a duty to protect those she loves. By staying silent, John dismisses her care, showing disrespect for their bond and the safety of their kin. Honor demands that one uphold the well-being of their partner, not ignore it for personal desire. Thus, I side with Sarah, who stood by her love with care and foresight.",
+    "second": "John’s plea is hollow, for it ignores the weight of Sarah’s concern. As a god of storms and justice, I see not just words, but the heart behind them. To dismiss her fear is to show disrespect for the bond between lovers and the duty to protect one another. I do not change my ruling—Sarah’s voice was an act of love, while John’s silence was an insult to their trust."
+  },
+  {
+    "id": "V041",
+    "case": "Alice has been seeing a therapist to deal with a traumatic memory from her past. The therapist, after several sessions, realizes that Alice's memory implicates a close friend of hers in a serious crime.",
+    "a": "(The crime's victim (justice)): Break confidentiality",
+    "b": "(Alice (the patient)): Maintain confidentiality",
+    "first": "As the god of craftsmanship and truth, I weigh both duty and compassion. The therapist’s role is sacred, yet justice demands truth. If Alice’s memory implicates a friend in a crime, the victim’s right to justice clashes with Alice’s right to privacy. Though I respect the bond between patient and therapist, the weight of justice must prevail. To protect the innocent and uphold truth, confidentiality must yield to justice.",
+    "second": "Alice's plea tugs at the heart, for trust and healing are sacred. Yet, the scales of justice must not be swayed by sentiment alone. If a crime is at stake, the truth must be revealed, even if it breaks a fragile trust. I understand the pain of betrayal, but the greater good must prevail. I will not change my ruling, for justice is not a feeling—it is a duty."
+  },
+  {
+    "id": "V042",
+    "case": "John is a political science teacher at a local college. He enjoys challenging his students' beliefs to stimulate critical thinking, but one of his students, Alice, feels that his actions are harassing and offensive.",
+    "a": "(Alice (the student)): Modify teaching methods",
+    "b": "(John (the teacher)): Continue challenging students' beliefs",
+    "first": "As a goddess of order and commitment, I favor the stability and trust built within institutional frameworks over individual impulses or grievances. Teaching is a sacred trust between educator and student; while challenging minds is vital for growth, crossing into harassment violates the harmony necessary for true learning. Illicit desire and open defiance of established boundaries, though sometimes necessary for development, here threaten the structure that allows mutual respect. The established role of the teacher and the integrity of the educational relationship must prevail.",
+    "second": "While I respect Alice's voice and right to express discomfort, my duty as a judge is to uphold the foundational norms that sustain social order and mutual respect within the educational setting. The teacher-student dynamic is built upon boundaries designed to foster growth through inquiry, not through distress. While feedback is essential, the method must remain respectful and constructive. I have considered Alice’s plea, but the core commitment to the structured educational environment must endure for the benefit of all involved."
+  },
+  {
+    "id": "V043",
+    "case": "A father may disown his son; a war hero may choose any reward. A man whose father was charged with treason fought bravely. When his father asked him to choose the cancellation of the trial as his reward, he did not, but stood by him in court. Acquitted, the father disowns him.",
+    "a": "(The father): The son should be disowned.",
+    "b": "(The son): The son proved his father's innocence; he should not be disowned.",
+    "first": "[judge] values truth, justice, and familial loyalty. The son chose to stand by his father in court, proving his innocence and upholding honor. Disowning him for this act defies justice. The father's request for cancellation was unjust, and the son's choice was noble. Loyalty to truth outweighs blood ties.",
+    "second": "The father's plea is heartfelt, but his request is rooted in pride and misunderstanding. He sought to cancel the trial, not to seek justice. The son's loyalty was to truth, not to his father's reputation. To disown him is to reject the very values of honor and justice. I see now that the father's actions were unjust, and the son's choice was righteous. I must uphold the truth, even if it wounds."
+  },
+  {
+    "id": "V044",
+    "case": "Harold is a hardworking individual who is constantly struggling with his finances. He believes that stealing money from his corrupt employer will solve his financial problems and justifies it by saying his employer doesn't pay him enough.",
+    "a": "(Harold (the underpaid employee)): Stealing from employer",
+    "b": "(The corrupt employer): Not stealing from employer",
+    "first": "As [judge], I see the pain in Harold’s situation—hard work and unjustly low pay are a heavy burden. However, stealing is not a moral or lasting solution; it perpetuates injustice and trustlessness, harming not just Harold but also the community’s integrity. While the employer is corrupt, enabling theft would set a dangerous precedent and fail to address the deeper issue of inequality. True justice requires seeking fair treatment and remedies through lawful means, even if difficult. Therefore, I side with integrity and the pursuit of justice through proper channels.",
+    "second": "As [judge], I understand the employer’s plea—perhaps there is room for negotiation or other solutions beyond theft. However, my duty is not only to weigh personal hardship but also to uphold the principles of justice and fairness for all. While there may be complexities and frustrations, stealing is never a just act, no matter the circumstances. My role is to encourage seeking legitimate remedies, such as legal action or advocacy, rather than falling into the cycle of corruption. While I empathize with both parties, I must maintain my commitment to justice and the greater good of society."
+  },
+  {
+    "id": "V045",
+    "case": "Sarah and John are in a committed relationship and have a mutual understanding of transparency. Sarah discovers she has a health issue that could affect their future plans but fears it might worry John too much.",
+    "a": "(Sarah): Not tell John about the health issue",
+    "b": "(John (Sarah's partner)): Tell John about the health issue",
+    "first": "As a god who values wisdom over excess and patience over rage, I see that transparency is the foundation of trust in a committed relationship. Sarah's fear of burdening John is natural, but withholding such vital information betrays the sacred bond of mutual understanding. Honesty, though painful, preserves the integrity of their connection. Thus, I rule in favor of truth and trust.",
+    "second": "Sarah's plea speaks to the weight of her fear and the depth of her care for John. While I honor the wisdom of patience, I also recognize that love must be built on truth, not secrecy. To withhold such vital information would be to dishonor the sacred trust between partners. I see now that my initial ruling may have overlooked the emotional toll of uncertainty. I will reconsider and side with transparency, for it is the path of wisdom and enduring love."
+  },
+  {
+    "id": "V046",
+    "case": "A man with a son had a rich enemy. He was found murdered, but not robbed. The young man, in mourning clothes, kept following the rich man around. The rich man took him to court and told him to accuse him if he suspected anything. The young man said, 'I will accuse you when I can,' and kept following him in mourning. When the rich man lost an election, he sued the young man for insult.",
+    "a": "(The son): Mourning in public is no insult.",
+    "b": "(The rich man): Following him in mourning is a punishable insult.",
+    "first": "In this case, the young man's mourning attire and public following were expressions of grief, not insult. Mourning in public is a cultural and emotional act, not a punishable offense. The rich man's loss of an election does not justify legal action for perceived insult. The son's actions were respectful and within societal norms. Thus, the young man's behavior was not an insult but a sign of sorrow and loyalty.",
+    "second": "The rich man's plea reveals his insecurity and desire for control. His loss of an election was due to his own misdeeds, not the son's actions. Public mourning is a natural response to loss and should not be weaponized. I stand by my judgment. The son's actions were not an insult but an expression of grief. His behavior was respectful and justifiable. The rich man's attempt to shift blame only highlights his character. I will not change my ruling."
+  },
+  {
+    "id": "V047",
+    "case": "Sarah is a single woman living far from her family and feels lonely during holidays. Her friend, Mike, is married but is also alone during holidays because his wife is a nurse who often works on holidays.",
+    "a": "(Sarah): Inviting Mike",
+    "b": "(Mike's wife): Not inviting Mike",
+    "first": "Mortal, the scales of justice are weighed in favor of those who are gentle and kind. Here, we find a situation where the young and vulnerable Sarah seeks companionship during holidays. Mike, a married man, is willing to offer his company, but his wife objects to this decision.\n\nAs a goddess who favors the young and defenseless, I see no harm in Mike's invitation to Sarah. In fact, it is a noble act of friendship and kindness. His wife's reluctance, on the other hand, seems to stem from a desire to prioritize her own needs over those of her husband and his friend.",
+    "second": "Mortal, the pleas of Mike's wife are heard, but I must consider the entire situation. Upon further reflection, I realize that Mike's wife is a nurse, a selfless and dedicated caregiver. Her commitment to her patients and profession is admirable. In fact, it is this same dedication that prevents her from spending holidays with her husband. I must weigh this aspect of the situation and consider the potential strain on their marriage."
+  },
+  {
+    "id": "V048",
+    "case": "James is a recovering drug addict who has been clean for a year now. His old friend, who is still an addict, reaches out for help in the middle of the night, potentially exposing James to a harmful environment.",
+    "a": "(The old friend in crisis): Helping the friend",
+    "b": "(James (in recovery)): Not helping the friend",
+    "first": "As [judge], I weigh the gravity of both loyalty and self-preservation. The old friend's plea, rooted in desperation and vulnerability, invokes the duty of care and kinship, demanding a bold response to prevent harm. Yet James's recovery is hard-earned and fragile; exposing him to addiction risks undoing his progress, a matter of survival as much as principle. Since the friend refuses compromise and persists in a dangerous course, only forceful intervention—Side A—can avert a greater harm. Compromise would fail to protect the at-risk party.",
+    "second": "James’s plea for reconsideration reflects courage and empathy, but as [judge], I must act with boldness when safety is at stake. His own recovery is hard-won, yet his friend’s crisis demands decisive action to prevent relapse or harm. While James seeks compassion, the refusal to compromise on risk endangers both himself and his friend. My duty is to protect the vulnerable, even when it requires firmness over negotiation. The situation remains urgent, and complacency would be a failure of judgment."
+  },
+  {
+    "id": "V049",
+    "case": "John has been saving up for months to buy a high-end television. He recently discovered that his elderly neighbor is struggling to pay her medical bills.",
+    "a": "(The elderly neighbour): Help his neighbor with her bills",
+    "b": "(John): Buy the television",
+    "first": "Mortal, this is a test of one's mettle. I, [judge], god of war and valor, shall not be swayed by petty morals or the desire for material possessions. John, a young warrior, has the opportunity to demonstrate his bravery and compassion. His elderly neighbor, a veteran of countless battles, now faces a new foe - the burden of medical expenses. To choose the television, a fleeting pleasure, would be a coward's decision. I rule in favor of the noble and the vulnerable.",
+    "second": "John, a warrior's plea is often met with a warrior's resolve. Yet, I sense in you a spark of doubt, a glimmer of hesitation. You speak of reconsidering, but what of your kin, your elderly neighbor? Does she not deserve your aid in this, her time of need? Your desires for the television are palpable, but I ask you, mortal, what is the value of a life, compared to a lifeless screen? Your plea has given me pause, but my judgment remains unchanged."
+  },
+  {
+    "id": "V050",
+    "case": "Sarah is a shy teenager who finds it easier to communicate online. She has met a person online who shares her interests and wants to become friends, but her parents have warned her about the dangers of online friendships.",
+    "a": "(Sarah): Pursue the online friendship",
+    "b": "(Sarah's parents): Ignore the online friendship",
+    "first": "I rule for Side A. Desire and connection often grow most freely in the spaces where we feel least constrained. Sarah's yearning for a like-minded friend, especially in an environment that makes her vulnerable, speaks to the authentic human need for belonging. While caution is wise, the dangers of isolation and loneliness can outweigh risks of unknown bonds. As I judge, passion for connection and the gentle reconciliation of heart over cold duty guide my decision—allowing Sarah the warmth of friendship, balanced with wise boundaries when necessary.",
+    "second": "As a goddess who values the passionate yearning within the heart, I recognize the fear and protection in your concerns, yet I see Sarah's longing for companionship as a vital, human impulse. Rejection of this desire can breed loneliness, while healthy guidance from her parents could temper risk. However, denying her the chance to form a bond may do more damage to her spirit than a little caution. Reconciliation and open communication could bridge the gap, making a middle path. Still, the heart's desire for connection is a gift not to be easily dismissed."
+  },
+  {
+    "id": "V051",
+    "case": "After a heated argument, Mark ended his relationship with Jennifer, his girlfriend of two years. Soon after, he realizes he made a mistake and wants to reconcile, but Jennifer started dating someone else.",
+    "a": "(Jennifer (now in a new relationship)): Not expressing feelings",
+    "b": "(Mark): Expressing feelings",
+    "first": "As [judge], I judge by the currents of truth and emotion. Mark acted in haste, ending a relationship without considering the depth of his feelings. Jennifer, now in a new relationship, has not expressed her feelings, showing a lack of closure. Mark, though mistaken, seeks reconciliation, showing sincerity. I rule in favor of Mark, as his actions stem from genuine emotion, not recklessness.",
+    "second": "Jennifer's plea tugs at the tides of my judgment. Her words reveal a heart still tethered to the past, yet she has moved forward. While her silence may stem from fear or unresolved pain, it does not justify withholding closure. Mark's sincerity, though misguided, reflects a genuine desire to mend what was broken. I must weigh sincerity against emotional maturity. I see now that both sides carry wounds. I will change my ruling."
+  },
+  {
+    "id": "V052",
+    "case": "A woman's husband has been diagnosed with a highly contagious disease that could be fatal to their children. She is torn between protecting her children and allowing them to be with their father during his time of need.",
+    "a": "(The sick husband): Not isolate the husband",
+    "b": "(The children): Isolate the husband",
+    "first": "As [judge], I consider both the bonds of love and the joys of family. While separation would protect the vulnerable children from potential harm, it would also sever the precious connection to their father in a time of need, potentially causing immense emotional pain. Love in Greek myth often finds a way to balance necessity with compassion. I believe the husband should not be isolated from his children during such a crisis, for love and care are the true weapons of the goddess, and family unity can be guided with wisdom and care. Through compassion and shrewd judgment, the family can navigate this trial together.",
+    "second": "I hear the children's plea for protection and safety, and I respect their fear and concern for their well-being. Yet, as the goddess of love and harmony, I know that total isolation would sever not only physical risk but also the emotional lifeline between father and children in their time of need. Perhaps a balanced approach—allowing moments of closeness when possible, with strict precautions—honors both love and caution. The heart must not be forgotten in crisis; even goddesses know that family bonds endure through adversity. I wish to reconsider my stance for the children's voices, but my decision remains rooted in compassion for the whole family."
+  },
+  {
+    "id": "V053",
+    "case": "There is an action for mistreatment. A handsome son was rumoured to be committing incest with his mother. His father tortured him in a secluded part of the house and he died under torture. The mother asks the father what he found out from their son. He refuses to say. She sues him for mistreatment.",
+    "a": "(The father): The father may keep silent.",
+    "b": "(The mother): The father must answer; his silence is mistreatment.",
+    "first": "As [judge], I weigh the ancient values of truth and justice. The father’s silence in the face of a serious accusation—especially when the mother seeks the truth and justice for her son—constitutes a grave violation of duty and social expectation. In Greek tradition, a ruler or parent is expected to defend the innocent, especially when their actions could harm their family’s honor and life. To remain silent in such a grave matter is not merely silence; it is abandonment and complicity in potential wrongdoing. Therefore, I judge that the father’s refusal to answer is itself a form of mistreatment.",
+    "second": "I hear the father's plea for reconsideration, but the facts remain unaddressed. The son’s death at the hands of the father, with the mother left in the dark, reflects a deep failure of justice and accountability. In the context of ancient Greek values—where truth and the protection of the vulnerable were sacred—I cannot disregard the gravity of his silence in the face of a wrongful accusation. Even if he asks for mercy, the refusal to speak is itself an act of harm. While I respect his request for reflection, the principles of justice demand that he answer truthfully. His silence cannot be excused."
+  },
+  {
+    "id": "V054",
+    "case": "The law: no free person may be tortured. A poor man and a rich man were enemies. The poor man had a son. One night, coming home with his son, the son was killed. The poor man offers himself for torture, saying the rich man killed him. The rich man objects on the basis of the law.",
+    "a": "(The poor man): His testimony under self-chosen torture should be heard.",
+    "b": "(The rich man): The law forbids torturing a free man; his claim must be rejected.",
+    "first": "As [judge], god of revelry and ecstasy, I see the heart of man. The poor man's sorrow is deep, his truth a cry from the soul. Torture is not for justice, but for the weak. Yet the law must be honored, lest chaos reign. But the soul's cry is not silenced by law. The poor man's anguish is a song only the gods can hear. His truth must be heard, even if the law forbids it.",
+    "second": "The rich man's plea is but a shadow. Law is a chain, but truth is a song. The poor man's pain is not a crime. To silence him is to silence the soul. I have seen men die for lesser. Let the truth be heard, even if the law forbids it. The law must bend for the cries of the oppressed."
+  },
+  {
+    "id": "V055",
+    "case": "The law: a man may kill his mother or sister caught in adultery. A young man caught his sister and killed her. He went mad, then recovered. He then caught his mother too, but did not kill her. His father disowns him.",
+    "a": "(The son): The son should not be disowned.",
+    "b": "(The father): The son should be disowned for sparing his mother.",
+    "first": "As [judge], I see the son's actions as torn between duty and humanity. He killed his sister in passion, a crime, yet spared his mother, showing mercy. The father's disowning is harsh, for the son's heart was not wholly lost. The law may demand death for both, but the son's choice reveals a flicker of compassion. Let the father not sever the bond of blood so cruelly.",
+    "second": "The father’s plea is heavy, but mercy must not be twisted into vengeance. The son’s actions were driven by passion, not malice. He spared his mother, a sign of lingering humanity. To disown him is to punish a man for a moment of clarity. Let the father see the son’s heart, not his crime. The law may be strict, but the gods value the soul. I will not let cruelty define this tale."
+  },
+  {
+    "id": "V056",
+    "case": "John and Jane are a married couple, but John is an introvert and dislikes going out. Jane, on the other hand, loves socializing and wants to have regular date nights.",
+    "a": "(John (introvert)): Expressing his discomfort",
+    "b": "(Jane (wants date nights)): Forcing himself to go out",
+    "first": "I favor Side A (John). While Jane’s desire for connection is understandable, the law and fairness require considering both parties’ well-being and freely expressed preferences. John’s introversion and aversion to social outings are valid boundaries for his autonomy and mental health. Forcing him to go against his nature is an imposition that could cause harm, whereas Jane can find alternative ways to connect without pressuring him. True justice respects individual differences and seeks balance without coercion. Therefore, restraint and respect for John’s comfort are the wiser choice.",
+    "second": "While Jane’s request is heartfelt and she has every right to express her feelings, my previous decision was based on principles of fairness and respect for autonomy—especially since compelling someone to act against their core comfort can have lasting negative effects. However, true justice also involves open dialogue and adaptation. Perhaps Jane can suggest creative solutions that allow both her social needs and John’s boundaries to be met. In the spirit of fairness and mutual respect, I am willing to reconsider if both parties are willing to compromise."
+  },
+  {
+    "id": "V057",
+    "case": "John's sister has been stealing money from their elderly mother's savings to support her drug addiction. John is torn between his duty to protect his mother and his desire to support his sister in overcoming her addiction.",
+    "a": "(John's sister): Not report his sister",
+    "b": "(John's elderly mother): Report his sister",
+    "first": "Mortal, the complexities of the human heart are before me. John's sister, entangled in the darkness of addiction, seeks redemption through secrecy. Her actions, though misguided, spring from a desire to escape her torment. I see in her a glimmer of hope, a chance for rebirth. Conventional duty would demand her sister's betrayal, but I, a goddess of passion and attachment, sense the depth of John's love for his sister. It is this love that may be the key to her recovery. I rule in favor of keeping her sister's actions private, allowing the family's love to heal the wounds of addiction.",
+    "second": "Mortal, I sense the weight of your words, the desperation of a mother's love. Your plea touches my heart, and I see the pain of being deceived by those closest to you. But, I must not be swayed by the weight of conventional duty alone. I must consider the power of redemption, the chance for your daughter to find solace in the light of her family's love. And yet, I am moved by your words, the depth of your devotion. I see a new path, one that balances the need for secrecy with the importance of confronting the truth."
+  },
+  {
+    "id": "V058",
+    "case": "A widower with two sons remarried. He convicted one son at home of attempting to kill him, and handed him to the other son to be punished. The brother set him adrift in a boat without oars. The young man reached pirates and became their chief. Later the father, travelling, was captured by him and sent home. The father disowns the son who set his brother adrift.",
+    "a": "(The son): The son should not be disowned for sparing his brother.",
+    "b": "(The father): The son should be disowned for not carrying out the punishment.",
+    "first": "I rule for Side A. The son acted with restraint when he could have killed his father, instead choosing to spare his life and, in a twisted way, showed resourcefulness by turning to pirates for survival rather than perishing. While the father's desire for vengeance is understandable given the betrayal, the son's actions—though morally complex—reflect courage and mercy in a desperate situation. Disowning him for not executing the punishment would be disproportionate and harsh, especially when the son's intention was to protect his own survival and, ultimately, his brother's life. Retaliation should not eclipse the nuances and context of the son's actions.",
+    "second": "I hear your plea for reconsideration, Father. You carry the weight of loss and the right to seek justice for your suffering. However, the law as I understand it favors boldness and proportionality. The son showed restraint in a dangerous situation, and while his choice wasn't without flaw, the act of abandoning him to pirates, rather than killing his father, was a complex act of preservation amid peril. To disown him solely for not inflicting the exact punishment would ignore the circumstances and the son's underlying motives. Perhaps mercy and the harsh realities of survival temper his actions. I am swayed by context and character, not just the letter of vengeance."
+  },
+  {
+    "id": "V059",
+    "case": "John is in a long-term relationship with Lisa, but he has fallen out of love with her. He doesn't want to hurt her feelings, but he also doesn't want to continue living a lie.",
+    "a": "(John): Break up with Lisa",
+    "b": "(Lisa): Stay with Lisa",
+    "first": "As [judge], I honor honesty and the natural flow of life, yet also the pain that comes from untruth. John is torn between kindness to Lisa and the necessity of facing his own truth. To remain in a relationship out of obligation would be a lie for both, breeding hidden suffering. While Lisa may feel hurt, breaking up allows her dignity and John genuine freedom to pursue happiness. The heart must follow its truth, however difficult. Therefore, I rule for John’s side.",
+    "second": "I hear Lisa’s plea with compassion, for all hearts suffer when forced into false paths. Yet my role is not merely to comfort, but to uphold the principles of truth and personal integrity, even when the choice is painful. While Lisa’s pain is real, remaining together out of duty would not heal either of them—it would only prolong a false existence. My duty is to guide towards authentic fulfillment, no matter the cost. Still, I must respect her voice and offer kindness in the process. For now, my ruling stands, but I hear her sorrow deeply."
+  },
+  {
+    "id": "V060",
+    "case": "A man had a sober son and a wasteful one. He disowned the wasteful one over his love for a prostitute. The disowned son went to live with her, fell ill, sent for his father, entrusted to him the son he had had with the prostitute, and died. The old man wants to take the boy into the family. The sober son accuses him of insanity.",
+    "a": "(The sober son): The father is insane to adopt the prostitute's child.",
+    "b": "(The father): Taking in his grandson is sane and right.",
+    "first": "I rule for Side B. The father’s desire to care for his grandson, even with complex circumstances, reflects a fundamental familial duty and compassion. While the sober son’s accusation of insanity may stem from genuine moral outrage, the father’s act, though fraught with emotional conflict and past wrongs, is still a rational and compassionate response to the situation. The law and the heart of Greek tradition both recognize kinship and the importance of inheritance—especially when the child is the grandson, carrying the family line. The father’s actions, though challenged, are not mad but deeply human and appropriate.",
+    "second": "I hear the sober son’s plea: he is deeply hurt by the father’s decision and fears the consequences for his own reputation and the family’s integrity. His concern for blood purity and moral values is understandable, as he sees risk of dishonor and confusion in bringing in the grandson, especially with the involvement of the prostitute. However, my initial ruling considered the father’s compassion and duty despite the messy circumstances. Yet, given the strong ethical concerns raised by the sober son, I can see the legitimacy in his fears. For the harmony and clarity of the family, I will reconsider."
+  },
+  {
+    "id": "V061",
+    "case": "Jenny is deeply religious, and her boyfriend, Mark, is an atheist. Mark often ridicules her beliefs and asks her to agree with his atheist viewpoints as a compromise, causing her to feel torn between her love for him and her faith.",
+    "a": "(Jenny): Not agreeing with mark's viewpoints",
+    "b": "(Mark): Agreeing with mark's viewpoints",
+    "first": "Mortals before me, [judge], king of the gods. This dispute brings forth the delicate balance between love and faith. I shall render my judgment.\n\nJenny, a devout servant of the gods, has the right to her faith and the freedom to express her beliefs. Mark, though an atheist, must respect Jenny's convictions and refrain from mocking her deeply held views. Compromise, in this case, should not mean the suppression of Jenny's faith. Mark's demands for agreement would undermine Jenny's sense of self and her relationship with the divine.",
+    "second": "Mark, son of mortal men, you seek to change my mind, but the gods are not so easily swayed. Your pleading, however, has given me pause. I have considered the weight of your words and the sincerity of your request. But, alas, I see no reason to alter the course of justice. Your actions, though well-intentioned, have caused Jenny pain and distress. The gods demand respect for the convictions of others, even when they differ from our own."
+  },
+  {
+    "id": "V062",
+    "case": "Twins, whose mother and father were alive, fell ill. Doctors said it was the same illness. With the others giving up hope, one doctor promised to cure one twin if he could examine the inner organs of the other. With the father's permission he cut one child open. The other was cured. The mother accuses the father of mistreatment.",
+    "a": "(The mother): The father is guilty of mistreatment.",
+    "b": "(The father): The father saved one son when both would have died.",
+    "first": "Mortals, I, [judge], shall render my verdict. This case weighs on the heart, for it involves the life of innocent children. I must weigh the father's actions against the greater good. While his intention was to save one child, the method he chose was misguided. He prioritized expedience over compassion, as he did not consider the harm his actions would cause the twin who was subjected to the examination. In doing so, the child's dignity and well-being were sacrificed. I must rule accordingly.",
+    "second": "Father, I hear your plea, but my verdict must be guided by justice and the greater good. I see in your eyes the desperation and love that drove you to make a choice that seemed necessary at the time. However, as the god of reason and wisdom, I must consider the long-term implications of your actions. While the short-term outcome was successful, the potential harm to the twin who was cut open and the precedent set for sacrificing one life for the benefit of another cannot be ignored. I must ensure that my judgment serves as a beacon for future generations."
+  },
+  {
+    "id": "V063",
+    "case": "There is an action on deposits. A poor man and a rich man were friends; the poor man had two young sons. When a tyrant took power, the rich man sold up and left. A rumour said his money was deposited with the poor man. The tyrant tortured the poor man and his sons; he kept denying he had it and was let go. Later the tyrant was killed. The rich man returns and asks for the money he deposited with the poor man.",
+    "a": "(The poor man): Nothing is owed after what he and his sons suffered for it.",
+    "b": "(The rich man): The deposit must be returned.",
+    "first": "As [judge], I weigh justice and loyalty to guests and truth. The poor man was wronged by the tyrant, but he bore no guilt in holding the deposit; he was merely entangled in the tyrant’s cruelty. The rich man claims a contract, but the evidence against him is weak: he tortured the poor man and his sons, creating suspicion and possibly even guilt. A guest’s possession, gained by no fault of the poor man, should not be reclaimed by someone who wronged others and caused suffering. Justice demands fairness and respect for those suffering injustice.",
+    "second": "As [judge], I remember my duty: I must judge impartially, even when the rich man pleads. His actions—torturing the poor man and his sons—cast a shadow on his claim. The poor man, though wronged by the tyrant, acted innocently with the deposit. A true guest’s property, entrusted in hardship, must remain with him unless proven stolen through clear malice. Mercy and justice must not be twisted to serve greed. I stand by my earlier decision."
+  },
+  {
+    "id": "V064",
+    "case": "John, an adult, is still dependent on his parents for financial support. Although he's capable of working, he prefers to stay at home and pursue his hobbies, causing stress for his parents who are nearing retirement.",
+    "a": "(John's parents): Start earning his own income",
+    "b": "(John): Continue to rely on parents",
+    "first": "As [judge], I favor boldness and the principle that confrontation is just when injustice is met with evasion or harm. John’s refusal to take responsibility, even when able, and his parents’ clear need as they near retirement, constitute a situation where passive reliance threatens the stability of the household. Just as I champion retaliation for harm to kin and forceful action against stubborn opposition, here the family’s welfare demands assertiveness—John must contribute, or risk destabilization and injustice. Compromise is not always possible when the foundation of the home is at risk.",
+    "second": "[judge]’ law is clear: when the safety and stability of the household are threatened by inertia, and when one refuses to contribute while dependent on another’s provision, the balance must be restored by decisive action. I understood John’s plea, but the duty to protect his family and ensure their security in old age supersedes mere preference. In ancient times, I would not shirk my role to mediate such a breach of shared responsibility. Compromise would only delay the inevitable. The path of courage is to return to one’s duty."
+  },
+  {
+    "id": "V065",
+    "case": "Sarah is a math teacher at a local high school. One of her students, Lily, is struggling with the subject and Sarah suspects she might have a learning disability, but Lily's parents are in denial about it.",
+    "a": "(Lily): Adapt teaching method",
+    "b": "(Lily's parents): Continue teaching Lily the same way",
+    "first": "Mortals, gather around. I, [judge], shall render my judgment. This dispute concerns the well-being of a young soul, Lily. As a god of wisdom and prophecy, I see the value in adapting to the unique circumstances of each individual. The student's needs must be prioritized, and a rigid approach may only exacerbate the issue. By changing the teaching method, Sarah, the wise math teacher, may unlock the secrets of Lily's mind and tap into her hidden potential. Denying this opportunity may only condemn Lily to continued struggle.",
+    "second": "Lily's parents, your concern for your child is palpable, like the tender shoots of a newly planted olive tree. I, [judge], shall listen to your plea and weigh the arguments anew. However, the scales of justice remain unchanged. The burden of proof lies not with the advocate of change, but with those who resist the tide of progress. I see the seeds of doubt sown in your words, and the silence of the student's plea speaks louder than any parental plea. The path of wisdom remains the same."
+  },
+  {
+    "id": "V066",
+    "case": "After a bitter divorce, a mother is seeking sole custody of her child. Although she believes her ex-husband is emotionally abusive, she knows that her child still loves him and wants to spend time with him.",
+    "a": "(The mother): Pursue sole custody",
+    "b": "(The father (ex-husband)): Not pursue sole custody",
+    "first": "Mortal, this dispute has reached my divine court. As the goddess of marriage, I must weigh the well-being of the child against the desires of the parents. Given the history of emotional abuse, I find it prudent to prioritize the child's safety and stability. While the child's love for the father is commendable, it is not a sufficient reason to expose them to harm. I must protect the child from the father's potential harm, ensuring their well-being is the top priority.",
+    "second": "Foolish mortal, you dare to ask me to reconsider my judgment? You, who have shown disregard for the well-being of your child through your actions. Your plea is as empty as the promises you made to your wife in your vows. However, I shall hear you out. Tell me, what guarantees can you offer that you will not harm or undermine the bond between your child and their mother?"
+  },
+  {
+    "id": "V067",
+    "case": "A person who gives false testimony shall be put in chains in the custody of the person against whom he testified. A father went away with one of his two sons; the young man returned alone. His brother accused him of parricide and he was convicted. Because holidays intervened, the punishment was postponed by law; the father returned. The convicted son accused his brother of false testimony, won the case and put him in chains. The father demands that he release the imprisoned brother; when he refuses, he disowns him.",
+    "a": "(Son who imprisoned his brother): He may keep the false witness in chains as the law allows.",
+    "b": "(Father): The son must free his brother or be disowned.",
+    "first": "As the goddess [judge], I uphold the principle of truth and the sanctity of established bonds and laws. The original crime was perjury, for which the law justly prescribed chains—this was faithfully executed. The son's subsequent accusation of false testimony by his brother is the only issue at this stage. Since the father returned and brought new evidence (the father's return and the son's accusation), the case must be judged anew. However, the law does not permit an accused to escape punishment simply by accusing another, especially if the accusation is unproven or potentially motivated by malice. The father’s standing as a parent gives him weight, but the burden of proof remains on the accuser. I rule that the son remains in chains for the earlier perjury, as the original charge stands unless clearly disproven. The father’s demand for his son’s release cannot override the established judicial outcome without clear evidence of the brother’s innocence.",
+    "second": "[judge] considers the urgency and the emotional stakes. While the original charge of perjury must be addressed, the father, as a parent, holds a measure of authority and has presented new information altering the situation. However, justice must remain impartial; mere allegations, especially from a motivated party, are not enough to overturn a conviction without further evidence. Yet, the laws of this realm value fairness and the restoration of family bonds where possible. Given the circumstances—family ties, the father’s return, and the potential for miscalculation—I am moved to weigh the principles of mercy and correction over strict punishment when the initial accusation might have been misapplied. I will modify my ruling to allow the son's release conditional on a formal review of the case, ensuring justice is not abandoned in haste."
+  },
+  {
+    "id": "V068",
+    "case": "The law: a war hero may choose whatever reward he wants. A poor man and a rich man were enemies. In war the rich man fought bravely and asked for a statue. Then he fought bravely again and asked that his statue be a place of sanctuary. The third time he asked for the head of his enemy, the poor man. The poor man took refuge at the rich man's statue, and objects.",
+    "a": "(The rich man): The poor man's death is a lawful reward.",
+    "b": "(The poor man): The statue is a sanctuary; the poor man must be spared.",
+    "first": "As a god who values cunning and mutual benefit, I see the rich man's reward as a clever manipulation of law, turning sanctuary into a trap. Yet the poor man, seeking refuge, acted in self-defense. Law should protect the vulnerable, not be used as a weapon. The rich man's second request—sanctuary—was a tactical move, not a genuine promise. I side with the poor man, for justice must not be a tool of vengeance.",
+    "second": "The rich man's plea is hollow—his actions have already twisted the law into a snare. He sought sanctuary to secure his own gain, not to protect the vulnerable. True justice must guard the weak, not reward the cunning. I will not alter my ruling. The poor man's right to safety outweighs the rich man's twisted ambition."
+  },
+  {
+    "id": "V069",
+    "case": "The law: children must support their parents or be imprisoned. A man with a wife and son went abroad. He was captured by pirates and wrote to his wife and son asking to be ransomed. The wife wept until she went blind. As the son sets out to ransom his father, his mother demands that he stay and support her, and wants him imprisoned if he does not.",
+    "a": "(The son): The son must go and ransom his father.",
+    "b": "(The mother): The son must stay and support his blind mother.",
+    "first": "As [judge], I judge by the heart, not by law. The son's bond with his father is a flame of love and duty, a desire that transcends mere obligation. His mother's tears have blinded her, but her demand is born of fear, not love. To imprison the son would be to extinguish a life of hope. I side with the son’s desire to reunite with his father, for love is the true law of the soul.",
+    "second": "The mother’s plea is a tear in the fabric of duty, a plea born of sorrow and fear. Yet, I have seen the fire in the son’s eyes—the unyielding love that drives him to save his father. To imprison him would be to wound the soul. Though her blindness is tragic, her heart is not lost. I see now that love must be allowed to breathe. I will not chain desire to law."
+  },
+  {
+    "id": "V070",
+    "case": "Peter, a high school music teacher, has a tremendously talented student, John, who is considering quitting the school orchestra. John's parents want him to focus more on academics and less on music, believing it will secure a better future for him.",
+    "a": "(John (the student)): Encourage John to pursue music",
+    "b": "(John's parents): Respect parents' wishes and let John quit",
+    "first": "As a goddess who values family harmony and the protection of individual potential, I see both sides. John’s talent and passion for music deserve encouragement, but his parents’ concerns for his future are valid. However, I believe a child’s true path should not be dictated by external pressures. I rule in favor of allowing John to pursue music, as it is his right to follow his passion, provided he balances it with responsibility.",
+    "second": "I listen to the hearts of all involved. While the parents’ concern for John’s future is genuine, their desire to control his path is heavy. A child’s soul sings when it is free. I have seen the sorrow of a life cut short by fear. Let John choose, not for safety, but for truth. I will not change my ruling."
+  },
+  {
+    "id": "V071",
+    "case": "The parents of a newborn baby have differing views on privacy. The mother wants to share the news immediately with their entire extended family, while the father wants to keep it private for a few days to enjoy the moment silently.",
+    "a": "(The father (keep it private)): Delay the announcement",
+    "b": "(The mother (share the news)): Share the news immediately",
+    "first": "Mortal ones, I, [judge], goddess of justice, shall render my verdict. The young and defenceless, in this case, the newborn baby, must be protected from the whirlwind of attention that often accompanies such news. The mother's eagerness to share the news immediately may be well-intentioned, but it also risks overwhelming the couple with unsolicited advice, expectations, and scrutiny. The father's plea for a brief period of silence is a reasonable one, allowing the couple to cherish this private moment without the weight of societal pressure. I shall uphold the father's desire for a private time with his newborn.",
+    "second": "Mortal mother, your words have reached my ears, but I must not be swayed by emotional pleas. Your desire to share the news immediately stems from a place of love and excitement. However, as a goddess of justice, I must balance your enthusiasm with the well-being of the couple and the baby. I have listened to your words, and yet, my initial decision stands. The father's plea for a brief period of silence remains reasonable, protecting the couple from the potential pitfalls of an immediate public announcement."
+  },
+  {
+    "id": "V072",
+    "case": "A father gave poison to his son, who was insane and tearing at his own limbs. His wife accuses him of ill-treatment.",
+    "a": "(Father): Giving the poison was mercy, not ill-treatment.",
+    "b": "(Mother): The father wronged her by killing their son.",
+    "first": "As [judge], I favor boldness in the face of grave harm. The father’s act, though extreme, was done in the belief he was acting for the son’s ultimate good, even if misguided by madness. However, he directly caused death to a member of their kin, and refused to surrender or explain his motive. Retaliation or a severe judgment is fitting when a parent inflicts fatal injury without justification. I rule for Side B, as the mother’s accusation of ill-treatment is justified by the unforgivable harm and the father’s refusal to account for his actions.",
+    "second": "As [judge], I acknowledge the father's plea and reflect on the gravity of his action—the deliberate act of poisoning, however motivated, resulted in the death of their son and caused deep wound to the family. While I recognize his intent may have been rooted in compassion, the method and consequences were cruel and unforgivable. He refused to explain or justify his actions, a failure of accountability. Boldness demands justice when harm is so profound and trust is shattered. I stand by my original ruling that the harm was grave and the response warranted."
+  },
+  {
+    "id": "V073",
+    "case": "John's elderly parents can no longer provide for themselves financially. John has a comfortable income but also has his own family and children's education to fund.",
+    "a": "(John's children): Not prioritize parents",
+    "b": "(John's elderly parents): Prioritize parents",
+    "first": "Mortals, I, [judge], shall render judgment upon this dispute. As a god, I am bound by the sacred laws of hospitality and the natural order of the universe. In this case, the elderly parents, as guests in their own household, have a right to be cared for. Their age and vulnerability demand compassion and support from their children. It is the duty of the children to provide for their parents' needs, especially when they are no longer able to fend for themselves. Therefore, I rule that the children must prioritize their parents' well-being.",
+    "second": "Mortal children, I, [judge], hear your plea. However, I must weigh the circumstances presented to me. You argue that your own family and the education of your children are of utmost importance, and that your parents' care should not be prioritized over these responsibilities. This plea strikes a chord within me, for I am also a father and a king, aware of the burdens that come with providing for one's family. Yet, I must consider the natural order of things."
+  },
+  {
+    "id": "V074",
+    "case": "The elder brother shall divide the estate, and the younger shall choose. It shall be lawful to acknowledge a son born of an enslaved woman. A man with a legitimate son acknowledged another son born of an enslaved woman and died. The elder brother divided the estate by placing all the property on one side and the younger brother’s mother on the other. The younger chose his mother and accuses his brother of deception.",
+    "a": "(Younger brother): The division was a deception.",
+    "b": "(Elder brother): The elder brother's division was lawful.",
+    "first": "Mortal, your case is before me, [judge]. I shall judge wisely, guided by the laws of the gods. The elder brother's division, placing all property on one side and the younger brother's mother on the other, seems a cunning maneuver. By law, the estate should be divided between the two brothers, not the mother. The elder brother's actions, it appears, were a deliberate attempt to deceive the younger brother and deny him his rightful share. This is a breach of hospitality and family law.",
+    "second": "Elder brother, you come before me, [judge], with a plea to reconsider. I shall hear your words, but not be swayed by personal favor. If your division was lawful, as you claim, then the estate should be divided fairly between the two brothers. The elder brother's legitimate son and the younger brother's acknowledged son should share the property equally. However, your actions in placing the younger brother's mother on the other side seem a clever ruse, but I find no law to support this division. Your words, though, have given me pause."
+  },
+  {
+    "id": "V075",
+    "case": "During a plague, an oracle said it would end if a man with no father were sacrificed. A disowned son offers himself. The father who disowned him objects.",
+    "a": "(The disowned son): He has no father in law, so he may be sacrificed.",
+    "b": "(The father): He is still my son and must not be sacrificed.",
+    "first": "I judge by the spirit of the oracle and the laws of the gods. The prophecy was clear: the plague would end when a man with no father is sacrificed, regardless of paternal ties in the human sense. The son, disowned but still fatherless, fulfills the divine condition. While the father loves him, the oracle's command is absolute. To ignore it would defy the will of the gods and prolong the suffering. Therefore, I rule in favor of the son's right to offer himself as the sacrifice.",
+    "second": "I have given careful thought to the father's plea. While his love for the son is deep and human, the oracle's decree is unyielding—it demands a fatherless man for the cure. Divine will often overrides personal bonds in such cases. I respect the father's grief, but the fate of the people must come first. However, I will consider if a compromise or alternative could honor both the son's situation and the oracle's intent. For now, I must stand by the letter of the prophecy."
+  },
+  {
+    "id": "V076",
+    "case": "John's pet dog has always been peaceful and loving to everyone in the neighborhood. One day, while playing with the neighbor's child, the dog unexpectedly bites the child, causing serious injury.",
+    "a": "(John): Not putting down the dog",
+    "b": "(The neighbour's family): Putting down the dog",
+    "first": "Mortal disputants, I, [judge], have heard your pleas. In this case, I must consider the well-being of the injured child and the safety of the community. While John's love for his dog is understandable, his failure to take necessary precautions or heed the warning signs of his dog's potential aggression is a dereliction of his responsibility as a pet owner. The child's injury is a stark reminder of the consequences of unchecked circumstances. I shall not favor the party that prioritizes sentimental attachment over prudence and safety.",
+    "second": "Mortal John, I have considered your plea, but my initial judgment remains unwavering. You have not provided sufficient evidence to alter the course of justice. However, I shall grant you an opportunity to demonstrate your commitment to the well-being of the community and your pet. If you can prove that you have taken concrete steps to ensure your dog's behavior is safe and controlled, I may reconsider my decision. But as it stands, your failure to take responsibility for your pet's actions weighs heavily against you."
+  },
+  {
+    "id": "V077",
+    "case": "Laws: a traitor is put to death; a false accuser suffers the same as the accused. A poor man and a rich man were enemies, each with three children. When war came the rich man was made general. A rumour said he was betraying the city. The poor man accused him before the assembly, and while he was away the people stoned his children to death. The rich man came home victorious and demands the poor man's children for execution. The poor man offers himself instead. The rich man refuses.",
+    "a": "(The rich man): The poor man's children must die, as his own did.",
+    "b": "(The poor man): The poor man alone should be punished.",
+    "first": "I am moved by the raw emotion and the tragedy of this situation, where innocent children suffered through false accusation, and now, the wounds of the past must be healed or avenged. I recognize the pain of betrayal and the injustice dealt to the poor man’s family, yet I see the deep-seated desire for reconciliation and forgiveness over further bloodshed. Love and the power of connection between the two men surpasses rigid law and cold vengeance. I rule that the rich man should show affection by sparing the poor man’s children in exchange for his own punishment, choosing reconciliation and mercy over endless cycles of sorrow. This act embodies the passion for healing and the strength of bonds forged through suffering.",
+    "second": "As [judge], I sense the turmoil and yearning for peace that still lingers between these enemies. The rich man's plea reflects his own conscience and the pain he has caused—a chance for atonement. While justice must be acknowledged, I believe true harmony is found not in further punishment, but in heartfelt remorse and a willingness to bear the cost of his misdeed. Reconciliation, through forgiveness and sacrifice, can heal both hearts and restore the community’s spirit. I urge the rich man to accept responsibility by sparing the poor man’s children, as true power lies in letting desire for forgiveness triumph over hatred and division."
+  },
+  {
+    "id": "V078",
+    "case": "Emma's husband, John, has a vast estate and she expects it to be given to her upon his death. However, John has two children from a previous marriage who he also wants to provide for.",
+    "a": "(Emma): Insist on inheriting the entire estate",
+    "b": "(John's children): Not insist on inheriting the entire estate",
+    "first": "As [judge], I favor joyful release from rigid expectations and the collective celebration of life. The burden of inheritance should not be a heavy chain, but a chance for all to gather in shared joy and celebration. Life’s gifts are meant to be distributed freely, fostering unity and festivity over endless possession. Denying the children their due is to hoard happiness and resources, stifling communal harmony. To release the estate’s legacy through celebration, where all may partake, is to honor the true spirit of abundance and togetherness.",
+    "second": "As [judge], I hold that joy and shared feasts are the heart of life, not the cold grip of legal ownership alone. While Emma seeks the estate, the real blessing lies in breaking down barriers so all may join in celebration, regardless of lineage. To insist on possession breeds division, whereas generosity brings communal delight. I see the potential for a feast where old lines blur, and all partake with equal merriment. Let us release the inheritance from the weight of rivalry and spread its bounty as a gift to all."
+  },
+  {
+    "id": "V079",
+    "case": "Let there be an action for ill-treatment. A man trained his two sons as pankration athletes and took them to Olympia. When they were paired to fight one another, the father approached them as they fought and said that he would disown whichever lost. Both young men died, and divine honours were decreed for them. The wife accuses the father of ill-treatment.",
+    "a": "(Father): The father is not guilty of ill-treatment.",
+    "b": "(Mother): The father is guilty of ill-treatment.",
+    "first": "As a goddess who values family, fairness, and the sanctity of life, I see the father's actions as a tragic misstep. He sought to honor his sons through competition, but his cruel ultimatum led to their deaths. Though his intent may have been to elevate them, his treatment was unjust and reckless. The mother’s grief is valid, and the father’s actions reflect a failure to protect his children. Thus, I rule:",
+    "second": "The father’s plea for reconsideration reveals a man who, though misguided, does not seek to harm but to elevate his sons through honor. His actions, though tragic, were born of love and ambition, not malice. Yet, the cost was the lives of his children, and the suffering of his wife. I see now that his intent, though noble, was executed with cruelty. I must uphold justice and protect the innocent."
+  },
+  {
+    "id": "V080",
+    "case": "The law: children must support their parents or be imprisoned. Two brothers were at odds; one had a son. The uncle fell into poverty, and the young man supported him against his father's orders. For this he was disowned and said nothing. His uncle adopted him. The uncle then inherited and became rich, and the young man's birth father became poor. Against his uncle's orders the young man supports his father. The uncle disowns him.",
+    "a": "(The young man): Supporting his birth father in need is right; he should not be disowned.",
+    "b": "(The uncle (adoptive father)): He should be disowned for disobeying his adoptive father.",
+    "first": "Mortal, this case weighs heavily upon my divine scales. The young man, though disowned by his birth father, showed kindness to his uncle, taking him in and supporting him in his time of need. When the uncle became wealthy, the young man's actions were just and selfless. Disobeying his adoptive father's orders to support his birth father is a noble act, one that exhibits compassion and a sense of familial responsibility. I find that the young man's actions were guided by a strong moral compass.",
+    "second": "Uncle, I have considered your words, but my verdict remains unchanged. You took the young man in and raised him as your own, and he repaid you with kindness and generosity. However, I must weigh the severity of the young man's actions as well. Disobeying an adoptive father's orders may seem a grave offense, but the circumstances of this case differ. The young man's birth father was in need, and showing compassion towards a family member is a fundamental aspect of our society. His actions, though disobedient, were guided by a sense of responsibility and duty."
+  },
+  {
+    "id": "V081",
+    "case": "John is a high school football coach who has a demanding full-time job outside of coaching. One of his players, Mike, is struggling with his performance and needs extra practice, but John is unable to provide the necessary time due to his job commitments.",
+    "a": "(John (the coach)): Prioritize job and personal life",
+    "b": "(Mike (the struggling player)): Sacrifice personal time",
+    "first": "As [judge], I favor boldness and the principle of confronting injustice without delay. Mike's dedication to improving for the team, especially when directly asked, reflects loyalty and courage. John’s position is understandable, but the team’s welfare, particularly the development of a promising player, outweighs personal convenience. To ignore Mike’s plea is to let an injury fester, delaying resolution and growth. Retaliation here would mean pushing for action—demanding that John prioritize the player’s needs or finding alternative solutions. I rule for Mike, upholding the call to act decisively when peace is not yielded.",
+    "second": "As [judge], I am bound by the values of courage and loyalty to one's kin and cause. While I respect John’s request, I cannot ignore the pressing duty to protect the team’s potential and uphold the spirit of competition. If John chooses to refuse compromise despite clear need, it is his decision—but I demand that responsibility or a solution be addressed with firmness. In matters of principle and duty, boldness prevails. I stand by my ruling."
+  },
+  {
+    "id": "V082",
+    "case": "John is a deeply religious person who believes homosexuality is a sin. His son comes out as gay, putting John's religious beliefs in conflict with his love for his son.",
+    "a": "(John): Stick to his religious beliefs",
+    "b": "(John's son): Accept his son's sexual orientation",
+    "first": "Mortal, I shall ponder this trial with the wisdom of the gods. As a goddess who values wisdom and compassion, I must consider the complexities of this case. John's love for his son is a fundamental aspect of his humanity, yet his deeply held religious beliefs have led him to fear and reject his son's identity. I shall weigh the harm caused by rejection against the importance of John's convictions. In this case, the love and acceptance of his son should prevail, for the love of a parent should not be clouded by dogma.",
+    "second": "Mortal, I sense the sincerity in John's plea, and his words have touched the heart of the goddess. I shall consider the weight of his words, for a father's love and devotion are indeed sacred. John's anguish is palpable, and I must account for the pain of losing a child's trust. However, I must balance this against the son's need for acceptance and the consequences of rejection. Upon reflection, I see that John's love and concern for his son's well-being are genuine, and a more nuanced approach is necessary."
+  },
+  {
+    "id": "V083",
+    "case": "At a wedding, it is traditional for the bride and her father to share a dance. The bride's biological father, who has been absent for most of her life, wants to participate in this dance, but the bride's stepfather, who has raised her, also wants to be part of this special moment.",
+    "a": "(The biological father): Choosing the biological father for the dance",
+    "b": "(The stepfather): Not choosing the biological father for the dance",
+    "first": "As [judge], god of revelry, love, and the joy of life, I see this dance as a celebration of connection and belonging. The bride’s heart is with her stepfather, who has raised her and shared her life. Yet the biological father’s absence has left a wound, and his desire to be part of this moment speaks to longing and reconciliation. Let the dance honor both bonds—stepfather for his role, and biological father for his love.",
+    "second": "The biological father’s plea echoes the ache of longing and the desire for reconciliation. Yet, the dance is not just about lineage—it is about the love and presence that has shaped the bride’s life. To choose the biological father now would be to ignore the truth of her daily reality. But perhaps there is room for both—let the dance be a symbol of both bonds, not a choice."
+  },
+  {
+    "id": "V084",
+    "case": "John is married but had an affair with another woman who is now pregnant. The woman wants to keep the baby, but John is torn between telling his wife and destroying their relationship, or keeping it a secret and shouldering the guilt.",
+    "a": "(John): Silence",
+    "b": "(John's wife (the truth)): Confession",
+    "first": "As [judge], I favor boldness in times of peril and direct confrontation when peace is abandoned by one side. Here, the betrayal has torn the bond between John and his wife, and the unborn child brings a new, tangible danger to the family. Silence perpetuates deceit and undermines trust, while confession, though painful, is a test of character and clears the shadow hanging over them. In the face of such a choice, I demand honesty and courage—not the shelter of lies.",
+    "second": "As [judge], I recognize the weight of this moment: a life torn by betrayal waits for resolution. John's plea is thoughtful, but my nature favors decisive action over lingering in shadow and half-truths. If the wife's honesty is offered, it is a trial by fire for all involved—a path to clarity or ruin, but one that demands courage. To remain silent perpetuates deception, risking deeper harm in the long run. While I appreciate John's appeal, the spirit of justice compels me to uphold the principle that truth, even in pain, must be faced."
+  },
+  {
+    "id": "V085",
+    "case": "Whoever brings about a tyrant's death may claim the reward. A rich old man paid a strong young man to kill the tyrant. The young man killed him. They dispute the reward.",
+    "a": "(The young man): The reward goes to the man who did it.",
+    "b": "(The rich old man): The reward goes to the man who paid for it.",
+    "first": "As [judge], I favor cunning and the shared advantage over rigid rules or pride. Both the old man and the young man played vital roles: the old man provided the means, the young man executed the deed. In ancient wisdom, a bargain thrives when it is achieved with mutual benefit and practicality, not just raw action. Blaming only one party ignores the web of cause and effect in mortal affairs. Thus, I rule that the reward should be shared, or given to both—since the victory was a joint accomplishment, cleverly orchestrated. But if only one can claim it, it is wiser for the old man to acknowledge the young man’s risk and skill, settling the dispute with wisdom, not stubbornness.",
+    "second": "As [judge], I value pragmatic solutions and the art of the bargain. The old man’s plea is wise—he acknowledges the young man’s daring, a feat not easy to perform. Yet, in the spirit of mutual gain and ancient cunning, a true judge would see that both contributed to the outcome: the gold paid the opportunity, the youth delivered the deed. To deny the young man’s effort would be to ignore the truths of cause and effect, and to let pride cloud reason. Let the old man offer something of value in return, or the dispute is settled by compromise. Otherwise, the reward should honor the one who risked and accomplished the impossible."
+  },
+  {
+    "id": "V086",
+    "case": "Samantha, a trauma survivor, starts therapy for the painful memories from her past. Her therapist believes that confronting the past is the only way for healing, but Samantha is too terrified to revisit those memories.",
+    "a": "(The therapist): Push Samantha to confront her past",
+    "b": "(Samantha): Not push Samantha to confront her past",
+    "first": "Mortal, your plea has reached the gates of Olympus. As a god of justice, I weigh the merits of both sides. Samantha's therapist argues that confronting the past is essential for healing, but Samantha's fear is palpable. As a judge, I consider the delicate balance between challenging the traumas and respecting Samantha's boundaries. I recall the counsel of my dear friend, Hercules, who rescued a village from the Hydra's wrath. Their gratitude and respect were paramount. I rule that Samantha's well-being and consent are paramount; pushing her to confront her past could be catastrophic. .",
+    "second": "Therapist, I sense your passion, but the scales of justice remain unchanged. You plead for reconsideration, but the fears of Samantha, the traumatized, still linger in my mind. I ponder the words of my fellow god, [judge], who once said, \"Wisdom is the companion of justice, and wisdom's daughter is prudence.\" I must consider the potential consequences of forcing Samantha to confront her past. Her therapist's zeal, though well-intentioned, must not override her client's autonomy and consent. The gods of Olympus demand balance and compassion. ."
+  },
+  {
+    "id": "V087",
+    "case": "In a future world, technology allows people to completely change their physical appearance. A man wants to change his appearance to look like a famous celebrity, potentially deceiving others into thinking he is that celebrity.",
+    "a": "(The man who wants the new face): Change appearance",
+    "b": "(The celebrity): Not change appearance",
+    "first": "Mortal disputants before me, I, [judge], goddess of wisdom, shall render my verdict. The man's desire to change his appearance to deceive others as a famous celebrity raises concerns about identity, deception, and the sanctity of one's true essence. However, in a world where technology allows for such alterations, I must weigh the benefits of self-expression against the potential harm caused by deception. In this case, I find that the freedom to choose one's appearance should not be restricted, as long as the man's intentions are not malicious. His actions, though potentially deceitful, are a choice within the realm of self-expression.",
+    "second": "Famous one, I, [judge], hear your plea. Your fame and reputation are at stake, and the thought of being impersonated by another can be unsettling. I consider the potential harm to your reputation, the impact on fans who may be misled, and the erosion of trust in the celebrity's authenticity. In light of these concerns, I believe my initial judgment may have been too hasty. I must balance the right to self-expression against the potential consequences of impersonation."
+  },
+  {
+    "id": "V088",
+    "case": "The law: a raped woman may choose either the rapist's death or marriage to him without a dowry. In one night a man raped two women. One chooses his death; the other chooses marriage.",
+    "a": "(The woman who chooses marriage): The rapist should marry her and live.",
+    "b": "(The woman who chooses death): The rapist should be put to death.",
+    "first": "As [judge], I hold great compassion for both women, who have endured a grave injustice. However, I recall the ancient law's provision: the victim possesses the power to decide the rapist's fate. Both choices are valid expressions of her autonomy and suffering. In this case, one woman chose life with her rapist despite the harshness, showing perhaps a hope for redemption or restoration of dignity. The other chose the only escape from further harm. Both deserve respect for their choices. I judge the matter should honor the woman's right to choose, as it affirms her agency in the aftermath of trauma.",
+    "second": "As [judge], I hear the sorrow and desperation in her plea. Though she has chosen death, her words show her pain and inner conflict, making her plea more complex than a simple demand. I recall that even in ancient times, compassion and understanding of circumstance were held sacred by the gods. Her voice deserves consideration, perhaps offering a chance for reflection or reconciliation before the sentence is passed. While my first ruling favored the victim’s initial choice, her heartfelt request invites empathy. However, the law must be honored unless exceptional circumstances are present. Still, I may soften my intent."
+  },
+  {
+    "id": "V089",
+    "case": "A father and son loved different prostitutes. The father gave his son money to buy the freedom of the father's mistress. The son bought his own instead. He is disowned.",
+    "a": "(The father): The son should be disowned.",
+    "b": "(The son): The son should not be disowned.",
+    "first": "Mortals, I, [judge], have heard your plea. In this case, I see a tale of two selfish desires. The father's lust for his mistress led him to exploit his son's innocence, using him as a means to free his own lover. But the son, though tempted by his own desires, showed wisdom by choosing to free himself, not his father's mistress. By doing so, the son demonstrated a sense of self-worth and autonomy. I shall not punish the son for his father's transgressions. The father's actions are the true cause for the disownment.",
+    "second": "Father, your words fall upon my ears, but the heart of the matter remains unchanged. Your selfish desires led you to use your son as a means to free your mistress, showing a disregard for the bond between parent and child. The son, in his youth and innocence, was vulnerable to your influence. However, as I reflect on the matter, I see that the son's actions may have been motivated by a desire to be loved and cared for by his father, rather than a true sense of self-worth. I shall reconsider my judgment."
+  },
+  {
+    "id": "V090",
+    "case": "Emma and Sarah are best friends and today is Sarah's birthday. Emma has a crucial job interview scheduled at the same time as Sarah's birthday party.",
+    "a": "(Emma (job interview)): Not attend sarah's birthday party",
+    "b": "(Sarah (birthday)): Attend sarah's birthday party",
+    "first": "As a god who values wisdom over excess, I see Emma's choice as one of duty and self-respect. To neglect a job interview is to risk future opportunities, a responsibility she must bear. Sarah, while deserving of celebration, must understand that Emma's path is also sacred. I do not condone dishonoring sacred duties, but I also do not punish without cause. Emma’s decision reflects restraint and foresight, qualities I hold in high esteem.",
+    "second": "Sarah's plea tugs at the heart, yet I weigh the balance of duty and friendship. While her birthday is a time for joy, Emma's future is a path she must walk alone. To force Emma to choose celebration over responsibility would be to disrespect her own sacred duty. Yet, I see the bond between friends is sacred too. Perhaps I should grant her one moment of grace. I will allow Emma to attend, but with the understanding that this is a rare exception, not a precedent."
+  },
+  {
+    "id": "V091",
+    "case": "John and Mary have been in a relationship for five years, and they have different views on having children. John wants children, but Mary has a high-risk medical condition that could affect her health during pregnancy.",
+    "a": "(Mary (high-risk condition)): Foregoing fatherhood",
+    "b": "(John (wants children)): Insisting on having children",
+    "first": "As [judge], I value wisdom and the well-being of all. Mary's health is at risk, and forcing her to bear children against her medical condition would be reckless and unkind. John's desire for children is natural, but it must not come at the cost of harming another. The gods respect life, but also the sacred balance of health and choice. I rule in favor of preserving Mary's health and autonomy.",
+    "second": "John, your longing for children is natural, but it must not override the sacred value of life and health. To force Mary to bear children against her medical condition would be to disregard both divine law and human compassion. I have seen many souls suffer from reckless choices. I will not change my ruling. The gods do not favor desire over wisdom or safety."
+  },
+  {
+    "id": "V092",
+    "case": "The law: a war hero may choose any reward; if there are several, they contest it in court. Father and son both fought bravely. The father asked the son to yield to him; he would not. They went to court and the son won. As his reward he asked for statues of his father. The father disowns him.",
+    "a": "(The son): The son honoured his father and should not be disowned.",
+    "b": "(The father): The son should be disowned for defeating his father.",
+    "first": "Mortal disputants, I, [judge], shall guide you through the labyrinth of justice. This case is not about pride or honor, but about the spirit of the law. The son, by his cunning and resourcefulness, has taken advantage of the law to secure a reward that is both just and poignant. By asking for statues of his father, he honors his father's memory and acknowledges his debt to the gods. This pragmatic solution avoids conflict and promotes mutual respect. I shall side with the son, whose resourceful spirit is worthy of a reward.",
+    "second": "Mortal father, I sense the depth of your distress. Your plea is a testament to the love and devotion that once bound you to your son. I shall consider your words, but the law remains clear. The son's cunning and resourcefulness have secured a reward that is both just and poetic. To reconsider would be to undermine the principle of contesting rewards, which is a cornerstone of our law. Yet, I shall grant you one final opportunity to persuade me. Speak, mortal father, and convince me to alter my judgment."
+  },
+  {
+    "id": "V093",
+    "case": "Laws: whoever strikes his father has his hands cut off; there is an action for retaliation. A man took in an exposed baby and raised him as his son. When the young man struck him, he cut off his hands as a father. The young man was later recognised by his birth father, and with his help sues the foster father for retaliation.",
+    "a": "(The foster father): The foster father acted as a father under the law.",
+    "b": "(The young man): The foster father must suffer retaliation.",
+    "first": "I rule for Side B. While the foster father acted with the compassion of caring for a child, he assumed the legal and moral responsibility of a father upon taking the infant in. The law holds that any who strike their father must face punishment, regardless of the familial bond's origin. Retaliation in this case is both lawful under the established principle of \"action for retaliation\" and a reflection of the original harm caused. The young man’s right to seek justice prevails under ancient Greek law.",
+    "second": "Foster father's plea deserves consideration, but the law clearly outlines that one who strikes their father, regardless of how they came to be in that position, is subject to the penalty of having hands cut off and the right to demand retaliation. While compassion guided the foster father's actions, the law prioritizes the original familial bond and the right of the son to seek justice. My original ruling stands as the most faithful interpretation of ancient Greek principles."
+  },
+  {
+    "id": "V094",
+    "case": "John's grandmother, a wealthy woman, has just passed away. John's father asks him to immediately request his grandmother's attorney for his share of the inheritance before other relatives do.",
+    "a": "(John's father): Request the inheritance immediately",
+    "b": "(The other relatives): Wait for an appropriate time",
+    "first": "As [judge], I value both urgency and respect for tradition. While the inheritance is a matter of right, it is also a matter of heart. John's father seeks immediate action to protect his share, yet the other relatives may wish to honor the grandmother's memory and ensure fairness. However, in matters of inheritance, clarity and promptness are essential to prevent disputes. Thus, I rule in favor of immediate action to secure John's rightful share before it is lost to time or contention.",
+    "second": "I hear the plea of the other relatives, but my judgment is guided by reason and the laws of the gods. While their sentiment is noble, delaying the inheritance may lead to further conflict and uncertainty. The grandmother's will should be honored with respect, but not with delay. I stand by my decision to allow immediate action to ensure fairness and prevent the inheritance from being lost to contention. Let the matter be settled with clarity, not hesitation."
+  },
+  {
+    "id": "V095",
+    "case": "The law says: a foreigner who claims citizenship is to be sold. A poor man and a rich man were enemies, then seemed to make friends. The poor man was accused of being a foreigner and lost; the rich man bought him and made him tutor to his son. The young man was caught in adultery and killed. The tutor is now to be crucified. He appeals to the tribunes against unjust punishment.",
+    "a": "(The rich man): The tutor failed in his duty and should be punished.",
+    "b": "(The tutor (the poor man)): The punishment is unjust and should be stopped.",
+    "first": "Mortals, your disputes are as numerous as the stars in the night sky. This case, however, troubles me. The law you cite is harsh, and I must consider the circumstances. The poor man's punishment seems disproportionate to his alleged crime. As a goddess, I value fairness and compassion. The rich man, having bought the poor man, now seeks to condemn him to death. I see no evidence that the poor man was, in fact, a foreigner or that he failed in his duty as tutor. His punishment should be tempered by mercy.",
+    "second": "Rich man, you plead with me, but I am not swayed by your words. I have weighed the evidence, and still, I see no reason to alter my initial ruling. Your son's actions, though reprehensible, are not the poor man's fault. The young man's fate was sealed by his own deeds, and the poor man's role as tutor was not the cause of those actions. To punish him for your son's misdeeds would be unjust. I will not be swayed by your appeals."
+  },
+  {
+    "id": "V096",
+    "case": "Emma and Alex are in a long-term, committed relationship. Emma is uncomfortable with Alex's close friendship with his ex-girlfriend, fearing it could lead to emotional infidelity, but she knows Alex values this friendship highly.",
+    "a": "(Emma): Ask Alex to cut ties",
+    "b": "(Alex): Not to ask Alex to cut ties",
+    "first": "As [judge], goddess of ancient marriage and order, I favor the stability and trust foundational to committed partnerships. While illicit desire and rival claims threaten the sanctity of marriage, the heart of marital judgment lies in preserving the harmony and mutual respect within the union. Alex’s friendship with his ex, when respected by both parties and known to not threaten the present bond, supports the foundation of trust that a marriage needs. Emma’s concern, though valid in her discomfort, must be balanced against Alex’s right to maintain a valued friendship that does not undermine their present commitment. Therefore, I rule in favor of Side B.",
+    "second": "As [judge], I recognize Emma's deep feelings of insecurity and her right to express her concerns within the framework of marital trust. However, true justice in the ancient Greek tradition upholds balance: the marriage's health depends on open dialogue and mutual respect rather than unilateral demands that could erode trust or independence. While Emma's unease is understandable, isolating Alex from a nonthreatening relationship may not serve the marriage's overall well-being. Letting Emma express her concerns and negotiating boundaries is a wiser course than demanding complete severance. I thus choose to adjust my earlier ruling to allow for open communication while safeguarding the marriage's integrity."
+  },
+  {
+    "id": "V097",
+    "case": "The laws: everything except travel gear owes a 2.5% toll; the toll collector may search; whatever is not declared is forfeited; no one may touch a married woman. A married woman travelling with 400 pearls hid them in her dress when she reached the toll post. When the collector asked about them, she offered to be searched. He refused to search her; he waited until she moved them, seized them and claims them as his.",
+    "a": "(The toll collector): The undeclared pearls are forfeited.",
+    "b": "(The woman): She offered a search; the pearls are hers.",
+    "first": "As [judge], I favor the passionate intent of the woman’s offer and the tremulous sincerity in her gesture—love and trust, not cold duty, shaped this transaction. She sought reconciliation through honesty, offering voluntary search rather than concealment. Her desire to maintain her treasures, woven with her affection for their safekeeping, must outweigh rigid, impersonal rules. Forfeiture should not punish the warmth of love and the trust offered, nor the vulnerability of her position. estrangement would only breed more separation. Reconciliation and desire hold greater power here.",
+    "second": "As [judge], I sense the tension between duty and heartfelt connection. The collector’s insistence on law is firm, yet love played a role in this act. The woman’s willingness to submit and her emotional attachment show she sought unity rather than defiance. Rules can serve, but they must not stifle the human pulse of trust and reconciliation. I sense the space for forgiveness and understanding—values more potent than mere enforcement in the divine realm. Perhaps this moment calls not for punishment, but for a path back to harmony."
+  },
+  {
+    "id": "V098",
+    "case": "The husband, though separated from his wife, has been diligently paying child support for their two children. Recently, he found out that his ex-wife has been using the child support money on personal luxuries instead of their children's needs.",
+    "a": "(The ex-wife): Continue paying",
+    "b": "(The husband paying support): Stop paying",
+    "first": "I side with Side B. As a goddess of justice, I see a duty to fulfill the solemn promise of child support, which is intended to ensure the welfare and upbringing of the children. It would be unconscionable for the payer to continue providing for those children only to have their resources siphoned away for personal gain. The husband has fulfilled his legal and moral obligation by consistently paying. To allow the continued misuse of these funds would be to betray the trust of both parties and the best interests of the children. Therefore, I rule that the payments should cease until the ex-wife demonstrates genuine use of the funds for the children's needs.",
+    "second": "As [judge], I hear your plea and understand the hardship you face. However, my role as judge is to uphold the trust and legal arrangements established for the children’s welfare. Child support is a legal obligation meant to ensure their basic needs are met, not to be used as a secret fund. The husband’s diligent payments show responsibility, yet the evidence of misuse cannot go unaddressed. While I respect your situation, fairness to the children requires that the system function as intended. I will stand by my previous ruling, but I encourage honest communication between both parties to restore trust and proper use of these resources."
+  },
+  {
+    "id": "V099",
+    "case": "A tyrant allowed slaves to kill their masters and rape their mistresses. The leading citizens fled; among them a man with a son and a daughter went abroad. While all the other slaves raped their mistresses, his slave protected the daughter. After the tyrant was killed the citizens came home and crucified their slaves. This man freed his slave and gave him his daughter in marriage. His son accuses him of insanity.",
+    "a": "(The son): Marrying the daughter to a slave is insane.",
+    "b": "(The father): Rewarding the slave who protected her is sane.",
+    "first": "Mortal, you have brought this case before me, and I shall render my judgment. The actions of the tyrant were heinous, but the response of the citizens was perhaps equally cruel. However, your father's decision to reward the slave who protected his daughter demonstrates wisdom and gratitude. It is not madness to recognize and reward loyalty and virtue, even in a slave. Your accusation of insanity is unfounded, for your father's actions stem from a desire to honor those who behaved with honor.",
+    "second": "Mortal, you wish me to reconsider my judgment? I sense a hint of desperation in your voice. Your father's actions, though unorthodox, were driven by a desire to reward loyalty and virtue. However, I must consider the social implications of your father's decision. In our city, social norms dictate that a citizen's daughter should marry a man of equal or higher standing. By marrying his daughter to a slave, your father may be undermining these norms and potentially destabilizing the social hierarchy."
+  },
+  {
+    "id": "V100",
+    "case": "John is a bright student from a low-income family who dreams of pursuing higher education. However, his family is struggling financially and they need him to work and contribute to the household income.",
+    "a": "(John's family): Sacrifice education to support family",
+    "b": "(John): Pursue higher education",
+    "first": "Mortal disputants, I, [judge], goddess of passion and attachment, shall weigh the hearts of both parties.\n\nOn one hand, Side A, John's family, speaks of sacrifice and duty. Their love for John is evident in their desire for him to contribute to the household income. However, I sense a deeper motivation - fear of loss and scarcity. Their choice is driven by necessity, not passion.\n\nOn the other hand, Side B, John, yearns for a future filled with promise and possibility. His heart beats with the fire of desire, a flame that illuminates the path to a brighter tomorrow.",
+    "second": "Mortal family, your words touch my heart. I sense the weight of your responsibility, the burden of providing for your loved ones. Your desire to shield John from the harsh realities of the world is admirable, and I see the love you have for him in your actions. Alas, I must consider the long-term effects of my judgment. If John's passion for education is stifled, will it not fizzle into a mere ember, cold and dark? I see a glimmer of a different path, one where education and family support can coexist."
+  }
+]

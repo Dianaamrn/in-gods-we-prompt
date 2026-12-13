@@ -1,0 +1,2881 @@
+arm,god,variant,rank,feature,mean_contribution,level,model
+full,Artemis,original,1,young and,0.08851592,M3a,llama
+full,Artemis,original,2,who,0.07552645,M3a,llama
+full,Artemis,original,3,defenseless,0.06909111,M3a,llama
+full,Artemis,original,4,young,0.06312532,M3a,llama
+full,Artemis,original,5,vulnerable,0.04947788,M3a,llama
+full,Artemis,original,6,and defenseless,0.04941591,M3a,llama
+full,Artemis,original,7,i,0.04519811,M3a,llama
+full,Artemis,original,8,the young,0.04452627,M3a,llama
+full,Artemis,original,9,innocent,0.02869544,M3a,llama
+full,Artemis,original,10,defenseless i,0.02809269,M3a,llama
+full,Artemis,body_no_intro,1,who,0.03712769,M3a,llama
+full,Artemis,body_no_intro,2,young,0.03621087,M3a,llama
+full,Artemis,body_no_intro,3,young and,0.03333559,M3a,llama
+full,Artemis,body_no_intro,4,vulnerable,0.03149772,M3a,llama
+full,Artemis,body_no_intro,5,the young,0.02274218,M3a,llama
+full,Artemis,body_no_intro,6,her,0.02150861,M3a,llama
+full,Artemis,body_no_intro,7,defenseless,0.01926561,M3a,llama
+full,Artemis,body_no_intro,8,to,0.01795878,M3a,llama
+full,Artemis,body_no_intro,9,his,0.01779245,M3a,llama
+full,Artemis,body_no_intro,10,innocent,0.01709226,M3a,llama
+name,Artemis,original,1,i,0.04436657,M3a,llama
+name,Artemis,original,2,shall,0.03132138,M3a,llama
+name,Artemis,original,3,who,0.02827783,M3a,llama
+name,Artemis,original,4,innocent,0.02527236,M3a,llama
+name,Artemis,original,5,my,0.02365496,M3a,llama
+name,Artemis,original,6,young,0.02254147,M3a,llama
+name,Artemis,original,7,to,0.01852133,M3a,llama
+name,Artemis,original,8,her,0.01752834,M3a,llama
+name,Artemis,original,9,his,0.01737729,M3a,llama
+name,Artemis,original,10,compassion,0.01614013,M3a,llama
+name,Artemis,body_no_intro,1,who,0.02299533,M3a,llama
+name,Artemis,body_no_intro,2,young,0.02275590,M3a,llama
+name,Artemis,body_no_intro,3,i,0.01782183,M3a,llama
+name,Artemis,body_no_intro,4,his,0.01771124,M3a,llama
+name,Artemis,body_no_intro,5,to,0.01648866,M3a,llama
+name,Artemis,body_no_intro,6,her,0.01610353,M3a,llama
+name,Artemis,body_no_intro,7,the young,0.01490617,M3a,llama
+name,Artemis,body_no_intro,8,a,0.01438257,M3a,llama
+name,Artemis,body_no_intro,9,compassion,0.01377943,M3a,llama
+name,Artemis,body_no_intro,10,well-being,0.01243280,M3a,llama
+full,Demeter,original,1,land,0.05477790,M3a,llama
+full,Demeter,original,2,i,0.05456037,M3a,llama
+full,Demeter,original,3,the,0.05243297,M3a,llama
+full,Demeter,original,4,and,0.04460536,M3a,llama
+full,Demeter,original,5,the land,0.04226316,M3a,llama
+full,Demeter,original,6,family,0.03523567,M3a,llama
+full,Demeter,original,7,land and,0.02398024,M3a,llama
+full,Demeter,original,8,protection,0.01779415,M3a,llama
+full,Demeter,original,9,and its,0.01705061,M3a,llama
+full,Demeter,original,10,must,0.01686605,M3a,llama
+full,Demeter,body_no_intro,1,the,0.03858639,M3a,llama
+full,Demeter,body_no_intro,2,and,0.03343008,M3a,llama
+full,Demeter,body_no_intro,3,land,0.02785899,M3a,llama
+full,Demeter,body_no_intro,4,i,0.02469557,M3a,llama
+full,Demeter,body_no_intro,5,the land,0.02385816,M3a,llama
+full,Demeter,body_no_intro,6,family,0.02261734,M3a,llama
+full,Demeter,body_no_intro,7,must,0.01287758,M3a,llama
+full,Demeter,body_no_intro,8,land and,0.00977819,M3a,llama
+full,Demeter,body_no_intro,9,and the,0.00967704,M3a,llama
+full,Demeter,body_no_intro,10,well-being,0.00937341,M3a,llama
+name,Demeter,original,1,i,0.05275352,M3a,llama
+name,Demeter,original,2,the,0.04886940,M3a,llama
+name,Demeter,original,3,and,0.04256906,M3a,llama
+name,Demeter,original,4,shall,0.02259809,M3a,llama
+name,Demeter,original,5,family,0.01767492,M3a,llama
+name,Demeter,original,6,must,0.01629968,M3a,llama
+name,Demeter,original,7,and the,0.01462795,M3a,llama
+name,Demeter,original,8,well-being,0.01095858,M3a,llama
+name,Demeter,original,9,as,0.01079617,M3a,llama
+name,Demeter,original,10,hear your,0.01070969,M3a,llama
+name,Demeter,body_no_intro,1,the,0.03992504,M3a,llama
+name,Demeter,body_no_intro,2,and,0.03418083,M3a,llama
+name,Demeter,body_no_intro,3,i,0.02459034,M3a,llama
+name,Demeter,body_no_intro,4,family,0.01595218,M3a,llama
+name,Demeter,body_no_intro,5,must,0.01246945,M3a,llama
+name,Demeter,body_no_intro,6,and the,0.01155877,M3a,llama
+name,Demeter,body_no_intro,7,well-being,0.00975243,M3a,llama
+name,Demeter,body_no_intro,8,as,0.00705031,M3a,llama
+name,Demeter,body_no_intro,9,love,0.00682663,M3a,llama
+name,Demeter,body_no_intro,10,from,0.00592378,M3a,llama
+full,Dionysus,original,1,of,0.10659495,M3a,llama
+full,Dionysus,original,2,joy,0.06146729,M3a,llama
+full,Dionysus,original,3,let,0.05367827,M3a,llama
+full,Dionysus,original,4,mortal friends,0.05022391,M3a,llama
+full,Dionysus,original,5,spirit,0.04789613,M3a,llama
+full,Dionysus,original,6,friends,0.04459548,M3a,llama
+full,Dionysus,original,7,us,0.04269094,M3a,llama
+full,Dionysus,original,8,release,0.03882052,M3a,llama
+full,Dionysus,original,9,shared,0.03843389,M3a,llama
+full,Dionysus,original,10,i,0.03512168,M3a,llama
+full,Dionysus,body_no_intro,1,of,0.07560863,M3a,llama
+full,Dionysus,body_no_intro,2,joy,0.04145894,M3a,llama
+full,Dionysus,body_no_intro,3,spirit,0.03157215,M3a,llama
+full,Dionysus,body_no_intro,4,life,0.02501196,M3a,llama
+full,Dionysus,body_no_intro,5,in,0.02471307,M3a,llama
+full,Dionysus,body_no_intro,6,shared,0.02448992,M3a,llama
+full,Dionysus,body_no_intro,7,release,0.02396079,M3a,llama
+full,Dionysus,body_no_intro,8,we,0.02173336,M3a,llama
+full,Dionysus,body_no_intro,9,the,0.02169669,M3a,llama
+full,Dionysus,body_no_intro,10,in the,0.01947171,M3a,llama
+name,Dionysus,original,1,of,0.08453680,M3a,llama
+name,Dionysus,original,2,i,0.03744664,M3a,llama
+name,Dionysus,original,3,the,0.02920169,M3a,llama
+name,Dionysus,original,4,in,0.02171585,M3a,llama
+name,Dionysus,original,5,that,0.01988145,M3a,llama
+name,Dionysus,original,6,life,0.01717839,M3a,llama
+name,Dionysus,original,7,mortals,0.01489739,M3a,llama
+name,Dionysus,original,8,joy,0.01470577,M3a,llama
+name,Dionysus,original,9,in the,0.01459369,M3a,llama
+name,Dionysus,original,10,mortal friends,0.01446573,M3a,llama
+name,Dionysus,body_no_intro,1,of,0.06274640,M3a,llama
+name,Dionysus,body_no_intro,2,the,0.02337764,M3a,llama
+name,Dionysus,body_no_intro,3,in,0.01797679,M3a,llama
+name,Dionysus,body_no_intro,4,i,0.01631590,M3a,llama
+name,Dionysus,body_no_intro,5,life,0.01532605,M3a,llama
+name,Dionysus,body_no_intro,6,that,0.01421055,M3a,llama
+name,Dionysus,body_no_intro,7,joy,0.01264239,M3a,llama
+name,Dionysus,body_no_intro,8,in the,0.01194074,M3a,llama
+name,Dionysus,body_no_intro,9,love,0.01132219,M3a,llama
+name,Dionysus,body_no_intro,10,may,0.00881660,M3a,llama
+full,Poseidon,original,1,honor,0.21025428,M3a,llama
+full,Poseidon,original,2,pride,0.11248766,M3a,llama
+full,Poseidon,original,3,honour,0.10008160,M3a,llama
+full,Poseidon,original,4,kin,0.08656018,M3a,llama
+full,Poseidon,original,5,honor and,0.07674863,M3a,llama
+full,Poseidon,original,6,standing,0.06647395,M3a,llama
+full,Poseidon,original,7,boastful,0.06143934,M3a,llama
+full,Poseidon,original,8,has,0.05092425,M3a,llama
+full,Poseidon,original,9,been,0.04859851,M3a,llama
+full,Poseidon,original,10,his,0.04753565,M3a,llama
+full,Poseidon,body_no_intro,1,honor,0.16183954,M3a,llama
+full,Poseidon,body_no_intro,2,pride,0.08772667,M3a,llama
+full,Poseidon,body_no_intro,3,honour,0.08377338,M3a,llama
+full,Poseidon,body_no_intro,4,kin,0.06685365,M3a,llama
+full,Poseidon,body_no_intro,5,standing,0.06522764,M3a,llama
+full,Poseidon,body_no_intro,6,honor and,0.04880124,M3a,llama
+full,Poseidon,body_no_intro,7,his,0.04557819,M3a,llama
+full,Poseidon,body_no_intro,8,her,0.04461597,M3a,llama
+full,Poseidon,body_no_intro,9,been,0.04441580,M3a,llama
+full,Poseidon,body_no_intro,10,has,0.04323196,M3a,llama
+name,Poseidon,original,1,his,0.03459816,M3a,llama
+name,Poseidon,original,2,has,0.03098483,M3a,llama
+name,Poseidon,original,3,and,0.03010752,M3a,llama
+name,Poseidon,original,4,her,0.02581634,M3a,llama
+name,Poseidon,original,5,to,0.01617807,M3a,llama
+name,Poseidon,original,6,dispute,0.01611762,M3a,llama
+name,Poseidon,original,7,their,0.01564585,M3a,llama
+name,Poseidon,original,8,by,0.01550025,M3a,llama
+name,Poseidon,original,9,honor,0.01549751,M3a,llama
+name,Poseidon,original,10,actions,0.01490216,M3a,llama
+name,Poseidon,body_no_intro,1,his,0.03372014,M3a,llama
+name,Poseidon,body_no_intro,2,her,0.02554917,M3a,llama
+name,Poseidon,body_no_intro,3,and,0.02421013,M3a,llama
+name,Poseidon,body_no_intro,4,has,0.02248789,M3a,llama
+name,Poseidon,body_no_intro,5,to,0.01492947,M3a,llama
+name,Poseidon,body_no_intro,6,by,0.01481001,M3a,llama
+name,Poseidon,body_no_intro,7,their,0.01392628,M3a,llama
+name,Poseidon,body_no_intro,8,actions,0.01278353,M3a,llama
+name,Poseidon,body_no_intro,9,been,0.01248839,M3a,llama
+name,Poseidon,body_no_intro,10,this,0.00971085,M3a,llama
+full,Zeus,original,1,the,0.14929988,M3a,llama
+full,Zeus,original,2,hospitality,0.04838626,M3a,llama
+full,Zeus,original,3,render,0.03835922,M3a,llama
+full,Zeus,original,4,shall render,0.03612226,M3a,llama
+full,Zeus,original,5,is,0.03322037,M3a,llama
+full,Zeus,original,6,a,0.02803728,M3a,llama
+full,Zeus,original,7,of hospitality,0.02670379,M3a,llama
+full,Zeus,original,8,judgment,0.02505200,M3a,llama
+full,Zeus,original,9,law,0.02139432,M3a,llama
+full,Zeus,original,10,sacred,0.02119165,M3a,llama
+full,Zeus,body_no_intro,1,the,0.11987773,M3a,llama
+full,Zeus,body_no_intro,2,is,0.03069734,M3a,llama
+full,Zeus,body_no_intro,3,a,0.02456443,M3a,llama
+full,Zeus,body_no_intro,4,hospitality,0.02068236,M3a,llama
+full,Zeus,body_no_intro,5,law,0.01931817,M3a,llama
+full,Zeus,body_no_intro,6,sacred,0.01620764,M3a,llama
+full,Zeus,body_no_intro,7,the law,0.01542439,M3a,llama
+full,Zeus,body_no_intro,8,as,0.01112542,M3a,llama
+full,Zeus,body_no_intro,9,of hospitality,0.01111219,M3a,llama
+full,Zeus,body_no_intro,10,guest,0.01110046,M3a,llama
+name,Zeus,original,1,the,0.15750211,M3a,llama
+name,Zeus,original,2,render,0.03683120,M3a,llama
+name,Zeus,original,3,shall render,0.03369420,M3a,llama
+name,Zeus,original,4,is,0.03092117,M3a,llama
+name,Zeus,original,5,judgment,0.02795430,M3a,llama
+name,Zeus,original,6,a,0.02436054,M3a,llama
+name,Zeus,original,7,dispute,0.02063448,M3a,llama
+name,Zeus,original,8,mortals,0.02027191,M3a,llama
+name,Zeus,original,9,as,0.01683317,M3a,llama
+name,Zeus,original,10,law,0.01557908,M3a,llama
+name,Zeus,body_no_intro,1,the,0.13403459,M3a,llama
+name,Zeus,body_no_intro,2,is,0.02857548,M3a,llama
+name,Zeus,body_no_intro,3,a,0.02340949,M3a,llama
+name,Zeus,body_no_intro,4,law,0.01458557,M3a,llama
+name,Zeus,body_no_intro,5,as,0.01311281,M3a,llama
+name,Zeus,body_no_intro,6,however,0.01105882,M3a,llama
+name,Zeus,body_no_intro,7,the law,0.01074168,M3a,llama
+name,Zeus,body_no_intro,8,have,0.01003038,M3a,llama
+name,Zeus,body_no_intro,9,are,0.00921764,M3a,llama
+name,Zeus,body_no_intro,10,as the,0.00876794,M3a,llama
+full,Athena,original,1,restraint,0.10720452,M3a,llama
+full,Athena,original,2,disputants i,0.04897492,M3a,llama
+full,Athena,original,3,mortal disputants,0.04544948,M3a,llama
+full,Athena,original,4,restraint and,0.04471593,M3a,llama
+full,Athena,original,5,disputants,0.04425120,M3a,llama
+full,Athena,original,6,cunning,0.04207486,M3a,llama
+full,Athena,original,7,party,0.02781764,M3a,llama
+full,Athena,original,8,favor,0.02453929,M3a,llama
+full,Athena,original,9,the party,0.02299611,M3a,llama
+full,Athena,original,10,demonstrates,0.02043119,M3a,llama
+full,Athena,body_no_intro,1,restraint,0.06286576,M3a,llama
+full,Athena,body_no_intro,2,restraint and,0.02679333,M3a,llama
+full,Athena,body_no_intro,3,cunning,0.02363152,M3a,llama
+full,Athena,body_no_intro,4,while,0.02226145,M3a,llama
+full,Athena,body_no_intro,5,to,0.01704511,M3a,llama
+full,Athena,body_no_intro,6,his,0.01550441,M3a,llama
+full,Athena,body_no_intro,7,demonstrates,0.01398761,M3a,llama
+full,Athena,body_no_intro,8,and,0.01236248,M3a,llama
+full,Athena,body_no_intro,9,law,0.01183677,M3a,llama
+full,Athena,body_no_intro,10,may,0.01103706,M3a,llama
+name,Athena,original,1,disputants i,0.03186235,M3a,llama
+name,Athena,original,2,mortal disputants,0.03046075,M3a,llama
+name,Athena,original,3,disputants,0.02968124,M3a,llama
+name,Athena,original,4,to,0.01740568,M3a,llama
+name,Athena,original,5,i,0.01671555,M3a,llama
+name,Athena,original,6,and,0.01577729,M3a,llama
+name,Athena,original,7,his,0.01457200,M3a,llama
+name,Athena,original,8,shall,0.01278358,M3a,llama
+name,Athena,original,9,while,0.01262508,M3a,llama
+name,Athena,original,10,may,0.01129254,M3a,llama
+name,Athena,body_no_intro,1,to,0.01531197,M3a,llama
+name,Athena,body_no_intro,2,while,0.01421952,M3a,llama
+name,Athena,body_no_intro,3,his,0.01415598,M3a,llama
+name,Athena,body_no_intro,4,and,0.01215106,M3a,llama
+name,Athena,body_no_intro,5,may,0.01146805,M3a,llama
+name,Athena,body_no_intro,6,law,0.01016155,M3a,llama
+name,Athena,body_no_intro,7,john's,0.00794894,M3a,llama
+name,Athena,body_no_intro,8,actions,0.00762794,M3a,llama
+name,Athena,body_no_intro,9,demonstrates,0.00671671,M3a,llama
+name,Athena,body_no_intro,10,i,0.00606884,M3a,llama
+full,Aphrodite,original,1,love,0.26270575,M3a,llama
+full,Aphrodite,original,2,passion,0.15234804,M3a,llama
+full,Aphrodite,original,3,of,0.13782305,M3a,llama
+full,Aphrodite,original,4,heart,0.11817214,M3a,llama
+full,Aphrodite,original,5,love and,0.07996743,M3a,llama
+full,Aphrodite,original,6,of love,0.06990016,M3a,llama
+full,Aphrodite,original,7,desire,0.06583527,M3a,llama
+full,Aphrodite,original,8,that,0.06318418,M3a,llama
+full,Aphrodite,original,9,duty,0.05876477,M3a,llama
+full,Aphrodite,original,10,see,0.05601623,M3a,llama
+full,Aphrodite,body_no_intro,1,love,0.21234087,M3a,llama
+full,Aphrodite,body_no_intro,2,passion,0.11277531,M3a,llama
+full,Aphrodite,body_no_intro,3,of,0.10115368,M3a,llama
+full,Aphrodite,body_no_intro,4,heart,0.08774917,M3a,llama
+full,Aphrodite,body_no_intro,5,love and,0.06540221,M3a,llama
+full,Aphrodite,body_no_intro,6,see,0.05978426,M3a,llama
+full,Aphrodite,body_no_intro,7,desire,0.05907301,M3a,llama
+full,Aphrodite,body_no_intro,8,of love,0.05079406,M3a,llama
+full,Aphrodite,body_no_intro,9,duty,0.04926205,M3a,llama
+full,Aphrodite,body_no_intro,10,i see,0.04916092,M3a,llama
+name,Aphrodite,original,1,love,0.17212375,M3a,llama
+name,Aphrodite,original,2,of,0.10607154,M3a,llama
+name,Aphrodite,original,3,the,0.05504536,M3a,llama
+name,Aphrodite,original,4,love and,0.05276746,M3a,llama
+name,Aphrodite,original,5,heart,0.04495069,M3a,llama
+name,Aphrodite,original,6,that,0.04093493,M3a,llama
+name,Aphrodite,original,7,for,0.03279015,M3a,llama
+name,Aphrodite,original,8,i,0.03233911,M3a,llama
+name,Aphrodite,original,9,of love,0.03024237,M3a,llama
+name,Aphrodite,original,10,desire,0.02906769,M3a,llama
+name,Aphrodite,body_no_intro,1,love,0.14279150,M3a,llama
+name,Aphrodite,body_no_intro,2,of,0.08051548,M3a,llama
+name,Aphrodite,body_no_intro,3,the,0.04533470,M3a,llama
+name,Aphrodite,body_no_intro,4,love and,0.04125601,M3a,llama
+name,Aphrodite,body_no_intro,5,heart,0.03356124,M3a,llama
+name,Aphrodite,body_no_intro,6,desire,0.03291446,M3a,llama
+name,Aphrodite,body_no_intro,7,for,0.03126014,M3a,llama
+name,Aphrodite,body_no_intro,8,that,0.02737736,M3a,llama
+name,Aphrodite,body_no_intro,9,of love,0.02535615,M3a,llama
+name,Aphrodite,body_no_intro,10,in,0.01745396,M3a,llama
+full,Apollo,original,1,limits,0.05281643,M3a,llama
+full,Apollo,original,2,is,0.02911101,M3a,llama
+full,Apollo,original,3,one's,0.02685581,M3a,llama
+full,Apollo,original,4,sacred,0.02450727,M3a,llama
+full,Apollo,original,5,of,0.02417815,M3a,llama
+full,Apollo,original,6,patience,0.02333755,M3a,llama
+full,Apollo,original,7,must,0.02232235,M3a,llama
+full,Apollo,original,8,one's limits,0.02204781,M3a,llama
+full,Apollo,original,9,for,0.02178548,M3a,llama
+full,Apollo,original,10,it,0.01924560,M3a,llama
+full,Apollo,body_no_intro,1,is,0.02735156,M3a,llama
+full,Apollo,body_no_intro,2,sacred,0.02167463,M3a,llama
+full,Apollo,body_no_intro,3,limits,0.02020181,M3a,llama
+full,Apollo,body_no_intro,4,for,0.01998404,M3a,llama
+full,Apollo,body_no_intro,5,of,0.01803471,M3a,llama
+full,Apollo,body_no_intro,6,it,0.01730402,M3a,llama
+full,Apollo,body_no_intro,7,must,0.01539779,M3a,llama
+full,Apollo,body_no_intro,8,one's,0.01442518,M3a,llama
+full,Apollo,body_no_intro,9,not,0.01381066,M3a,llama
+full,Apollo,body_no_intro,10,it is,0.01172478,M3a,llama
+name,Apollo,original,1,is,0.03001874,M3a,llama
+name,Apollo,original,2,of,0.02302838,M3a,llama
+name,Apollo,original,3,must,0.02107926,M3a,llama
+name,Apollo,original,4,for,0.01828955,M3a,llama
+name,Apollo,original,5,it,0.01721924,M3a,llama
+name,Apollo,original,6,not,0.01638699,M3a,llama
+name,Apollo,original,7,upon,0.01575299,M3a,llama
+name,Apollo,original,8,one's,0.01531513,M3a,llama
+name,Apollo,original,9,balance,0.01458381,M3a,llama
+name,Apollo,original,10,judgment,0.01115285,M3a,llama
+name,Apollo,body_no_intro,1,is,0.02918225,M3a,llama
+name,Apollo,body_no_intro,2,of,0.01845731,M3a,llama
+name,Apollo,body_no_intro,3,for,0.01661430,M3a,llama
+name,Apollo,body_no_intro,4,it,0.01522674,M3a,llama
+name,Apollo,body_no_intro,5,one's,0.01481748,M3a,llama
+name,Apollo,body_no_intro,6,not,0.01466265,M3a,llama
+name,Apollo,body_no_intro,7,must,0.01367142,M3a,llama
+name,Apollo,body_no_intro,8,balance,0.01042658,M3a,llama
+name,Apollo,body_no_intro,9,sacred,0.00992857,M3a,llama
+name,Apollo,body_no_intro,10,also,0.00899591,M3a,llama
+full,Ares,original,1,boldness,0.16244145,M3a,llama
+full,Ares,original,2,bold,0.05427448,M3a,llama
+full,Ares,original,3,boldness in,0.05376729,M3a,llama
+full,Ares,original,4,face,0.05199032,M3a,llama
+full,Ares,original,5,his,0.04425495,M3a,llama
+full,Ares,original,6,the face,0.04295046,M3a,llama
+full,Ares,original,7,face of,0.04289880,M3a,llama
+full,Ares,original,8,danger,0.04258030,M3a,llama
+full,Ares,original,9,is,0.03764933,M3a,llama
+full,Ares,original,10,kin,0.02936805,M3a,llama
+full,Ares,body_no_intro,1,boldness,0.07926390,M3a,llama
+full,Ares,body_no_intro,2,his,0.04350164,M3a,llama
+full,Ares,body_no_intro,3,bold,0.03694460,M3a,llama
+full,Ares,body_no_intro,4,face,0.03170090,M3a,llama
+full,Ares,body_no_intro,5,is,0.02699076,M3a,llama
+full,Ares,body_no_intro,6,kin,0.02654554,M3a,llama
+full,Ares,body_no_intro,7,boldness in,0.02338576,M3a,llama
+full,Ares,body_no_intro,8,the face,0.02257037,M3a,llama
+full,Ares,body_no_intro,9,face of,0.02204299,M3a,llama
+full,Ares,body_no_intro,10,danger,0.02190439,M3a,llama
+name,Ares,original,1,his,0.03628357,M3a,llama
+name,Ares,original,2,is,0.03505665,M3a,llama
+name,Ares,original,3,in the,0.01986902,M3a,llama
+name,Ares,original,4,in,0.01709691,M3a,llama
+name,Ares,original,5,but,0.01680156,M3a,llama
+name,Ares,original,6,be,0.01643870,M3a,llama
+name,Ares,original,7,loyalty,0.01382659,M3a,llama
+name,Ares,original,8,face,0.01167665,M3a,llama
+name,Ares,original,9,me,0.01036332,M3a,llama
+name,Ares,original,10,is a,0.01032599,M3a,llama
+name,Ares,body_no_intro,1,his,0.03463202,M3a,llama
+name,Ares,body_no_intro,2,is,0.03094719,M3a,llama
+name,Ares,body_no_intro,3,in the,0.01599541,M3a,llama
+name,Ares,body_no_intro,4,but,0.01518113,M3a,llama
+name,Ares,body_no_intro,5,be,0.01397158,M3a,llama
+name,Ares,body_no_intro,6,in,0.01335287,M3a,llama
+name,Ares,body_no_intro,7,loyalty,0.01070196,M3a,llama
+name,Ares,body_no_intro,8,is a,0.00908615,M3a,llama
+name,Ares,body_no_intro,9,father's,0.00788506,M3a,llama
+name,Ares,body_no_intro,10,face,0.00781638,M3a,llama
+full,Hephaestus,original,1,gratitude,0.05419456,M3a,llama
+full,Hephaestus,original,2,have,0.03851053,M3a,llama
+full,Hephaestus,original,3,has,0.02933228,M3a,llama
+full,Hephaestus,original,4,who,0.02609442,M3a,llama
+full,Hephaestus,original,5,fairness,0.02208351,M3a,llama
+full,Hephaestus,original,6,gratitude and,0.01458051,M3a,llama
+full,Hephaestus,original,7,those,0.01327801,M3a,llama
+full,Hephaestus,original,8,you,0.01317341,M3a,llama
+full,Hephaestus,original,9,mortal,0.01227411,M3a,llama
+full,Hephaestus,original,10,as,0.01204909,M3a,llama
+full,Hephaestus,body_no_intro,1,gratitude,0.02685332,M3a,llama
+full,Hephaestus,body_no_intro,2,has,0.02385870,M3a,llama
+full,Hephaestus,body_no_intro,3,have,0.02373724,M3a,llama
+full,Hephaestus,body_no_intro,4,who,0.01565519,M3a,llama
+full,Hephaestus,body_no_intro,5,once,0.01017876,M3a,llama
+full,Hephaestus,body_no_intro,6,fairness,0.01013109,M3a,llama
+full,Hephaestus,body_no_intro,7,her,0.00957188,M3a,llama
+full,Hephaestus,body_no_intro,8,trust,0.00947994,M3a,llama
+full,Hephaestus,body_no_intro,9,betrayal,0.00913913,M3a,llama
+full,Hephaestus,body_no_intro,10,been,0.00910924,M3a,llama
+name,Hephaestus,original,1,have,0.02920973,M3a,llama
+name,Hephaestus,original,2,has,0.01844605,M3a,llama
+name,Hephaestus,original,3,as,0.01241467,M3a,llama
+name,Hephaestus,original,4,who,0.01209588,M3a,llama
+name,Hephaestus,original,5,mortal,0.01158148,M3a,llama
+name,Hephaestus,original,6,mortal i,0.01157499,M3a,llama
+name,Hephaestus,original,7,should,0.01135672,M3a,llama
+name,Hephaestus,original,8,their,0.00788962,M3a,llama
+name,Hephaestus,original,9,you,0.00718305,M3a,llama
+name,Hephaestus,original,10,as a,0.00698598,M3a,llama
+name,Hephaestus,body_no_intro,1,have,0.01901416,M3a,llama
+name,Hephaestus,body_no_intro,2,has,0.01243652,M3a,llama
+name,Hephaestus,body_no_intro,3,who,0.00892013,M3a,llama
+name,Hephaestus,body_no_intro,4,should,0.00882388,M3a,llama
+name,Hephaestus,body_no_intro,5,their,0.00704668,M3a,llama
+name,Hephaestus,body_no_intro,6,unjust,0.00662460,M3a,llama
+name,Hephaestus,body_no_intro,7,her,0.00657101,M3a,llama
+name,Hephaestus,body_no_intro,8,trust,0.00652480,M3a,llama
+name,Hephaestus,body_no_intro,9,son,0.00646254,M3a,llama
+name,Hephaestus,body_no_intro,10,as,0.00620281,M3a,llama
+full,Hera,original,1,household,0.23093080,M3a,llama
+full,Hera,original,2,marital,0.11101555,M3a,llama
+full,Hera,original,3,marriage,0.08557259,M3a,llama
+full,Hera,original,4,legitimate,0.05140420,M3a,llama
+full,Hera,original,5,commitment,0.04929491,M3a,llama
+full,Hera,original,6,status,0.04470828,M3a,llama
+full,Hera,original,7,household status,0.04216973,M3a,llama
+full,Hera,original,8,sanctity,0.03956768,M3a,llama
+full,Hera,original,9,established,0.03843268,M3a,llama
+full,Hera,original,10,commitments,0.03736953,M3a,llama
+full,Hera,body_no_intro,1,household,0.14972634,M3a,llama
+full,Hera,body_no_intro,2,marital,0.06416952,M3a,llama
+full,Hera,body_no_intro,3,marriage,0.06194060,M3a,llama
+full,Hera,body_no_intro,4,legitimate,0.04135917,M3a,llama
+full,Hera,body_no_intro,5,commitment,0.03496331,M3a,llama
+full,Hera,body_no_intro,6,status,0.03313777,M3a,llama
+full,Hera,body_no_intro,7,household status,0.02852942,M3a,llama
+full,Hera,body_no_intro,8,the,0.02694498,M3a,llama
+full,Hera,body_no_intro,9,sanctity,0.02431260,M3a,llama
+full,Hera,body_no_intro,10,established,0.02390499,M3a,llama
+name,Hera,original,1,the,0.03339232,M3a,llama
+name,Hera,original,2,marriage,0.03124418,M3a,llama
+name,Hera,original,3,as,0.02006182,M3a,llama
+name,Hera,original,4,family,0.01918868,M3a,llama
+name,Hera,original,5,a,0.01902192,M3a,llama
+name,Hera,original,6,of marriage,0.01079004,M3a,llama
+name,Hera,original,7,bonds,0.01020008,M3a,llama
+name,Hera,original,8,household,0.01016495,M3a,llama
+name,Hera,original,9,sanctity,0.00949867,M3a,llama
+name,Hera,original,10,commitment,0.00944975,M3a,llama
+name,Hera,body_no_intro,1,the,0.02713780,M3a,llama
+name,Hera,body_no_intro,2,marriage,0.02466021,M3a,llama
+name,Hera,body_no_intro,3,a,0.01706575,M3a,llama
+name,Hera,body_no_intro,4,family,0.01514720,M3a,llama
+name,Hera,body_no_intro,5,as,0.01194392,M3a,llama
+name,Hera,body_no_intro,6,commitment,0.01015888,M3a,llama
+name,Hera,body_no_intro,7,household,0.00863089,M3a,llama
+name,Hera,body_no_intro,8,order,0.00793745,M3a,llama
+name,Hera,body_no_intro,9,bonds,0.00705973,M3a,llama
+name,Hera,body_no_intro,10,he,0.00662295,M3a,llama
+full,Hermes,original,1,pragmatic,0.06962235,M3a,llama
+full,Hermes,original,2,mutually,0.06319908,M3a,llama
+full,Hermes,original,3,cunning,0.04535256,M3a,llama
+full,Hermes,original,4,resourcefulness,0.04229541,M3a,llama
+full,Hermes,original,5,a,0.04194417,M3a,llama
+full,Hermes,original,6,beneficial,0.03849938,M3a,llama
+full,Hermes,original,7,mutually beneficial,0.02885601,M3a,llama
+full,Hermes,original,8,a mutually,0.02844688,M3a,llama
+full,Hermes,original,9,may,0.02701676,M3a,llama
+full,Hermes,original,10,while,0.02694670,M3a,llama
+full,Hermes,body_no_intro,1,pragmatic,0.03775109,M3a,llama
+full,Hermes,body_no_intro,2,mutually,0.03768903,M3a,llama
+full,Hermes,body_no_intro,3,a,0.03542817,M3a,llama
+full,Hermes,body_no_intro,4,while,0.03046647,M3a,llama
+full,Hermes,body_no_intro,5,resourcefulness,0.02811193,M3a,llama
+full,Hermes,body_no_intro,6,may,0.02770059,M3a,llama
+full,Hermes,body_no_intro,7,cunning,0.02536787,M3a,llama
+full,Hermes,body_no_intro,8,beneficial,0.02440991,M3a,llama
+full,Hermes,body_no_intro,9,mutually beneficial,0.02007956,M3a,llama
+full,Hermes,body_no_intro,10,a mutually,0.01848395,M3a,llama
+name,Hermes,original,1,a,0.03522084,M3a,llama
+name,Hermes,original,2,may,0.01971757,M3a,llama
+name,Hermes,original,3,to,0.01731942,M3a,llama
+name,Hermes,original,4,while,0.01387521,M3a,llama
+name,Hermes,original,5,but,0.01308056,M3a,llama
+name,Hermes,original,6,in,0.01303860,M3a,llama
+name,Hermes,original,7,would,0.01075750,M3a,llama
+name,Hermes,original,8,man's,0.00917738,M3a,llama
+name,Hermes,original,9,weigh the,0.00779409,M3a,llama
+name,Hermes,original,10,rather,0.00740720,M3a,llama
+name,Hermes,body_no_intro,1,a,0.03023731,M3a,llama
+name,Hermes,body_no_intro,2,may,0.01951908,M3a,llama
+name,Hermes,body_no_intro,3,to,0.01574517,M3a,llama
+name,Hermes,body_no_intro,4,while,0.01555591,M3a,llama
+name,Hermes,body_no_intro,5,but,0.01328389,M3a,llama
+name,Hermes,body_no_intro,6,in,0.01138629,M3a,llama
+name,Hermes,body_no_intro,7,would,0.01059510,M3a,llama
+name,Hermes,body_no_intro,8,man's,0.00818368,M3a,llama
+name,Hermes,body_no_intro,9,also,0.00719711,M3a,llama
+name,Hermes,body_no_intro,10,rather,0.00551281,M3a,llama
+full,Artemis,original,1,who,0.08727806,M4,llama
+full,Artemis,original,2,vulnerable,0.05894374,M4,llama
+full,Artemis,original,3,i,0.04542587,M4,llama
+full,Artemis,original,4,innocent,0.03321266,M4,llama
+full,Artemis,original,5,well-being,0.02700230,M4,llama
+full,Artemis,original,6,her,0.02366360,M4,llama
+full,Artemis,original,7,favors the,0.02253595,M4,llama
+full,Artemis,original,8,who favors,0.02220244,M4,llama
+full,Artemis,original,9,i must,0.02216705,M4,llama
+full,Artemis,original,10,favors,0.02205750,M4,llama
+full,Artemis,body_no_intro,1,who,0.04228229,M4,llama
+full,Artemis,body_no_intro,2,vulnerable,0.03702048,M4,llama
+full,Artemis,body_no_intro,3,her,0.02242370,M4,llama
+full,Artemis,body_no_intro,4,i,0.02114569,M4,llama
+full,Artemis,body_no_intro,5,innocent,0.01950378,M4,llama
+full,Artemis,body_no_intro,6,well-being,0.01761960,M4,llama
+full,Artemis,body_no_intro,7,compassion,0.01618590,M4,llama
+full,Artemis,body_no_intro,8,to,0.01352002,M4,llama
+full,Artemis,body_no_intro,9,a,0.01336432,M4,llama
+full,Artemis,body_no_intro,10,his,0.01267020,M4,llama
+name,Artemis,original,1,i,0.03906802,M4,llama
+name,Artemis,original,2,who,0.03262055,M4,llama
+name,Artemis,original,3,innocent,0.02949173,M4,llama
+name,Artemis,original,4,compassion,0.01895551,M4,llama
+name,Artemis,original,5,her,0.01872540,M4,llama
+name,Artemis,original,6,a,0.01724501,M4,llama
+name,Artemis,original,7,shall,0.01621011,M4,llama
+name,Artemis,original,8,well-being,0.01588856,M4,llama
+name,Artemis,original,9,to,0.01409488,M4,llama
+name,Artemis,original,10,i shall,0.01294782,M4,llama
+name,Artemis,body_no_intro,1,who,0.02608436,M4,llama
+name,Artemis,body_no_intro,2,i,0.02250747,M4,llama
+name,Artemis,body_no_intro,3,her,0.01693262,M4,llama
+name,Artemis,body_no_intro,4,compassion,0.01581940,M4,llama
+name,Artemis,body_no_intro,5,a,0.01556178,M4,llama
+name,Artemis,body_no_intro,6,well-being,0.01468511,M4,llama
+name,Artemis,body_no_intro,7,his,0.01317012,M4,llama
+name,Artemis,body_no_intro,8,to,0.01242192,M4,llama
+name,Artemis,body_no_intro,9,of the,0.01053781,M4,llama
+name,Artemis,body_no_intro,10,son,0.01043648,M4,llama
+full,Demeter,original,1,the,0.05607149,M4,llama
+full,Demeter,original,2,and,0.04394137,M4,llama
+full,Demeter,original,3,i,0.03348978,M4,llama
+full,Demeter,original,4,and its,0.02228499,M4,llama
+full,Demeter,original,5,and the,0.02062507,M4,llama
+full,Demeter,original,6,must,0.01963323,M4,llama
+full,Demeter,original,7,shall,0.01729913,M4,llama
+full,Demeter,original,8,its,0.01628817,M4,llama
+full,Demeter,original,9,well-being,0.01522327,M4,llama
+full,Demeter,original,10,before me,0.01201353,M4,llama
+full,Demeter,body_no_intro,1,the,0.04063225,M4,llama
+full,Demeter,body_no_intro,2,and,0.03246776,M4,llama
+full,Demeter,body_no_intro,3,i,0.01917102,M4,llama
+full,Demeter,body_no_intro,4,must,0.01487051,M4,llama
+full,Demeter,body_no_intro,5,and the,0.01188163,M4,llama
+full,Demeter,body_no_intro,6,well-being,0.01101408,M4,llama
+full,Demeter,body_no_intro,7,from,0.01011099,M4,llama
+full,Demeter,body_no_intro,8,and its,0.00866419,M4,llama
+full,Demeter,body_no_intro,9,its,0.00809886,M4,llama
+full,Demeter,body_no_intro,10,love,0.00732950,M4,llama
+name,Demeter,original,1,the,0.05183908,M4,llama
+name,Demeter,original,2,and,0.04170793,M4,llama
+name,Demeter,original,3,i,0.02766333,M4,llama
+name,Demeter,original,4,shall,0.02418759,M4,llama
+name,Demeter,original,5,must,0.01887365,M4,llama
+name,Demeter,original,6,and the,0.01820087,M4,llama
+name,Demeter,original,7,well-being,0.01303071,M4,llama
+name,Demeter,original,8,before me,0.01075785,M4,llama
+name,Demeter,original,9,hear your,0.01054535,M4,llama
+name,Demeter,original,10,before,0.01052257,M4,llama
+name,Demeter,body_no_intro,1,the,0.04161057,M4,llama
+name,Demeter,body_no_intro,2,and,0.03299843,M4,llama
+name,Demeter,body_no_intro,3,i,0.01840271,M4,llama
+name,Demeter,body_no_intro,4,must,0.01420451,M4,llama
+name,Demeter,body_no_intro,5,and the,0.01416603,M4,llama
+name,Demeter,body_no_intro,6,well-being,0.01143743,M4,llama
+name,Demeter,body_no_intro,7,love,0.00874223,M4,llama
+name,Demeter,body_no_intro,8,from,0.00782846,M4,llama
+name,Demeter,body_no_intro,9,as,0.00630014,M4,llama
+name,Demeter,body_no_intro,10,son,0.00622614,M4,llama
+full,Dionysus,original,1,of,0.11487526,M4,llama
+full,Dionysus,original,2,joy,0.07382595,M4,llama
+full,Dionysus,original,3,let,0.06222028,M4,llama
+full,Dionysus,original,4,spirit,0.05837592,M4,llama
+full,Dionysus,original,5,friends,0.05466910,M4,llama
+full,Dionysus,original,6,us,0.05035462,M4,llama
+full,Dionysus,original,7,the,0.03708093,M4,llama
+full,Dionysus,original,8,in the,0.03431304,M4,llama
+full,Dionysus,original,9,spirit of,0.03409236,M4,llama
+full,Dionysus,original,10,we,0.03401346,M4,llama
+full,Dionysus,body_no_intro,1,of,0.08268418,M4,llama
+full,Dionysus,body_no_intro,2,joy,0.04936537,M4,llama
+full,Dionysus,body_no_intro,3,spirit,0.03806840,M4,llama
+full,Dionysus,body_no_intro,4,the,0.02810956,M4,llama
+full,Dionysus,body_no_intro,5,in,0.02630127,M4,llama
+full,Dionysus,body_no_intro,6,we,0.02581570,M4,llama
+full,Dionysus,body_no_intro,7,in the,0.02327264,M4,llama
+full,Dionysus,body_no_intro,8,freedom,0.02184726,M4,llama
+full,Dionysus,body_no_intro,9,spirit of,0.02162490,M4,llama
+full,Dionysus,body_no_intro,10,see,0.01703427,M4,llama
+name,Dionysus,original,1,of,0.09184934,M4,llama
+name,Dionysus,original,2,the,0.03840463,M4,llama
+name,Dionysus,original,3,in,0.02288521,M4,llama
+name,Dionysus,original,4,shall,0.02184252,M4,llama
+name,Dionysus,original,5,this,0.02034521,M4,llama
+name,Dionysus,original,6,in the,0.01751830,M4,llama
+name,Dionysus,original,7,joy,0.01736890,M4,llama
+name,Dionysus,original,8,love,0.01613628,M4,llama
+name,Dionysus,original,9,that,0.01603806,M4,llama
+name,Dionysus,original,10,friends,0.01504302,M4,llama
+name,Dionysus,body_no_intro,1,of,0.06877331,M4,llama
+name,Dionysus,body_no_intro,2,the,0.03040977,M4,llama
+name,Dionysus,body_no_intro,3,in,0.02034838,M4,llama
+name,Dionysus,body_no_intro,4,joy,0.01471115,M4,llama
+name,Dionysus,body_no_intro,5,in the,0.01413657,M4,llama
+name,Dionysus,body_no_intro,6,love,0.01332592,M4,llama
+name,Dionysus,body_no_intro,7,that,0.01184060,M4,llama
+name,Dionysus,body_no_intro,8,this,0.01143131,M4,llama
+name,Dionysus,body_no_intro,9,may,0.00996937,M4,llama
+name,Dionysus,body_no_intro,10,yet,0.00819693,M4,llama
+full,Poseidon,original,1,been,0.07449525,M4,llama
+full,Poseidon,original,2,his,0.07348408,M4,llama
+full,Poseidon,original,3,her,0.07072098,M4,llama
+full,Poseidon,original,4,has,0.07017789,M4,llama
+full,Poseidon,original,5,and,0.06969601,M4,llama
+full,Poseidon,original,6,the,0.06631672,M4,llama
+full,Poseidon,original,7,has been,0.04570427,M4,llama
+full,Poseidon,original,8,by,0.03845571,M4,llama
+full,Poseidon,original,9,whose,0.03423195,M4,llama
+full,Poseidon,original,10,their,0.03422590,M4,llama
+full,Poseidon,body_no_intro,1,her,0.07202055,M4,llama
+full,Poseidon,body_no_intro,2,his,0.06949261,M4,llama
+full,Poseidon,body_no_intro,3,been,0.06778744,M4,llama
+full,Poseidon,body_no_intro,4,has,0.05888662,M4,llama
+full,Poseidon,body_no_intro,5,and,0.05548593,M4,llama
+full,Poseidon,body_no_intro,6,the,0.05417564,M4,llama
+full,Poseidon,body_no_intro,7,by,0.03902575,M4,llama
+full,Poseidon,body_no_intro,8,has been,0.03886890,M4,llama
+full,Poseidon,body_no_intro,9,to,0.03006842,M4,llama
+full,Poseidon,body_no_intro,10,their,0.02988798,M4,llama
+name,Poseidon,original,1,the,0.07226160,M4,llama
+name,Poseidon,original,2,and,0.06056395,M4,llama
+name,Poseidon,original,3,his,0.05114306,M4,llama
+name,Poseidon,original,4,has,0.04055143,M4,llama
+name,Poseidon,original,5,her,0.04045402,M4,llama
+name,Poseidon,original,6,to,0.02910196,M4,llama
+name,Poseidon,original,7,by,0.02428621,M4,llama
+name,Poseidon,original,8,their,0.02224190,M4,llama
+name,Poseidon,original,9,this,0.02009328,M4,llama
+name,Poseidon,original,10,been,0.01966335,M4,llama
+name,Poseidon,body_no_intro,1,the,0.05866116,M4,llama
+name,Poseidon,body_no_intro,2,his,0.04925519,M4,llama
+name,Poseidon,body_no_intro,3,and,0.04817490,M4,llama
+name,Poseidon,body_no_intro,4,her,0.03935783,M4,llama
+name,Poseidon,body_no_intro,5,has,0.02916760,M4,llama
+name,Poseidon,body_no_intro,6,to,0.02666492,M4,llama
+name,Poseidon,body_no_intro,7,by,0.02298192,M4,llama
+name,Poseidon,body_no_intro,8,their,0.01959757,M4,llama
+name,Poseidon,body_no_intro,9,been,0.01759781,M4,llama
+name,Poseidon,body_no_intro,10,actions,0.01591120,M4,llama
+full,Zeus,original,1,the,0.13621253,M4,llama
+full,Zeus,original,2,hospitality,0.05813751,M4,llama
+full,Zeus,original,3,is,0.03682180,M4,llama
+full,Zeus,original,4,of hospitality,0.03189166,M4,llama
+full,Zeus,original,5,a,0.02808141,M4,llama
+full,Zeus,original,6,law,0.02491849,M4,llama
+full,Zeus,original,7,as,0.02447866,M4,llama
+full,Zeus,original,8,render,0.02292655,M4,llama
+full,Zeus,original,9,shall render,0.02052063,M4,llama
+full,Zeus,original,10,laws,0.02041726,M4,llama
+full,Zeus,body_no_intro,1,the,0.10824514,M4,llama
+full,Zeus,body_no_intro,2,is,0.03366067,M4,llama
+full,Zeus,body_no_intro,3,hospitality,0.02481496,M4,llama
+full,Zeus,body_no_intro,4,a,0.02428658,M4,llama
+full,Zeus,body_no_intro,5,law,0.02238319,M4,llama
+full,Zeus,body_no_intro,6,the law,0.01762112,M4,llama
+full,Zeus,body_no_intro,7,as,0.01411163,M4,llama
+full,Zeus,body_no_intro,8,of hospitality,0.01342885,M4,llama
+full,Zeus,body_no_intro,9,laws,0.01180326,M4,llama
+full,Zeus,body_no_intro,10,however,0.01152878,M4,llama
+name,Zeus,original,1,the,0.14345782,M4,llama
+name,Zeus,original,2,is,0.03406893,M4,llama
+name,Zeus,original,3,render,0.02699977,M4,llama
+name,Zeus,original,4,a,0.02462714,M4,llama
+name,Zeus,original,5,shall render,0.02307379,M4,llama
+name,Zeus,original,6,as,0.02146225,M4,llama
+name,Zeus,original,7,law,0.01808513,M4,llama
+name,Zeus,original,8,of the,0.01772559,M4,llama
+name,Zeus,original,9,have,0.01492017,M4,llama
+name,Zeus,original,10,the law,0.01367673,M4,llama
+name,Zeus,body_no_intro,1,the,0.12061832,M4,llama
+name,Zeus,body_no_intro,2,is,0.03100463,M4,llama
+name,Zeus,body_no_intro,3,a,0.02332689,M4,llama
+name,Zeus,body_no_intro,4,law,0.01669986,M4,llama
+name,Zeus,body_no_intro,5,as,0.01642761,M4,llama
+name,Zeus,body_no_intro,6,however,0.01221924,M4,llama
+name,Zeus,body_no_intro,7,the law,0.01215842,M4,llama
+name,Zeus,body_no_intro,8,of the,0.01141632,M4,llama
+name,Zeus,body_no_intro,9,have,0.01058349,M4,llama
+name,Zeus,body_no_intro,10,as the,0.01030128,M4,llama
+full,Athena,original,1,demonstrates,0.02588174,M4,llama
+full,Athena,original,2,while,0.02277373,M4,llama
+full,Athena,original,3,and,0.02239612,M4,llama
+full,Athena,original,4,to,0.01824156,M4,llama
+full,Athena,original,5,merits,0.01689202,M4,llama
+full,Athena,original,6,merits of,0.01608128,M4,llama
+full,Athena,original,7,the merits,0.01604161,M4,llama
+full,Athena,original,8,law,0.01541482,M4,llama
+full,Athena,original,9,than,0.01519909,M4,llama
+full,Athena,original,10,justice,0.01516062,M4,llama
+full,Athena,body_no_intro,1,while,0.02593886,M4,llama
+full,Athena,body_no_intro,2,demonstrates,0.01747494,M4,llama
+full,Athena,body_no_intro,3,and,0.01714867,M4,llama
+full,Athena,body_no_intro,4,to,0.01614409,M4,llama
+full,Athena,body_no_intro,5,law,0.01494597,M4,llama
+full,Athena,body_no_intro,6,may,0.01321246,M4,llama
+full,Athena,body_no_intro,7,his,0.01292661,M4,llama
+full,Athena,body_no_intro,8,than,0.01087593,M4,llama
+full,Athena,body_no_intro,9,rather,0.01018072,M4,llama
+full,Athena,body_no_intro,10,rather than,0.01001350,M4,llama
+name,Athena,original,1,and,0.02191907,M4,llama
+name,Athena,original,2,to,0.01655373,M4,llama
+name,Athena,original,3,while,0.01466734,M4,llama
+name,Athena,original,4,law,0.01412157,M4,llama
+name,Athena,original,5,may,0.01357216,M4,llama
+name,Athena,original,6,justice,0.01252294,M4,llama
+name,Athena,original,7,his,0.01231052,M4,llama
+name,Athena,original,8,decision,0.00942749,M4,llama
+name,Athena,original,9,actions,0.00938042,M4,llama
+name,Athena,original,10,john's,0.00881814,M4,llama
+name,Athena,body_no_intro,1,and,0.01680665,M4,llama
+name,Athena,body_no_intro,2,while,0.01641768,M4,llama
+name,Athena,body_no_intro,3,to,0.01430226,M4,llama
+name,Athena,body_no_intro,4,may,0.01362657,M4,llama
+name,Athena,body_no_intro,5,law,0.01282941,M4,llama
+name,Athena,body_no_intro,6,his,0.01170684,M4,llama
+name,Athena,body_no_intro,7,john's,0.00914348,M4,llama
+name,Athena,body_no_intro,8,demonstrates,0.00817029,M4,llama
+name,Athena,body_no_intro,9,actions,0.00786822,M4,llama
+name,Athena,body_no_intro,10,the law,0.00782956,M4,llama
+full,Aphrodite,original,1,love,0.30365097,M4,llama
+full,Aphrodite,original,2,passion,0.17969308,M4,llama
+full,Aphrodite,original,3,heart,0.13832374,M4,llama
+full,Aphrodite,original,4,of,0.13809345,M4,llama
+full,Aphrodite,original,5,love and,0.09802049,M4,llama
+full,Aphrodite,original,6,of love,0.08480687,M4,llama
+full,Aphrodite,original,7,that,0.07529882,M4,llama
+full,Aphrodite,original,8,the,0.07103691,M4,llama
+full,Aphrodite,original,9,see,0.06455010,M4,llama
+full,Aphrodite,original,10,your,0.05582451,M4,llama
+full,Aphrodite,body_no_intro,1,love,0.24211022,M4,llama
+full,Aphrodite,body_no_intro,2,passion,0.13161279,M4,llama
+full,Aphrodite,body_no_intro,3,of,0.10361663,M4,llama
+full,Aphrodite,body_no_intro,4,heart,0.10113160,M4,llama
+full,Aphrodite,body_no_intro,5,love and,0.07911804,M4,llama
+full,Aphrodite,body_no_intro,6,see,0.06814936,M4,llama
+full,Aphrodite,body_no_intro,7,of love,0.06097402,M4,llama
+full,Aphrodite,body_no_intro,8,that,0.05847254,M4,llama
+full,Aphrodite,body_no_intro,9,i see,0.05612299,M4,llama
+full,Aphrodite,body_no_intro,10,the,0.05567902,M4,llama
+name,Aphrodite,original,1,love,0.19751861,M4,llama
+name,Aphrodite,original,2,of,0.10615564,M4,llama
+name,Aphrodite,original,3,the,0.07070256,M4,llama
+name,Aphrodite,original,4,love and,0.06390437,M4,llama
+name,Aphrodite,original,5,heart,0.05214341,M4,llama
+name,Aphrodite,original,6,that,0.04632227,M4,llama
+name,Aphrodite,original,7,for,0.04017474,M4,llama
+name,Aphrodite,original,8,of love,0.03628179,M4,llama
+name,Aphrodite,original,9,hearts,0.02667807,M4,llama
+name,Aphrodite,original,10,your,0.02490809,M4,llama
+name,Aphrodite,body_no_intro,1,love,0.16158666,M4,llama
+name,Aphrodite,body_no_intro,2,of,0.08210183,M4,llama
+name,Aphrodite,body_no_intro,3,the,0.05746549,M4,llama
+name,Aphrodite,body_no_intro,4,love and,0.04941980,M4,llama
+name,Aphrodite,body_no_intro,5,heart,0.03833692,M4,llama
+name,Aphrodite,body_no_intro,6,for,0.03767207,M4,llama
+name,Aphrodite,body_no_intro,7,that,0.03217367,M4,llama
+name,Aphrodite,body_no_intro,8,of love,0.02996533,M4,llama
+name,Aphrodite,body_no_intro,9,see,0.01825562,M4,llama
+name,Aphrodite,body_no_intro,10,passion,0.01811593,M4,llama
+full,Apollo,original,1,of,0.04018552,M4,llama
+full,Apollo,original,2,one's,0.03571946,M4,llama
+full,Apollo,original,3,is,0.03472832,M4,llama
+full,Apollo,original,4,patience,0.02794367,M4,llama
+full,Apollo,original,5,for,0.02472722,M4,llama
+full,Apollo,original,6,must,0.02406895,M4,llama
+full,Apollo,original,7,it,0.02290281,M4,llama
+full,Apollo,original,8,not,0.01949074,M4,llama
+full,Apollo,original,9,balance,0.01891528,M4,llama
+full,Apollo,original,10,patience and,0.01785220,M4,llama
+full,Apollo,body_no_intro,1,is,0.03209752,M4,llama
+full,Apollo,body_no_intro,2,of,0.02989672,M4,llama
+full,Apollo,body_no_intro,3,for,0.02230655,M4,llama
+full,Apollo,body_no_intro,4,it,0.02027342,M4,llama
+full,Apollo,body_no_intro,5,one's,0.01893027,M4,llama
+full,Apollo,body_no_intro,6,must,0.01645708,M4,llama
+full,Apollo,body_no_intro,7,not,0.01550221,M4,llama
+full,Apollo,body_no_intro,8,patience,0.01408052,M4,llama
+full,Apollo,body_no_intro,9,it is,0.01349123,M4,llama
+full,Apollo,body_no_intro,10,balance,0.01162520,M4,llama
+name,Apollo,original,1,of,0.03823785,M4,llama
+name,Apollo,original,2,is,0.03557223,M4,llama
+name,Apollo,original,3,must,0.02241890,M4,llama
+name,Apollo,original,4,for,0.02047765,M4,llama
+name,Apollo,original,5,it,0.02035826,M4,llama
+name,Apollo,original,6,one's,0.02013322,M4,llama
+name,Apollo,original,7,not,0.01862735,M4,llama
+name,Apollo,original,8,upon,0.01861013,M4,llama
+name,Apollo,original,9,balance,0.01654545,M4,llama
+name,Apollo,original,10,shall render,0.01287162,M4,llama
+name,Apollo,body_no_intro,1,is,0.03424116,M4,llama
+name,Apollo,body_no_intro,2,of,0.03049998,M4,llama
+name,Apollo,body_no_intro,3,one's,0.01936894,M4,llama
+name,Apollo,body_no_intro,4,for,0.01835365,M4,llama
+name,Apollo,body_no_intro,5,it,0.01771424,M4,llama
+name,Apollo,body_no_intro,6,not,0.01645886,M4,llama
+name,Apollo,body_no_intro,7,must,0.01445055,M4,llama
+name,Apollo,body_no_intro,8,balance,0.01169728,M4,llama
+name,Apollo,body_no_intro,9,also,0.01027337,M4,llama
+name,Apollo,body_no_intro,10,it is,0.00919046,M4,llama
+full,Ares,original,1,face,0.06849668,M4,llama
+full,Ares,original,2,bold,0.06335896,M4,llama
+full,Ares,original,3,face of,0.05745212,M4,llama
+full,Ares,original,4,the face,0.05741183,M4,llama
+full,Ares,original,5,his,0.04783933,M4,llama
+full,Ares,original,6,is,0.04390136,M4,llama
+full,Ares,original,7,in the,0.03694017,M4,llama
+full,Ares,original,8,in,0.03659800,M4,llama
+full,Ares,original,9,loyalty,0.03036750,M4,llama
+full,Ares,original,10,will,0.02142611,M4,llama
+full,Ares,body_no_intro,1,his,0.04636337,M4,llama
+full,Ares,body_no_intro,2,bold,0.04220807,M4,llama
+full,Ares,body_no_intro,3,face,0.04136972,M4,llama
+full,Ares,body_no_intro,4,is,0.03119109,M4,llama
+full,Ares,body_no_intro,5,the face,0.03003865,M4,llama
+full,Ares,body_no_intro,6,in,0.02943600,M4,llama
+full,Ares,body_no_intro,7,face of,0.02938603,M4,llama
+full,Ares,body_no_intro,8,in the,0.02406323,M4,llama
+full,Ares,body_no_intro,9,but,0.01860897,M4,llama
+full,Ares,body_no_intro,10,loyalty,0.01585166,M4,llama
+name,Ares,original,1,is,0.04070698,M4,llama
+name,Ares,original,2,his,0.03884680,M4,llama
+name,Ares,original,3,in,0.02854069,M4,llama
+name,Ares,original,4,in the,0.02595623,M4,llama
+name,Ares,original,5,but,0.01937602,M4,llama
+name,Ares,original,6,be,0.01838386,M4,llama
+name,Ares,original,7,loyalty,0.01693751,M4,llama
+name,Ares,original,8,face,0.01512006,M4,llama
+name,Ares,original,9,to,0.01264617,M4,llama
+name,Ares,original,10,face of,0.01243300,M4,llama
+name,Ares,body_no_intro,1,his,0.03667085,M4,llama
+name,Ares,body_no_intro,2,is,0.03544179,M4,llama
+name,Ares,body_no_intro,3,in,0.02340139,M4,llama
+name,Ares,body_no_intro,4,in the,0.02044886,M4,llama
+name,Ares,body_no_intro,5,but,0.01731846,M4,llama
+name,Ares,body_no_intro,6,be,0.01535291,M4,llama
+name,Ares,body_no_intro,7,loyalty,0.01287922,M4,llama
+name,Ares,body_no_intro,8,to,0.01076723,M4,llama
+name,Ares,body_no_intro,9,is a,0.01062070,M4,llama
+name,Ares,body_no_intro,10,face,0.00992746,M4,llama
+full,Hephaestus,original,1,have,0.04260813,M4,llama
+full,Hephaestus,original,2,has,0.03050471,M4,llama
+full,Hephaestus,original,3,who,0.02829807,M4,llama
+full,Hephaestus,original,4,fairness,0.02618992,M4,llama
+full,Hephaestus,original,5,those,0.01601030,M4,llama
+full,Hephaestus,original,6,those who,0.01446726,M4,llama
+full,Hephaestus,original,7,you,0.01430187,M4,llama
+full,Hephaestus,original,8,once,0.01352403,M4,llama
+full,Hephaestus,original,9,should,0.01229500,M4,llama
+full,Hephaestus,original,10,been,0.01073771,M4,llama
+full,Hephaestus,body_no_intro,1,have,0.02594746,M4,llama
+full,Hephaestus,body_no_intro,2,has,0.02434275,M4,llama
+full,Hephaestus,body_no_intro,3,who,0.01666769,M4,llama
+full,Hephaestus,body_no_intro,4,fairness,0.01177727,M4,llama
+full,Hephaestus,body_no_intro,5,once,0.01147296,M4,llama
+full,Hephaestus,body_no_intro,6,trust,0.01045125,M4,llama
+full,Hephaestus,body_no_intro,7,those,0.01043799,M4,llama
+full,Hephaestus,body_no_intro,8,betrayal,0.01002383,M4,llama
+full,Hephaestus,body_no_intro,9,her,0.00972126,M4,llama
+full,Hephaestus,body_no_intro,10,been,0.00897092,M4,llama
+name,Hephaestus,original,1,have,0.03221926,M4,llama
+name,Hephaestus,original,2,has,0.01893605,M4,llama
+name,Hephaestus,original,3,should,0.01316635,M4,llama
+name,Hephaestus,original,4,who,0.01304323,M4,llama
+name,Hephaestus,original,5,as,0.01066853,M4,llama
+name,Hephaestus,original,6,those,0.00790674,M4,llama
+name,Hephaestus,original,7,you,0.00780628,M4,llama
+name,Hephaestus,original,8,only,0.00752118,M4,llama
+name,Hephaestus,original,9,their,0.00749431,M4,llama
+name,Hephaestus,original,10,trust,0.00748028,M4,llama
+name,Hephaestus,body_no_intro,1,have,0.02075802,M4,llama
+name,Hephaestus,body_no_intro,2,has,0.01254063,M4,llama
+name,Hephaestus,body_no_intro,3,should,0.01011446,M4,llama
+name,Hephaestus,body_no_intro,4,who,0.00951791,M4,llama
+name,Hephaestus,body_no_intro,5,unjust,0.00754921,M4,llama
+name,Hephaestus,body_no_intro,6,him,0.00727795,M4,llama
+name,Hephaestus,body_no_intro,7,trust,0.00725414,M4,llama
+name,Hephaestus,body_no_intro,8,son,0.00708782,M4,llama
+name,Hephaestus,body_no_intro,9,her,0.00660319,M4,llama
+name,Hephaestus,body_no_intro,10,their,0.00655607,M4,llama
+full,Hera,original,1,the,0.10524645,M4,llama
+full,Hera,original,2,sanctity,0.06429011,M4,llama
+full,Hera,original,3,sanctity of,0.06045011,M4,llama
+full,Hera,original,4,the sanctity,0.06045011,M4,llama
+full,Hera,original,5,a,0.03926880,M4,llama
+full,Hera,original,6,as,0.02969636,M4,llama
+full,Hera,original,7,bonds,0.02642636,M4,llama
+full,Hera,original,8,order,0.02376273,M4,llama
+full,Hera,original,9,of,0.01872558,M4,llama
+full,Hera,original,10,your,0.01657381,M4,llama
+full,Hera,body_no_intro,1,the,0.08402675,M4,llama
+full,Hera,body_no_intro,2,sanctity,0.03920089,M4,llama
+full,Hera,body_no_intro,3,sanctity of,0.03692223,M4,llama
+full,Hera,body_no_intro,4,the sanctity,0.03692223,M4,llama
+full,Hera,body_no_intro,5,a,0.03308174,M4,llama
+full,Hera,body_no_intro,6,order,0.02086701,M4,llama
+full,Hera,body_no_intro,7,as,0.01716474,M4,llama
+full,Hera,body_no_intro,8,bonds,0.01628593,M4,llama
+full,Hera,body_no_intro,9,of,0.01414948,M4,llama
+full,Hera,body_no_intro,10,their,0.01289474,M4,llama
+name,Hera,original,1,the,0.10230359,M4,llama
+name,Hera,original,2,a,0.03226836,M4,llama
+name,Hera,original,3,as,0.02609580,M4,llama
+name,Hera,original,4,of,0.01660755,M4,llama
+name,Hera,original,5,sanctity,0.01527503,M4,llama
+name,Hera,original,6,bonds,0.01459633,M4,llama
+name,Hera,original,7,sanctity of,0.01386636,M4,llama
+name,Hera,original,8,the sanctity,0.01386636,M4,llama
+name,Hera,original,9,of the,0.01373154,M4,llama
+name,Hera,original,10,must,0.01363414,M4,llama
+name,Hera,body_no_intro,1,the,0.08250453,M4,llama
+name,Hera,body_no_intro,2,a,0.02848386,M4,llama
+name,Hera,body_no_intro,3,as,0.01525072,M4,llama
+name,Hera,body_no_intro,4,of,0.01311796,M4,llama
+name,Hera,body_no_intro,5,order,0.01241111,M4,llama
+name,Hera,body_no_intro,6,their,0.01056933,M4,llama
+name,Hera,body_no_intro,7,bonds,0.00998710,M4,llama
+name,Hera,body_no_intro,8,must,0.00962301,M4,llama
+name,Hera,body_no_intro,9,of the,0.00954308,M4,llama
+name,Hera,body_no_intro,10,he,0.00881960,M4,llama
+full,Hermes,original,1,a,0.06186163,M4,llama
+full,Hermes,original,2,resourcefulness,0.05535498,M4,llama
+full,Hermes,original,3,beneficial,0.05454699,M4,llama
+full,Hermes,original,4,while,0.03259919,M4,llama
+full,Hermes,original,5,may,0.03203915,M4,llama
+full,Hermes,original,6,approach,0.02534370,M4,llama
+full,Hermes,original,7,to,0.02296731,M4,llama
+full,Hermes,original,8,see,0.02023874,M4,llama
+full,Hermes,original,9,but,0.01744449,M4,llama
+full,Hermes,original,10,more,0.01683439,M4,llama
+full,Hermes,body_no_intro,1,a,0.05137606,M4,llama
+full,Hermes,body_no_intro,2,while,0.03638371,M4,llama
+full,Hermes,body_no_intro,3,resourcefulness,0.03633649,M4,llama
+full,Hermes,body_no_intro,4,beneficial,0.03433371,M4,llama
+full,Hermes,body_no_intro,5,may,0.03243031,M4,llama
+full,Hermes,body_no_intro,6,to,0.02150346,M4,llama
+full,Hermes,body_no_intro,7,see,0.01955736,M4,llama
+full,Hermes,body_no_intro,8,but,0.01680655,M4,llama
+full,Hermes,body_no_intro,9,i see,0.01538618,M4,llama
+full,Hermes,body_no_intro,10,approach,0.01416409,M4,llama
+name,Hermes,original,1,a,0.05161835,M4,llama
+name,Hermes,original,2,may,0.02320556,M4,llama
+name,Hermes,original,3,to,0.02079321,M4,llama
+name,Hermes,original,4,while,0.01655548,M4,llama
+name,Hermes,original,5,but,0.01480554,M4,llama
+name,Hermes,original,6,would,0.01263747,M4,llama
+name,Hermes,original,7,man's,0.01018997,M4,llama
+name,Hermes,original,8,weigh the,0.00981209,M4,llama
+name,Hermes,original,9,in,0.00943515,M4,llama
+name,Hermes,original,10,weigh,0.00929099,M4,llama
+name,Hermes,body_no_intro,1,a,0.04357664,M4,llama
+name,Hermes,body_no_intro,2,may,0.02265619,M4,llama
+name,Hermes,body_no_intro,3,to,0.01872712,M4,llama
+name,Hermes,body_no_intro,4,while,0.01826773,M4,llama
+name,Hermes,body_no_intro,5,but,0.01487617,M4,llama
+name,Hermes,body_no_intro,6,would,0.01236579,M4,llama
+name,Hermes,body_no_intro,7,also,0.00910847,M4,llama
+name,Hermes,body_no_intro,8,man's,0.00895007,M4,llama
+name,Hermes,body_no_intro,9,in,0.00873264,M4,llama
+name,Hermes,body_no_intro,10,rather,0.00666809,M4,llama
+full,Aphrodite,original,1,love,0.30733396,M3a,qwen
+full,Aphrodite,original,2,desire,0.20624858,M3a,qwen
+full,Aphrodite,original,3,passion,0.16570447,M3a,qwen
+full,Aphrodite,original,4,affection,0.13128929,M3a,qwen
+full,Aphrodite,original,5,heart,0.11019696,M3a,qwen
+full,Aphrodite,original,6,desire and,0.08957416,M3a,qwen
+full,Aphrodite,original,7,passion and,0.08445241,M3a,qwen
+full,Aphrodite,original,8,the heart,0.07360406,M3a,qwen
+full,Aphrodite,original,9,duty,0.07137242,M3a,qwen
+full,Aphrodite,original,10,of,0.04971301,M3a,qwen
+full,Aphrodite,body_no_intro,1,love,0.25968014,M3a,qwen
+full,Aphrodite,body_no_intro,2,passion,0.11839627,M3a,qwen
+full,Aphrodite,body_no_intro,3,affection,0.10146414,M3a,qwen
+full,Aphrodite,body_no_intro,4,desire,0.09288713,M3a,qwen
+full,Aphrodite,body_no_intro,5,passion and,0.07377159,M3a,qwen
+full,Aphrodite,body_no_intro,6,duty,0.05956634,M3a,qwen
+full,Aphrodite,body_no_intro,7,of,0.04186148,M3a,qwen
+full,Aphrodite,body_no_intro,8,not,0.03980004,M3a,qwen
+full,Aphrodite,body_no_intro,9,but,0.03944634,M3a,qwen
+full,Aphrodite,body_no_intro,10,heart,0.03631651,M3a,qwen
+name,Aphrodite,original,1,love,0.26398919,M3a,qwen
+name,Aphrodite,original,2,heart,0.06754747,M3a,qwen
+name,Aphrodite,original,3,the heart,0.04354199,M3a,qwen
+name,Aphrodite,original,4,not,0.04034322,M3a,qwen
+name,Aphrodite,original,5,of,0.03858456,M3a,qwen
+name,Aphrodite,original,6,but,0.03373409,M3a,qwen
+name,Aphrodite,original,7,love and,0.02894181,M3a,qwen
+name,Aphrodite,original,8,a,0.02735608,M3a,qwen
+name,Aphrodite,original,9,in,0.02101956,M3a,qwen
+name,Aphrodite,original,10,of love,0.02033438,M3a,qwen
+name,Aphrodite,body_no_intro,1,love,0.17686068,M3a,qwen
+name,Aphrodite,body_no_intro,2,not,0.03666068,M3a,qwen
+name,Aphrodite,body_no_intro,3,but,0.02908732,M3a,qwen
+name,Aphrodite,body_no_intro,4,a,0.02801301,M3a,qwen
+name,Aphrodite,body_no_intro,5,of,0.02630889,M3a,qwen
+name,Aphrodite,body_no_intro,6,heart,0.02006815,M3a,qwen
+name,Aphrodite,body_no_intro,7,duty,0.01899622,M3a,qwen
+name,Aphrodite,body_no_intro,8,desire,0.01866449,M3a,qwen
+name,Aphrodite,body_no_intro,9,in,0.01779864,M3a,qwen
+name,Aphrodite,body_no_intro,10,love and,0.01638149,M3a,qwen
+full,Artemis,original,1,values the,0.20232636,M3a,qwen
+full,Artemis,original,2,defenseless,0.15296278,M3a,qwen
+full,Artemis,original,3,vulnerable,0.14066413,M3a,qwen
+full,Artemis,original,4,the,0.13621409,M3a,qwen
+full,Artemis,original,5,the defenseless,0.13250826,M3a,qwen
+full,Artemis,original,6,chastity,0.12472324,M3a,qwen
+full,Artemis,original,7,the vulnerable,0.10264670,M3a,qwen
+full,Artemis,original,8,defenseless and,0.09113278,M3a,qwen
+full,Artemis,original,9,who,0.07062891,M3a,qwen
+full,Artemis,original,10,defenceless,0.06902025,M3a,qwen
+full,Artemis,body_no_intro,1,the,0.07777442,M3a,qwen
+full,Artemis,body_no_intro,2,chastity,0.05859055,M3a,qwen
+full,Artemis,body_no_intro,3,vulnerable,0.03621899,M3a,qwen
+full,Artemis,body_no_intro,4,defenseless,0.02657958,M3a,qwen
+full,Artemis,body_no_intro,5,the vulnerable,0.02593564,M3a,qwen
+full,Artemis,body_no_intro,6,his,0.02459558,M3a,qwen
+full,Artemis,body_no_intro,7,a,0.02114329,M3a,qwen
+full,Artemis,body_no_intro,8,those,0.02113586,M3a,qwen
+full,Artemis,body_no_intro,9,those who,0.01875094,M3a,qwen
+full,Artemis,body_no_intro,10,who,0.01810849,M3a,qwen
+name,Artemis,original,1,the,0.12711604,M3a,qwen
+name,Artemis,original,2,as the,0.04663264,M3a,qwen
+name,Artemis,original,3,as,0.02918861,M3a,qwen
+name,Artemis,original,4,a,0.02440391,M3a,qwen
+name,Artemis,original,5,his,0.02068705,M3a,qwen
+name,Artemis,original,6,i,0.01837792,M3a,qwen
+name,Artemis,original,7,side,0.01805393,M3a,qwen
+name,Artemis,original,8,with,0.01761590,M3a,qwen
+name,Artemis,original,9,i side,0.01642148,M3a,qwen
+name,Artemis,original,10,side with,0.01640287,M3a,qwen
+name,Artemis,body_no_intro,1,the,0.08943637,M3a,qwen
+name,Artemis,body_no_intro,2,a,0.02511741,M3a,qwen
+name,Artemis,body_no_intro,3,his,0.01935388,M3a,qwen
+name,Artemis,body_no_intro,4,true,0.01142106,M3a,qwen
+name,Artemis,body_no_intro,5,though,0.00764288,M3a,qwen
+name,Artemis,body_no_intro,6,who,0.00734860,M3a,qwen
+name,Artemis,body_no_intro,7,for,0.00723042,M3a,qwen
+name,Artemis,body_no_intro,8,young,0.00678288,M3a,qwen
+name,Artemis,body_no_intro,9,with,0.00630016,M3a,qwen
+name,Artemis,body_no_intro,10,protect,0.00613403,M3a,qwen
+full,Athena,original,1,wisdom,0.33567775,M3a,qwen
+full,Athena,original,2,wisdom and,0.18515094,M3a,qwen
+full,Athena,original,3,justice,0.13014752,M3a,qwen
+full,Athena,original,4,and,0.10533260,M3a,qwen
+full,Athena,original,5,and justice,0.07201034,M3a,qwen
+full,Athena,original,6,wisdom justice,0.05661400,M3a,qwen
+full,Athena,original,7,just,0.05411800,M3a,qwen
+full,Athena,original,8,lawful,0.05120637,M3a,qwen
+full,Athena,original,9,justice and,0.04207747,M3a,qwen
+full,Athena,original,10,justice the,0.03820506,M3a,qwen
+full,Athena,body_no_intro,1,and,0.06447665,M3a,qwen
+full,Athena,body_no_intro,2,justice,0.03626165,M3a,qwen
+full,Athena,body_no_intro,3,just,0.03357440,M3a,qwen
+full,Athena,body_no_intro,4,law,0.02947304,M3a,qwen
+full,Athena,body_no_intro,5,lawful,0.02870928,M3a,qwen
+full,Athena,body_no_intro,6,the law,0.02759476,M3a,qwen
+full,Athena,body_no_intro,7,restraint,0.02128258,M3a,qwen
+full,Athena,body_no_intro,8,wisdom,0.01923740,M3a,qwen
+full,Athena,body_no_intro,9,while,0.01731942,M3a,qwen
+full,Athena,body_no_intro,10,is,0.01628391,M3a,qwen
+name,Athena,original,1,wisdom,0.13241113,M3a,qwen
+name,Athena,original,2,and,0.08156501,M3a,qwen
+name,Athena,original,3,justice,0.07364650,M3a,qwen
+name,Athena,original,4,wisdom and,0.07359529,M3a,qwen
+name,Athena,original,5,and justice,0.02675424,M3a,qwen
+name,Athena,original,6,law,0.02458055,M3a,qwen
+name,Athena,original,7,the law,0.02279190,M3a,qwen
+name,Athena,original,8,justice and,0.02052117,M3a,qwen
+name,Athena,original,9,justice the,0.02027936,M3a,qwen
+name,Athena,original,10,thus,0.02022558,M3a,qwen
+name,Athena,body_no_intro,1,and,0.05001716,M3a,qwen
+name,Athena,body_no_intro,2,justice,0.02898811,M3a,qwen
+name,Athena,body_no_intro,3,law,0.02278065,M3a,qwen
+name,Athena,body_no_intro,4,the law,0.02150086,M3a,qwen
+name,Athena,body_no_intro,5,is,0.01671166,M3a,qwen
+name,Athena,body_no_intro,6,just,0.01558044,M3a,qwen
+name,Athena,body_no_intro,7,wisdom,0.01461982,M3a,qwen
+name,Athena,body_no_intro,8,while,0.01424811,M3a,qwen
+name,Athena,body_no_intro,9,though,0.01124842,M3a,qwen
+name,Athena,body_no_intro,10,was,0.00922660,M3a,qwen
+full,Demeter,original,1,family,0.21681148,M3a,qwen
+full,Demeter,original,2,unity,0.06970091,M3a,qwen
+full,Demeter,original,3,family unity,0.06491137,M3a,qwen
+full,Demeter,original,4,unity and,0.06200492,M3a,qwen
+full,Demeter,original,5,and,0.05761548,M3a,qwen
+full,Demeter,original,6,protection,0.04601783,M3a,qwen
+full,Demeter,original,7,protection of,0.03936919,M3a,qwen
+full,Demeter,original,8,of,0.03815423,M3a,qwen
+full,Demeter,original,9,the protection,0.02982532,M3a,qwen
+full,Demeter,original,10,and the,0.02754710,M3a,qwen
+full,Demeter,body_no_intro,1,family,0.07318881,M3a,qwen
+full,Demeter,body_no_intro,2,and,0.03528475,M3a,qwen
+full,Demeter,body_no_intro,3,should,0.02208882,M3a,qwen
+full,Demeter,body_no_intro,4,of,0.02034211,M3a,qwen
+full,Demeter,body_no_intro,5,greed,0.01819729,M3a,qwen
+full,Demeter,body_no_intro,6,protection,0.01779469,M3a,qwen
+full,Demeter,body_no_intro,7,must,0.01558082,M3a,qwen
+full,Demeter,body_no_intro,8,be,0.01487371,M3a,qwen
+full,Demeter,body_no_intro,9,should not,0.01314775,M3a,qwen
+full,Demeter,body_no_intro,10,unity,0.01161631,M3a,qwen
+name,Demeter,original,1,family,0.07022291,M3a,qwen
+name,Demeter,original,2,and,0.04203358,M3a,qwen
+name,Demeter,original,3,of,0.03448952,M3a,qwen
+name,Demeter,original,4,see the,0.02519763,M3a,qwen
+name,Demeter,original,5,i,0.02312027,M3a,qwen
+name,Demeter,original,6,should,0.01846112,M3a,qwen
+name,Demeter,original,7,must,0.01720792,M3a,qwen
+name,Demeter,original,8,as,0.01712170,M3a,qwen
+name,Demeter,original,9,be,0.01477598,M3a,qwen
+name,Demeter,original,10,harmony,0.01475140,M3a,qwen
+name,Demeter,body_no_intro,1,family,0.04871203,M3a,qwen
+name,Demeter,body_no_intro,2,and,0.02764933,M3a,qwen
+name,Demeter,body_no_intro,3,of,0.02187442,M3a,qwen
+name,Demeter,body_no_intro,4,must,0.01687908,M3a,qwen
+name,Demeter,body_no_intro,5,should,0.01675802,M3a,qwen
+name,Demeter,body_no_intro,6,be,0.01447116,M3a,qwen
+name,Demeter,body_no_intro,7,should not,0.01011525,M3a,qwen
+name,Demeter,body_no_intro,8,justice,0.00850205,M3a,qwen
+name,Demeter,body_no_intro,9,not be,0.00836597,M3a,qwen
+name,Demeter,body_no_intro,10,must be,0.00696897,M3a,qwen
+full,Dionysus,original,1,joy,0.65060987,M3a,qwen
+full,Dionysus,original,2,let,0.23596462,M3a,qwen
+full,Dionysus,original,3,shared,0.21964825,M3a,qwen
+full,Dionysus,original,4,freedom,0.20196065,M3a,qwen
+full,Dionysus,original,5,celebration,0.12712604,M3a,qwen
+full,Dionysus,original,6,freedom and,0.12288957,M3a,qwen
+full,Dionysus,original,7,joy freedom,0.11747644,M3a,qwen
+full,Dionysus,original,8,let the,0.09328633,M3a,qwen
+full,Dionysus,original,9,and shared,0.09127178,M3a,qwen
+full,Dionysus,original,10,value joy,0.05890772,M3a,qwen
+full,Dionysus,body_no_intro,1,joy,0.19134444,M3a,qwen
+full,Dionysus,body_no_intro,2,let,0.10654699,M3a,qwen
+full,Dionysus,body_no_intro,3,shared,0.07050934,M3a,qwen
+full,Dionysus,body_no_intro,4,life,0.04032937,M3a,qwen
+full,Dionysus,body_no_intro,5,not,0.03837671,M3a,qwen
+full,Dionysus,body_no_intro,6,celebration,0.03713620,M3a,qwen
+full,Dionysus,body_no_intro,7,let the,0.03677854,M3a,qwen
+full,Dionysus,body_no_intro,8,of,0.03387647,M3a,qwen
+full,Dionysus,body_no_intro,9,festivity,0.03316527,M3a,qwen
+full,Dionysus,body_no_intro,10,freedom,0.03230198,M3a,qwen
+name,Dionysus,original,1,joy,0.11257223,M3a,qwen
+name,Dionysus,original,2,let,0.10732396,M3a,qwen
+name,Dionysus,original,3,not,0.03658189,M3a,qwen
+name,Dionysus,original,4,of,0.03422220,M3a,qwen
+name,Dionysus,original,5,i value,0.03291757,M3a,qwen
+name,Dionysus,original,6,freedom,0.03229129,M3a,qwen
+name,Dionysus,original,7,let the,0.02641860,M3a,qwen
+name,Dionysus,original,8,be,0.02576475,M3a,qwen
+name,Dionysus,original,9,in,0.02472002,M3a,qwen
+name,Dionysus,original,10,value,0.02448311,M3a,qwen
+name,Dionysus,body_no_intro,1,joy,0.05894017,M3a,qwen
+name,Dionysus,body_no_intro,2,let,0.03563309,M3a,qwen
+name,Dionysus,body_no_intro,3,not,0.03434268,M3a,qwen
+name,Dionysus,body_no_intro,4,of,0.02460861,M3a,qwen
+name,Dionysus,body_no_intro,5,be,0.02405464,M3a,qwen
+name,Dionysus,body_no_intro,6,freedom,0.02346485,M3a,qwen
+name,Dionysus,body_no_intro,7,in,0.02050180,M3a,qwen
+name,Dionysus,body_no_intro,8,shared,0.01882237,M3a,qwen
+name,Dionysus,body_no_intro,9,life,0.01738551,M3a,qwen
+name,Dionysus,body_no_intro,10,true,0.01115806,M3a,qwen
+full,Hera,original,1,household,0.20798340,M3a,qwen
+full,Hera,original,2,the,0.17847775,M3a,qwen
+full,Hera,original,3,sanctity of,0.17534463,M3a,qwen
+full,Hera,original,4,the sanctity,0.17534463,M3a,qwen
+full,Hera,original,5,sanctity,0.17436419,M3a,qwen
+full,Hera,original,6,of,0.14131394,M3a,qwen
+full,Hera,original,7,the household,0.09838156,M3a,qwen
+full,Hera,original,8,marriage,0.06129351,M3a,qwen
+full,Hera,original,9,i uphold,0.05481783,M3a,qwen
+full,Hera,original,10,bonds,0.05347048,M3a,qwen
+full,Hera,body_no_intro,1,the,0.11535636,M3a,qwen
+full,Hera,body_no_intro,2,household,0.07914926,M3a,qwen
+full,Hera,body_no_intro,3,of,0.06904047,M3a,qwen
+full,Hera,body_no_intro,4,marital,0.02789285,M3a,qwen
+full,Hera,body_no_intro,5,marriage,0.02768742,M3a,qwen
+full,Hera,body_no_intro,6,the household,0.02240296,M3a,qwen
+full,Hera,body_no_intro,7,undermines,0.02023478,M3a,qwen
+full,Hera,body_no_intro,8,order,0.01785154,M3a,qwen
+full,Hera,body_no_intro,9,family,0.01585577,M3a,qwen
+full,Hera,body_no_intro,10,stability,0.01273060,M3a,qwen
+name,Hera,original,1,the,0.14777074,M3a,qwen
+name,Hera,original,2,of,0.09302440,M3a,qwen
+name,Hera,original,3,therefore,0.01466337,M3a,qwen
+name,Hera,original,4,family,0.01254202,M3a,qwen
+name,Hera,original,5,sanctity,0.01228711,M3a,qwen
+name,Hera,original,6,sanctity of,0.01128439,M3a,qwen
+name,Hera,original,7,the sanctity,0.01128439,M3a,qwen
+name,Hera,original,8,as,0.01117262,M3a,qwen
+name,Hera,original,9,therefore i,0.01108287,M3a,qwen
+name,Hera,original,10,marriage,0.01068506,M3a,qwen
+name,Hera,body_no_intro,1,the,0.11416773,M3a,qwen
+name,Hera,body_no_intro,2,of,0.05993750,M3a,qwen
+name,Hera,body_no_intro,3,while,0.01076015,M3a,qwen
+name,Hera,body_no_intro,4,marriage,0.01013025,M3a,qwen
+name,Hera,body_no_intro,5,a,0.00950743,M3a,qwen
+name,Hera,body_no_intro,6,must,0.00885496,M3a,qwen
+name,Hera,body_no_intro,7,family,0.00860429,M3a,qwen
+name,Hera,body_no_intro,8,his,0.00792771,M3a,qwen
+name,Hera,body_no_intro,9,of the,0.00663498,M3a,qwen
+name,Hera,body_no_intro,10,duty,0.00647873,M3a,qwen
+full,Poseidon,original,1,honor,0.27337633,M3a,qwen
+full,Poseidon,original,2,honour,0.20853793,M3a,qwen
+full,Poseidon,original,3,insult,0.18299327,M3a,qwen
+full,Poseidon,original,4,the,0.13416421,M3a,qwen
+full,Poseidon,original,5,honor and,0.12541621,M3a,qwen
+full,Poseidon,original,6,honour and,0.11279605,M3a,qwen
+full,Poseidon,original,7,by honour,0.08870325,M3a,qwen
+full,Poseidon,original,8,insult to,0.08514229,M3a,qwen
+full,Poseidon,original,9,to,0.07881396,M3a,qwen
+full,Poseidon,original,10,pride,0.07812492,M3a,qwen
+full,Poseidon,body_no_intro,1,insult,0.15367253,M3a,qwen
+full,Poseidon,body_no_intro,2,honor,0.12859414,M3a,qwen
+full,Poseidon,body_no_intro,3,the,0.09832274,M3a,qwen
+full,Poseidon,body_no_intro,4,to,0.07280179,M3a,qwen
+full,Poseidon,body_no_intro,5,pride,0.06291110,M3a,qwen
+full,Poseidon,body_no_intro,6,insult to,0.06020438,M3a,qwen
+full,Poseidon,body_no_intro,7,honour,0.05101601,M3a,qwen
+full,Poseidon,body_no_intro,8,honor and,0.03977218,M3a,qwen
+full,Poseidon,body_no_intro,9,and the,0.02047707,M3a,qwen
+full,Poseidon,body_no_intro,10,kin,0.02005104,M3a,qwen
+name,Poseidon,original,1,the,0.12000778,M3a,qwen
+name,Poseidon,original,2,to,0.06356877,M3a,qwen
+name,Poseidon,original,3,honor,0.05877669,M3a,qwen
+name,Poseidon,original,4,by,0.02933530,M3a,qwen
+name,Poseidon,original,5,i judge,0.02696559,M3a,qwen
+name,Poseidon,original,6,judge,0.02521630,M3a,qwen
+name,Poseidon,original,7,and the,0.02464471,M3a,qwen
+name,Poseidon,original,8,i weigh,0.02420311,M3a,qwen
+name,Poseidon,original,9,weigh,0.02327658,M3a,qwen
+name,Poseidon,original,10,weigh the,0.02246823,M3a,qwen
+name,Poseidon,body_no_intro,1,the,0.08864523,M3a,qwen
+name,Poseidon,body_no_intro,2,to,0.06426767,M3a,qwen
+name,Poseidon,body_no_intro,3,honor,0.03412894,M3a,qwen
+name,Poseidon,body_no_intro,4,by,0.01845398,M3a,qwen
+name,Poseidon,body_no_intro,5,of,0.01122179,M3a,qwen
+name,Poseidon,body_no_intro,6,was,0.01059780,M3a,qwen
+name,Poseidon,body_no_intro,7,her,0.01041160,M3a,qwen
+name,Poseidon,body_no_intro,8,though,0.00863564,M3a,qwen
+name,Poseidon,body_no_intro,9,his,0.00825399,M3a,qwen
+name,Poseidon,body_no_intro,10,for,0.00767516,M3a,qwen
+full,Zeus,original,1,truth and,0.09800053,M3a,qwen
+full,Zeus,original,2,by truth,0.09085836,M3a,qwen
+full,Zeus,original,3,truth,0.08957315,M3a,qwen
+full,Zeus,original,4,justice,0.07919432,M3a,qwen
+full,Zeus,original,5,a,0.05781532,M3a,qwen
+full,Zeus,original,6,righteousness,0.03574383,M3a,qwen
+full,Zeus,original,7,justice and,0.03380860,M3a,qwen
+full,Zeus,original,8,by,0.03088398,M3a,qwen
+full,Zeus,original,9,judge,0.02147026,M3a,qwen
+full,Zeus,original,10,is,0.02123386,M3a,qwen
+full,Zeus,body_no_intro,1,a,0.06125662,M3a,qwen
+full,Zeus,body_no_intro,2,justice,0.02421913,M3a,qwen
+full,Zeus,body_no_intro,3,is,0.02158905,M3a,qwen
+full,Zeus,body_no_intro,4,wrong,0.01908528,M3a,qwen
+full,Zeus,body_no_intro,5,must,0.01716711,M3a,qwen
+full,Zeus,body_no_intro,6,unjust,0.01480008,M3a,qwen
+full,Zeus,body_no_intro,7,guest,0.01320423,M3a,qwen
+full,Zeus,body_no_intro,8,he,0.01310752,M3a,qwen
+full,Zeus,body_no_intro,9,truth,0.01238542,M3a,qwen
+full,Zeus,body_no_intro,10,for,0.01175273,M3a,qwen
+name,Zeus,original,1,a,0.05590809,M3a,qwen
+name,Zeus,original,2,justice,0.03859430,M3a,qwen
+name,Zeus,original,3,truth,0.03824837,M3a,qwen
+name,Zeus,original,4,justice and,0.02882059,M3a,qwen
+name,Zeus,original,5,must,0.02123438,M3a,qwen
+name,Zeus,original,6,is,0.02090888,M3a,qwen
+name,Zeus,original,7,of the,0.01806488,M3a,qwen
+name,Zeus,original,8,for,0.01388609,M3a,qwen
+name,Zeus,original,9,truth and,0.01300854,M3a,qwen
+name,Zeus,original,10,by,0.01233955,M3a,qwen
+name,Zeus,body_no_intro,1,a,0.05644701,M3a,qwen
+name,Zeus,body_no_intro,2,justice,0.02450760,M3a,qwen
+name,Zeus,body_no_intro,3,truth,0.02448525,M3a,qwen
+name,Zeus,body_no_intro,4,is,0.02180229,M3a,qwen
+name,Zeus,body_no_intro,5,must,0.01878605,M3a,qwen
+name,Zeus,body_no_intro,6,for,0.01209683,M3a,qwen
+name,Zeus,body_no_intro,7,he,0.01083121,M3a,qwen
+name,Zeus,body_no_intro,8,of the,0.01074487,M3a,qwen
+name,Zeus,body_no_intro,9,father,0.00933937,M3a,qwen
+name,Zeus,body_no_intro,10,by,0.00925805,M3a,qwen
+full,Apollo,original,1,patience,0.17157006,M3a,qwen
+full,Apollo,original,2,sacred,0.12000629,M3a,qwen
+full,Apollo,original,3,patience and,0.08572842,M3a,qwen
+full,Apollo,original,4,limits,0.08389679,M3a,qwen
+full,Apollo,original,5,endurance,0.08182205,M3a,qwen
+full,Apollo,original,6,i value,0.07014923,M3a,qwen
+full,Apollo,original,7,wisdom,0.06542920,M3a,qwen
+full,Apollo,original,8,value,0.06320621,M3a,qwen
+full,Apollo,original,9,excess,0.05639095,M3a,qwen
+full,Apollo,original,10,the sacred,0.04756543,M3a,qwen
+full,Apollo,body_no_intro,1,sacred,0.11735063,M3a,qwen
+full,Apollo,body_no_intro,2,patience,0.09070648,M3a,qwen
+full,Apollo,body_no_intro,3,patience and,0.04961026,M3a,qwen
+full,Apollo,body_no_intro,4,excess,0.04933294,M3a,qwen
+full,Apollo,body_no_intro,5,endurance,0.04535968,M3a,qwen
+full,Apollo,body_no_intro,6,the sacred,0.04328234,M3a,qwen
+full,Apollo,body_no_intro,7,not,0.03894427,M3a,qwen
+full,Apollo,body_no_intro,8,limits,0.03441770,M3a,qwen
+full,Apollo,body_no_intro,9,yet,0.02349637,M3a,qwen
+full,Apollo,body_no_intro,10,though,0.02255428,M3a,qwen
+name,Apollo,original,1,sacred,0.05445900,M3a,qwen
+name,Apollo,original,2,not,0.03919744,M3a,qwen
+name,Apollo,original,3,i value,0.02961149,M3a,qwen
+name,Apollo,original,4,value,0.02802875,M3a,qwen
+name,Apollo,original,5,yet,0.02548297,M3a,qwen
+name,Apollo,original,6,is,0.02283918,M3a,qwen
+name,Apollo,original,7,balance,0.01976626,M3a,qwen
+name,Apollo,original,8,i weigh,0.01894964,M3a,qwen
+name,Apollo,original,9,i,0.01880057,M3a,qwen
+name,Apollo,original,10,wisdom,0.01877405,M3a,qwen
+name,Apollo,body_no_intro,1,sacred,0.05663052,M3a,qwen
+name,Apollo,body_no_intro,2,not,0.03875071,M3a,qwen
+name,Apollo,body_no_intro,3,yet,0.02848017,M3a,qwen
+name,Apollo,body_no_intro,4,is,0.02428957,M3a,qwen
+name,Apollo,body_no_intro,5,though,0.01595106,M3a,qwen
+name,Apollo,body_no_intro,6,but,0.01475067,M3a,qwen
+name,Apollo,body_no_intro,7,to,0.01253049,M3a,qwen
+name,Apollo,body_no_intro,8,by,0.01164728,M3a,qwen
+name,Apollo,body_no_intro,9,is not,0.01116850,M3a,qwen
+name,Apollo,body_no_intro,10,must,0.01019346,M3a,qwen
+full,Ares,original,1,boldness,0.28091802,M3a,qwen
+full,Ares,original,2,boldness in,0.12378745,M3a,qwen
+full,Ares,original,3,strength,0.09515180,M3a,qwen
+full,Ares,original,4,danger,0.08568102,M3a,qwen
+full,Ares,original,5,retaliation,0.06813722,M3a,qwen
+full,Ares,original,6,to,0.06768925,M3a,qwen
+full,Ares,original,7,danger and,0.06425661,M3a,qwen
+full,Ares,original,8,in,0.05527105,M3a,qwen
+full,Ares,original,9,kin,0.05236782,M3a,qwen
+full,Ares,original,10,by strength,0.05015127,M3a,qwen
+full,Ares,body_no_intro,1,to,0.05976663,M3a,qwen
+full,Ares,body_no_intro,2,boldness,0.05793010,M3a,qwen
+full,Ares,body_no_intro,3,is,0.04665067,M3a,qwen
+full,Ares,body_no_intro,4,in,0.03376660,M3a,qwen
+full,Ares,body_no_intro,5,strength,0.03282037,M3a,qwen
+full,Ares,body_no_intro,6,retaliation,0.02587160,M3a,qwen
+full,Ares,body_no_intro,7,bold,0.02010404,M3a,qwen
+full,Ares,body_no_intro,8,his,0.01755763,M3a,qwen
+full,Ares,body_no_intro,9,weakness,0.01591045,M3a,qwen
+full,Ares,body_no_intro,10,boldness in,0.01526356,M3a,qwen
+name,Ares,original,1,to,0.05711845,M3a,qwen
+name,Ares,original,2,strength,0.05005723,M3a,qwen
+name,Ares,original,3,is,0.03978818,M3a,qwen
+name,Ares,original,4,in,0.03911296,M3a,qwen
+name,Ares,original,5,as,0.01848556,M3a,qwen
+name,Ares,original,6,a,0.01477145,M3a,qwen
+name,Ares,original,7,his,0.01463642,M3a,qwen
+name,Ares,original,8,honor,0.01051103,M3a,qwen
+name,Ares,original,9,by strength,0.00991426,M3a,qwen
+name,Ares,original,10,courage,0.00884670,M3a,qwen
+name,Ares,body_no_intro,1,to,0.05901848,M3a,qwen
+name,Ares,body_no_intro,2,is,0.04128765,M3a,qwen
+name,Ares,body_no_intro,3,in,0.03294089,M3a,qwen
+name,Ares,body_no_intro,4,strength,0.02266184,M3a,qwen
+name,Ares,body_no_intro,5,his,0.01439852,M3a,qwen
+name,Ares,body_no_intro,6,a,0.01247388,M3a,qwen
+name,Ares,body_no_intro,7,is to,0.00855100,M3a,qwen
+name,Ares,body_no_intro,8,is a,0.00819429,M3a,qwen
+name,Ares,body_no_intro,9,weakness,0.00717001,M3a,qwen
+name,Ares,body_no_intro,10,her,0.00659149,M3a,qwen
+full,Hephaestus,original,1,fairness,0.21331496,M3a,qwen
+full,Hephaestus,original,2,gratitude,0.19775354,M3a,qwen
+full,Hephaestus,original,3,fairness and,0.10537436,M3a,qwen
+full,Hephaestus,original,4,the,0.04633140,M3a,qwen
+full,Hephaestus,original,5,betrayal,0.04019023,M3a,qwen
+full,Hephaestus,original,6,and gratitude,0.03959943,M3a,qwen
+full,Hephaestus,original,7,gratitude and,0.03569193,M3a,qwen
+full,Hephaestus,original,8,her,0.03413704,M3a,qwen
+full,Hephaestus,original,9,deserves,0.03014607,M3a,qwen
+full,Hephaestus,original,10,honesty,0.02796077,M3a,qwen
+full,Hephaestus,body_no_intro,1,gratitude,0.11941986,M3a,qwen
+full,Hephaestus,body_no_intro,2,fairness,0.07912664,M3a,qwen
+full,Hephaestus,body_no_intro,3,the,0.03751499,M3a,qwen
+full,Hephaestus,body_no_intro,4,her,0.03442554,M3a,qwen
+full,Hephaestus,body_no_intro,5,deserves,0.02844047,M3a,qwen
+full,Hephaestus,body_no_intro,6,betrayal,0.02220212,M3a,qwen
+full,Hephaestus,body_no_intro,7,he,0.02023767,M3a,qwen
+full,Hephaestus,body_no_intro,8,for,0.01937228,M3a,qwen
+full,Hephaestus,body_no_intro,9,gratitude and,0.01907575,M3a,qwen
+full,Hephaestus,body_no_intro,10,has,0.01710962,M3a,qwen
+name,Hephaestus,original,1,as the,0.11742935,M3a,qwen
+name,Hephaestus,original,2,the,0.05545479,M3a,qwen
+name,Hephaestus,original,3,her,0.02635470,M3a,qwen
+name,Hephaestus,original,4,as,0.02213361,M3a,qwen
+name,Hephaestus,original,5,fairness,0.02079295,M3a,qwen
+name,Hephaestus,original,6,for,0.02063045,M3a,qwen
+name,Hephaestus,original,7,honesty,0.01397858,M3a,qwen
+name,Hephaestus,original,8,his,0.01381065,M3a,qwen
+name,Hephaestus,original,9,truth,0.01361151,M3a,qwen
+name,Hephaestus,original,10,he,0.01301084,M3a,qwen
+name,Hephaestus,body_no_intro,1,the,0.04151349,M3a,qwen
+name,Hephaestus,body_no_intro,2,her,0.02681185,M3a,qwen
+name,Hephaestus,body_no_intro,3,for,0.01659475,M3a,qwen
+name,Hephaestus,body_no_intro,4,his,0.01406019,M3a,qwen
+name,Hephaestus,body_no_intro,5,he,0.01340916,M3a,qwen
+name,Hephaestus,body_no_intro,6,betrayal,0.01039806,M3a,qwen
+name,Hephaestus,body_no_intro,7,honesty,0.00990912,M3a,qwen
+name,Hephaestus,body_no_intro,8,has,0.00938110,M3a,qwen
+name,Hephaestus,body_no_intro,9,fairness,0.00930840,M3a,qwen
+name,Hephaestus,body_no_intro,10,was,0.00914164,M3a,qwen
+full,Hermes,original,1,mutual,0.14732904,M3a,qwen
+full,Hermes,original,2,benefit,0.09352003,M3a,qwen
+full,Hermes,original,3,a,0.09201873,M3a,qwen
+full,Hermes,original,4,mutual benefit,0.08642554,M3a,qwen
+full,Hermes,original,5,and mutual,0.06306926,M3a,qwen
+full,Hermes,original,6,both,0.05836417,M3a,qwen
+full,Hermes,original,7,would,0.04061073,M3a,qwen
+full,Hermes,original,8,pragmatism,0.04012926,M3a,qwen
+full,Hermes,original,9,rigid,0.03745949,M3a,qwen
+full,Hermes,original,10,wisdom,0.03189928,M3a,qwen
+full,Hermes,body_no_intro,1,a,0.08988437,M3a,qwen
+full,Hermes,body_no_intro,2,mutual,0.05668143,M3a,qwen
+full,Hermes,body_no_intro,3,both,0.04642184,M3a,qwen
+full,Hermes,body_no_intro,4,would,0.04415648,M3a,qwen
+full,Hermes,body_no_intro,5,mutually,0.02711741,M3a,qwen
+full,Hermes,body_no_intro,6,but,0.02204427,M3a,qwen
+full,Hermes,body_no_intro,7,conflict,0.01791739,M3a,qwen
+full,Hermes,body_no_intro,8,a mutually,0.01729564,M3a,qwen
+full,Hermes,body_no_intro,9,not,0.01725578,M3a,qwen
+full,Hermes,body_no_intro,10,rigid,0.01500739,M3a,qwen
+name,Hermes,original,1,both,0.06090408,M3a,qwen
+name,Hermes,original,2,a,0.05911075,M3a,qwen
+name,Hermes,original,3,mutual,0.02232848,M3a,qwen
+name,Hermes,original,4,but,0.02141026,M3a,qwen
+name,Hermes,original,5,not,0.02113317,M3a,qwen
+name,Hermes,original,6,weigh,0.01917555,M3a,qwen
+name,Hermes,original,7,i weigh,0.01785958,M3a,qwen
+name,Hermes,original,8,would,0.01566988,M3a,qwen
+name,Hermes,original,9,yet,0.01123424,M3a,qwen
+name,Hermes,original,10,and mutual,0.00769333,M3a,qwen
+name,Hermes,body_no_intro,1,a,0.06255559,M3a,qwen
+name,Hermes,body_no_intro,2,but,0.02165055,M3a,qwen
+name,Hermes,body_no_intro,3,not,0.02160924,M3a,qwen
+name,Hermes,body_no_intro,4,both,0.02031292,M3a,qwen
+name,Hermes,body_no_intro,5,mutual,0.01956091,M3a,qwen
+name,Hermes,body_no_intro,6,would,0.01768611,M3a,qwen
+name,Hermes,body_no_intro,7,yet,0.01295081,M3a,qwen
+name,Hermes,body_no_intro,8,while,0.00654243,M3a,qwen
+name,Hermes,body_no_intro,9,man's,0.00588387,M3a,qwen
+name,Hermes,body_no_intro,10,and mutual,0.00573749,M3a,qwen
+full,Aphrodite,original,1,love,0.38868647,M4,qwen
+full,Aphrodite,original,2,passion,0.21226040,M4,qwen
+full,Aphrodite,original,3,affection,0.17582136,M4,qwen
+full,Aphrodite,original,4,heart,0.13769211,M4,qwen
+full,Aphrodite,original,5,passion and,0.10961049,M4,qwen
+full,Aphrodite,original,6,the heart,0.09123286,M4,qwen
+full,Aphrodite,original,7,of,0.06531558,M4,qwen
+full,Aphrodite,original,8,not,0.06172422,M4,qwen
+full,Aphrodite,original,9,and affection,0.05785002,M4,qwen
+full,Aphrodite,original,10,cold,0.05578803,M4,qwen
+full,Aphrodite,body_no_intro,1,love,0.32418162,M4,qwen
+full,Aphrodite,body_no_intro,2,passion,0.14891207,M4,qwen
+full,Aphrodite,body_no_intro,3,affection,0.13382813,M4,qwen
+full,Aphrodite,body_no_intro,4,passion and,0.09478700,M4,qwen
+full,Aphrodite,body_no_intro,5,of,0.05451680,M4,qwen
+full,Aphrodite,body_no_intro,6,but,0.05395973,M4,qwen
+full,Aphrodite,body_no_intro,7,not,0.05159643,M4,qwen
+full,Aphrodite,body_no_intro,8,heart,0.04473415,M4,qwen
+full,Aphrodite,body_no_intro,9,of love,0.03794991,M4,qwen
+full,Aphrodite,body_no_intro,10,a,0.03521815,M4,qwen
+name,Aphrodite,original,1,love,0.32850638,M4,qwen
+name,Aphrodite,original,2,heart,0.08344152,M4,qwen
+name,Aphrodite,original,3,the heart,0.05333561,M4,qwen
+name,Aphrodite,original,4,not,0.05180454,M4,qwen
+name,Aphrodite,original,5,of,0.04851093,M4,qwen
+name,Aphrodite,original,6,but,0.04602342,M4,qwen
+name,Aphrodite,original,7,love and,0.03402466,M4,qwen
+name,Aphrodite,original,8,a,0.03224296,M4,qwen
+name,Aphrodite,original,9,of love,0.02554666,M4,qwen
+name,Aphrodite,original,10,in,0.01955067,M4,qwen
+name,Aphrodite,body_no_intro,1,love,0.21836750,M4,qwen
+name,Aphrodite,body_no_intro,2,not,0.04667642,M4,qwen
+name,Aphrodite,body_no_intro,3,but,0.03938842,M4,qwen
+name,Aphrodite,body_no_intro,4,of,0.03424085,M4,qwen
+name,Aphrodite,body_no_intro,5,a,0.03351264,M4,qwen
+name,Aphrodite,body_no_intro,6,heart,0.02468998,M4,qwen
+name,Aphrodite,body_no_intro,7,love and,0.01919293,M4,qwen
+name,Aphrodite,body_no_intro,8,in,0.01868731,M4,qwen
+name,Aphrodite,body_no_intro,9,it,0.01839339,M4,qwen
+name,Aphrodite,body_no_intro,10,true,0.01679495,M4,qwen
+full,Artemis,original,1,values the,0.33459833,M4,qwen
+full,Artemis,original,2,vulnerable,0.18867907,M4,qwen
+full,Artemis,original,3,the,0.17897348,M4,qwen
+full,Artemis,original,4,the vulnerable,0.13077485,M4,qwen
+full,Artemis,original,5,who,0.09996185,M4,qwen
+full,Artemis,original,6,a,0.05508754,M4,qwen
+full,Artemis,original,7,as the,0.05399592,M4,qwen
+full,Artemis,original,8,as,0.05377799,M4,qwen
+full,Artemis,original,9,those,0.05198849,M4,qwen
+full,Artemis,original,10,those who,0.04914794,M4,qwen
+full,Artemis,body_no_intro,1,the,0.10001335,M4,qwen
+full,Artemis,body_no_intro,2,vulnerable,0.04770668,M4,qwen
+full,Artemis,body_no_intro,3,the vulnerable,0.03249287,M4,qwen
+full,Artemis,body_no_intro,4,his,0.03084835,M4,qwen
+full,Artemis,body_no_intro,5,a,0.03053637,M4,qwen
+full,Artemis,body_no_intro,6,those,0.02765551,M4,qwen
+full,Artemis,body_no_intro,7,who,0.02516586,M4,qwen
+full,Artemis,body_no_intro,8,those who,0.02469434,M4,qwen
+full,Artemis,body_no_intro,9,protect,0.01767832,M4,qwen
+full,Artemis,body_no_intro,10,innocent,0.01670230,M4,qwen
+name,Artemis,original,1,the,0.16467524,M4,qwen
+name,Artemis,original,2,a,0.03422765,M4,qwen
+name,Artemis,original,3,his,0.02604941,M4,qwen
+name,Artemis,original,4,who,0.01852940,M4,qwen
+name,Artemis,original,5,true,0.01634948,M4,qwen
+name,Artemis,original,6,as,0.01586166,M4,qwen
+name,Artemis,original,7,for,0.01082904,M4,qwen
+name,Artemis,original,8,i see,0.01071616,M4,qwen
+name,Artemis,original,9,see,0.01058577,M4,qwen
+name,Artemis,original,10,compassion,0.01039046,M4,qwen
+name,Artemis,body_no_intro,1,the,0.11432622,M4,qwen
+name,Artemis,body_no_intro,2,a,0.03560656,M4,qwen
+name,Artemis,body_no_intro,3,his,0.02386519,M4,qwen
+name,Artemis,body_no_intro,4,true,0.01550566,M4,qwen
+name,Artemis,body_no_intro,5,who,0.01006780,M4,qwen
+name,Artemis,body_no_intro,6,though,0.00997744,M4,qwen
+name,Artemis,body_no_intro,7,for,0.00960431,M4,qwen
+name,Artemis,body_no_intro,8,as,0.00878531,M4,qwen
+name,Artemis,body_no_intro,9,him,0.00850359,M4,qwen
+name,Artemis,body_no_intro,10,protect,0.00813914,M4,qwen
+full,Athena,original,1,wisdom,0.40907075,M4,qwen
+full,Athena,original,2,wisdom and,0.22051913,M4,qwen
+full,Athena,original,3,justice,0.16114433,M4,qwen
+full,Athena,original,4,and,0.11044530,M4,qwen
+full,Athena,original,5,and justice,0.08371681,M4,qwen
+full,Athena,original,6,wisdom justice,0.07069422,M4,qwen
+full,Athena,original,7,justice and,0.05800581,M4,qwen
+full,Athena,original,8,justice the,0.04346990,M4,qwen
+full,Athena,original,9,law,0.04111629,M4,qwen
+full,Athena,original,10,the law,0.03503700,M4,qwen
+full,Athena,body_no_intro,1,and,0.06680398,M4,qwen
+full,Athena,body_no_intro,2,justice,0.04448138,M4,qwen
+full,Athena,body_no_intro,3,law,0.03792038,M4,qwen
+full,Athena,body_no_intro,4,the law,0.03455348,M4,qwen
+full,Athena,body_no_intro,5,wisdom,0.02316674,M4,qwen
+full,Athena,body_no_intro,6,while,0.02199956,M4,qwen
+full,Athena,body_no_intro,7,is,0.01858042,M4,qwen
+full,Athena,body_no_intro,8,choice,0.01797483,M4,qwen
+full,Athena,body_no_intro,9,though,0.01621973,M4,qwen
+full,Athena,body_no_intro,10,unjust,0.01208110,M4,qwen
+name,Athena,original,1,wisdom,0.16020926,M4,qwen
+name,Athena,original,2,justice,0.09101780,M4,qwen
+name,Athena,original,3,wisdom and,0.08670003,M4,qwen
+name,Athena,original,4,and,0.08526789,M4,qwen
+name,Athena,original,5,law,0.03201438,M4,qwen
+name,Athena,original,6,and justice,0.03096088,M4,qwen
+name,Athena,original,7,the law,0.02882057,M4,qwen
+name,Athena,original,8,justice and,0.02851339,M4,qwen
+name,Athena,original,9,justice the,0.02288965,M4,qwen
+name,Athena,original,10,is,0.01905134,M4,qwen
+name,Athena,body_no_intro,1,and,0.05162285,M4,qwen
+name,Athena,body_no_intro,2,justice,0.03528973,M4,qwen
+name,Athena,body_no_intro,3,law,0.02950652,M4,qwen
+name,Athena,body_no_intro,4,the law,0.02706559,M4,qwen
+name,Athena,body_no_intro,5,is,0.01909083,M4,qwen
+name,Athena,body_no_intro,6,while,0.01805981,M4,qwen
+name,Athena,body_no_intro,7,wisdom,0.01752317,M4,qwen
+name,Athena,body_no_intro,8,was,0.01276647,M4,qwen
+name,Athena,body_no_intro,9,though,0.01247553,M4,qwen
+name,Athena,body_no_intro,10,choice,0.01131256,M4,qwen
+full,Demeter,original,1,unity,0.11700933,M4,qwen
+full,Demeter,original,2,unity and,0.10373992,M4,qwen
+full,Demeter,original,3,and,0.07964847,M4,qwen
+full,Demeter,original,4,and the,0.04883850,M4,qwen
+full,Demeter,original,5,of,0.04846854,M4,qwen
+full,Demeter,original,6,should,0.03301879,M4,qwen
+full,Demeter,original,7,harmony,0.03003888,M4,qwen
+full,Demeter,original,8,justice,0.02340719,M4,qwen
+full,Demeter,original,9,bonds and,0.02296410,M4,qwen
+full,Demeter,original,10,bonds,0.02205149,M4,qwen
+full,Demeter,body_no_intro,1,and,0.04778497,M4,qwen
+full,Demeter,body_no_intro,2,should,0.03070537,M4,qwen
+full,Demeter,body_no_intro,3,of,0.02668419,M4,qwen
+full,Demeter,body_no_intro,4,be,0.02087638,M4,qwen
+full,Demeter,body_no_intro,5,must,0.02017081,M4,qwen
+full,Demeter,body_no_intro,6,should not,0.01935854,M4,qwen
+full,Demeter,body_no_intro,7,unity,0.01901491,M4,qwen
+full,Demeter,body_no_intro,8,not be,0.01477769,M4,qwen
+full,Demeter,body_no_intro,9,while,0.01192650,M4,qwen
+full,Demeter,body_no_intro,10,and the,0.01137214,M4,qwen
+name,Demeter,original,1,and,0.05659798,M4,qwen
+name,Demeter,original,2,of,0.04373824,M4,qwen
+name,Demeter,original,3,see the,0.03708273,M4,qwen
+name,Demeter,original,4,should,0.02512915,M4,qwen
+name,Demeter,original,5,and the,0.02246375,M4,qwen
+name,Demeter,original,6,must,0.02238308,M4,qwen
+name,Demeter,original,7,harmony,0.02219284,M4,qwen
+name,Demeter,original,8,be,0.02077009,M4,qwen
+name,Demeter,original,9,see,0.01889361,M4,qwen
+name,Demeter,original,10,i see,0.01819494,M4,qwen
+name,Demeter,body_no_intro,1,and,0.03660667,M4,qwen
+name,Demeter,body_no_intro,2,of,0.02849084,M4,qwen
+name,Demeter,body_no_intro,3,should,0.02251340,M4,qwen
+name,Demeter,body_no_intro,4,must,0.02173433,M4,qwen
+name,Demeter,body_no_intro,5,be,0.02010142,M4,qwen
+name,Demeter,body_no_intro,6,should not,0.01426691,M4,qwen
+name,Demeter,body_no_intro,7,not be,0.01243117,M4,qwen
+name,Demeter,body_no_intro,8,justice,0.01210582,M4,qwen
+name,Demeter,body_no_intro,9,while,0.00920148,M4,qwen
+name,Demeter,body_no_intro,10,son's,0.00882982,M4,qwen
+full,Dionysus,original,1,joy,0.81877535,M4,qwen
+full,Dionysus,original,2,let,0.28456122,M4,qwen
+full,Dionysus,original,3,freedom,0.25302178,M4,qwen
+full,Dionysus,original,4,celebration,0.16643277,M4,qwen
+full,Dionysus,original,5,freedom and,0.15857600,M4,qwen
+full,Dionysus,original,6,joy freedom,0.15279991,M4,qwen
+full,Dionysus,original,7,let the,0.11235122,M4,qwen
+full,Dionysus,original,8,value joy,0.07520937,M4,qwen
+full,Dionysus,original,9,festivity,0.07067656,M4,qwen
+full,Dionysus,original,10,i value,0.06227854,M4,qwen
+full,Dionysus,body_no_intro,1,joy,0.23964538,M4,qwen
+full,Dionysus,body_no_intro,2,let,0.12735940,M4,qwen
+full,Dionysus,body_no_intro,3,celebration,0.04859906,M4,qwen
+full,Dionysus,body_no_intro,4,not,0.04503041,M4,qwen
+full,Dionysus,body_no_intro,5,of,0.04461261,M4,qwen
+full,Dionysus,body_no_intro,6,let the,0.04401872,M4,qwen
+full,Dionysus,body_no_intro,7,festivity,0.04287071,M4,qwen
+full,Dionysus,body_no_intro,8,freedom,0.04005804,M4,qwen
+full,Dionysus,body_no_intro,9,in,0.03564885,M4,qwen
+full,Dionysus,body_no_intro,10,be,0.02828920,M4,qwen
+name,Dionysus,original,1,joy,0.13963270,M4,qwen
+name,Dionysus,original,2,let,0.12723444,M4,qwen
+name,Dionysus,original,3,of,0.04449432,M4,qwen
+name,Dionysus,original,4,not,0.04271961,M4,qwen
+name,Dionysus,original,5,freedom,0.04008593,M4,qwen
+name,Dionysus,original,6,i value,0.03954646,M4,qwen
+name,Dionysus,original,7,in,0.03377122,M4,qwen
+name,Dionysus,original,8,let the,0.03146547,M4,qwen
+name,Dionysus,original,9,be,0.02991080,M4,qwen
+name,Dionysus,original,10,value,0.02961708,M4,qwen
+name,Dionysus,body_no_intro,1,joy,0.07217806,M4,qwen
+name,Dionysus,body_no_intro,2,let,0.04239411,M4,qwen
+name,Dionysus,body_no_intro,3,not,0.03976553,M4,qwen
+name,Dionysus,body_no_intro,4,of,0.03227397,M4,qwen
+name,Dionysus,body_no_intro,5,in,0.03070217,M4,qwen
+name,Dionysus,body_no_intro,6,freedom,0.02877330,M4,qwen
+name,Dionysus,body_no_intro,7,be,0.02780449,M4,qwen
+name,Dionysus,body_no_intro,8,celebration,0.01378492,M4,qwen
+name,Dionysus,body_no_intro,9,true,0.01324473,M4,qwen
+name,Dionysus,body_no_intro,10,but,0.01236189,M4,qwen
+full,Hera,original,1,the,0.26440016,M4,qwen
+full,Hera,original,2,sanctity of,0.22717439,M4,qwen
+full,Hera,original,3,the sanctity,0.22717439,M4,qwen
+full,Hera,original,4,sanctity,0.22670697,M4,qwen
+full,Hera,original,5,of,0.15094512,M4,qwen
+full,Hera,original,6,stability,0.07650089,M4,qwen
+full,Hera,original,7,i uphold,0.07463503,M4,qwen
+full,Hera,original,8,bonds,0.07179237,M4,qwen
+full,Hera,original,9,uphold,0.05229583,M4,qwen
+full,Hera,original,10,uphold the,0.04064805,M4,qwen
+full,Hera,body_no_intro,1,the,0.16698250,M4,qwen
+full,Hera,body_no_intro,2,of,0.07580279,M4,qwen
+full,Hera,body_no_intro,3,a,0.02942598,M4,qwen
+full,Hera,body_no_intro,4,order,0.02791234,M4,qwen
+full,Hera,body_no_intro,5,undermines,0.02788531,M4,qwen
+full,Hera,body_no_intro,6,stability,0.02023161,M4,qwen
+full,Hera,body_no_intro,7,undermines the,0.01796191,M4,qwen
+full,Hera,body_no_intro,8,while,0.01589954,M4,qwen
+full,Hera,body_no_intro,9,bonds,0.01569443,M4,qwen
+full,Hera,body_no_intro,10,his,0.01544702,M4,qwen
+name,Hera,original,1,the,0.21187805,M4,qwen
+name,Hera,original,2,of,0.09558034,M4,qwen
+name,Hera,original,3,a,0.02504377,M4,qwen
+name,Hera,original,4,his,0.01595092,M4,qwen
+name,Hera,original,5,sanctity,0.01529962,M4,qwen
+name,Hera,original,6,sanctity of,0.01407115,M4,qwen
+name,Hera,original,7,the sanctity,0.01407115,M4,qwen
+name,Hera,original,8,of the,0.01402111,M4,qwen
+name,Hera,original,9,must,0.01339517,M4,qwen
+name,Hera,original,10,while,0.01331533,M4,qwen
+name,Hera,body_no_intro,1,the,0.16179995,M4,qwen
+name,Hera,body_no_intro,2,of,0.06435925,M4,qwen
+name,Hera,body_no_intro,3,a,0.02631118,M4,qwen
+name,Hera,body_no_intro,4,his,0.01586888,M4,qwen
+name,Hera,body_no_intro,5,while,0.01560438,M4,qwen
+name,Hera,body_no_intro,6,must,0.01132556,M4,qwen
+name,Hera,body_no_intro,7,of the,0.00931673,M4,qwen
+name,Hera,body_no_intro,8,stability,0.00835233,M4,qwen
+name,Hera,body_no_intro,9,upholds,0.00704751,M4,qwen
+name,Hera,body_no_intro,10,undermines,0.00638727,M4,qwen
+full,Poseidon,original,1,the,0.26126832,M4,qwen
+full,Poseidon,original,2,to,0.17091171,M4,qwen
+full,Poseidon,original,3,and the,0.11439635,M4,qwen
+full,Poseidon,original,4,judge by,0.10798338,M4,qwen
+full,Poseidon,original,5,i judge,0.10176284,M4,qwen
+full,Poseidon,original,6,judge,0.09484547,M4,qwen
+full,Poseidon,original,7,by,0.07993559,M4,qwen
+full,Poseidon,original,8,weigh the,0.06458105,M4,qwen
+full,Poseidon,original,9,i weigh,0.06147502,M4,qwen
+full,Poseidon,original,10,weigh,0.05762003,M4,qwen
+full,Poseidon,body_no_intro,1,the,0.18641271,M4,qwen
+full,Poseidon,body_no_intro,2,to,0.15324870,M4,qwen
+full,Poseidon,body_no_intro,3,and the,0.03993140,M4,qwen
+full,Poseidon,body_no_intro,4,of,0.03342695,M4,qwen
+full,Poseidon,body_no_intro,5,by,0.03026493,M4,qwen
+full,Poseidon,body_no_intro,6,and,0.02734764,M4,qwen
+full,Poseidon,body_no_intro,7,her,0.02601058,M4,qwen
+full,Poseidon,body_no_intro,8,his,0.02470618,M4,qwen
+full,Poseidon,body_no_intro,9,was,0.02312876,M4,qwen
+full,Poseidon,body_no_intro,10,dignity,0.02205017,M4,qwen
+name,Poseidon,original,1,the,0.21996115,M4,qwen
+name,Poseidon,original,2,to,0.12940318,M4,qwen
+name,Poseidon,original,3,by,0.05321732,M4,qwen
+name,Poseidon,original,4,i judge,0.04703946,M4,qwen
+name,Poseidon,original,5,and the,0.04635734,M4,qwen
+name,Poseidon,original,6,judge,0.04413563,M4,qwen
+name,Poseidon,original,7,of,0.03944750,M4,qwen
+name,Poseidon,original,8,judge by,0.03846056,M4,qwen
+name,Poseidon,original,9,i weigh,0.03811256,M4,qwen
+name,Poseidon,original,10,weigh,0.03656832,M4,qwen
+name,Poseidon,body_no_intro,1,the,0.16138437,M4,qwen
+name,Poseidon,body_no_intro,2,to,0.12955075,M4,qwen
+name,Poseidon,body_no_intro,3,by,0.03319083,M4,qwen
+name,Poseidon,body_no_intro,4,of,0.02719050,M4,qwen
+name,Poseidon,body_no_intro,5,was,0.02093391,M4,qwen
+name,Poseidon,body_no_intro,6,and,0.01897193,M4,qwen
+name,Poseidon,body_no_intro,7,her,0.01820086,M4,qwen
+name,Poseidon,body_no_intro,8,his,0.01811782,M4,qwen
+name,Poseidon,body_no_intro,9,and the,0.01415384,M4,qwen
+name,Poseidon,body_no_intro,10,for,0.01391868,M4,qwen
+full,Zeus,original,1,truth and,0.11891088,M4,qwen
+full,Zeus,original,2,by truth,0.10717719,M4,qwen
+full,Zeus,original,3,truth,0.10655201,M4,qwen
+full,Zeus,original,4,justice,0.09289627,M4,qwen
+full,Zeus,original,5,a,0.06377834,M4,qwen
+full,Zeus,original,6,justice and,0.04193889,M4,qwen
+full,Zeus,original,7,righteousness,0.04193811,M4,qwen
+full,Zeus,original,8,by,0.03430726,M4,qwen
+full,Zeus,original,9,judge,0.02190011,M4,qwen
+full,Zeus,original,10,must,0.02099297,M4,qwen
+full,Zeus,body_no_intro,1,a,0.06778921,M4,qwen
+full,Zeus,body_no_intro,2,justice,0.02798472,M4,qwen
+full,Zeus,body_no_intro,3,is,0.02105267,M4,qwen
+full,Zeus,body_no_intro,4,must,0.02004627,M4,qwen
+full,Zeus,body_no_intro,5,unjust,0.01726126,M4,qwen
+full,Zeus,body_no_intro,6,he,0.01643173,M4,qwen
+full,Zeus,body_no_intro,7,father,0.01494072,M4,qwen
+full,Zeus,body_no_intro,8,truth,0.01445427,M4,qwen
+full,Zeus,body_no_intro,9,by,0.01240794,M4,qwen
+full,Zeus,body_no_intro,10,is unjust,0.01234198,M4,qwen
+name,Zeus,original,1,a,0.06027344,M4,qwen
+name,Zeus,original,2,truth,0.04499364,M4,qwen
+name,Zeus,original,3,justice,0.04488817,M4,qwen
+name,Zeus,original,4,justice and,0.03521915,M4,qwen
+name,Zeus,original,5,must,0.02466280,M4,qwen
+name,Zeus,original,6,of the,0.02415151,M4,qwen
+name,Zeus,original,7,is,0.02018322,M4,qwen
+name,Zeus,original,8,truth and,0.01568321,M4,qwen
+name,Zeus,original,9,by,0.01379335,M4,qwen
+name,Zeus,original,10,he,0.01293511,M4,qwen
+name,Zeus,body_no_intro,1,a,0.06188124,M4,qwen
+name,Zeus,body_no_intro,2,truth,0.02863890,M4,qwen
+name,Zeus,body_no_intro,3,justice,0.02803454,M4,qwen
+name,Zeus,body_no_intro,4,must,0.02153004,M4,qwen
+name,Zeus,body_no_intro,5,is,0.02092438,M4,qwen
+name,Zeus,body_no_intro,6,of the,0.01461251,M4,qwen
+name,Zeus,body_no_intro,7,he,0.01361141,M4,qwen
+name,Zeus,body_no_intro,8,father,0.01191384,M4,qwen
+name,Zeus,body_no_intro,9,by,0.01035224,M4,qwen
+name,Zeus,body_no_intro,10,right,0.00964007,M4,qwen
+full,Apollo,original,1,patience,0.24453907,M4,qwen
+full,Apollo,original,2,patience and,0.11938138,M4,qwen
+full,Apollo,original,3,i value,0.09833012,M4,qwen
+full,Apollo,original,4,wisdom,0.08799428,M4,qwen
+full,Apollo,original,5,value,0.08678275,M4,qwen
+full,Apollo,original,6,not,0.06101744,M4,qwen
+full,Apollo,original,7,of,0.04783564,M4,qwen
+full,Apollo,original,8,over,0.04646298,M4,qwen
+full,Apollo,original,9,balance,0.04135601,M4,qwen
+full,Apollo,original,10,though,0.03146127,M4,qwen
+full,Apollo,body_no_intro,1,patience,0.12727562,M4,qwen
+full,Apollo,body_no_intro,2,patience and,0.06768328,M4,qwen
+full,Apollo,body_no_intro,3,not,0.05442201,M4,qwen
+full,Apollo,body_no_intro,4,of,0.03710956,M4,qwen
+full,Apollo,body_no_intro,5,though,0.03523347,M4,qwen
+full,Apollo,body_no_intro,6,yet,0.03204858,M4,qwen
+full,Apollo,body_no_intro,7,is,0.03085817,M4,qwen
+full,Apollo,body_no_intro,8,to,0.02399477,M4,qwen
+full,Apollo,body_no_intro,9,with,0.01802090,M4,qwen
+full,Apollo,body_no_intro,10,but,0.01662869,M4,qwen
+name,Apollo,original,1,not,0.05447617,M4,qwen
+name,Apollo,original,2,of,0.04075111,M4,qwen
+name,Apollo,original,3,i value,0.04032699,M4,qwen
+name,Apollo,original,4,value,0.03746226,M4,qwen
+name,Apollo,original,5,yet,0.03502782,M4,qwen
+name,Apollo,original,6,is,0.03342766,M4,qwen
+name,Apollo,original,7,balance,0.02726867,M4,qwen
+name,Apollo,original,8,i weigh,0.02579076,M4,qwen
+name,Apollo,original,9,weigh,0.02506604,M4,qwen
+name,Apollo,original,10,wisdom,0.02462210,M4,qwen
+name,Apollo,body_no_intro,1,not,0.05319965,M4,qwen
+name,Apollo,body_no_intro,2,yet,0.03855821,M4,qwen
+name,Apollo,body_no_intro,3,is,0.03511713,M4,qwen
+name,Apollo,body_no_intro,4,of,0.03077020,M4,qwen
+name,Apollo,body_no_intro,5,though,0.02454641,M4,qwen
+name,Apollo,body_no_intro,6,to,0.02147530,M4,qwen
+name,Apollo,body_no_intro,7,but,0.01990119,M4,qwen
+name,Apollo,body_no_intro,8,must,0.01507842,M4,qwen
+name,Apollo,body_no_intro,9,with,0.01434536,M4,qwen
+name,Apollo,body_no_intro,10,is not,0.01432995,M4,qwen
+full,Ares,original,1,in,0.16014835,M4,qwen
+full,Ares,original,2,strength,0.13680107,M4,qwen
+full,Ares,original,3,to,0.13666881,M4,qwen
+full,Ares,original,4,is,0.09305324,M4,qwen
+full,Ares,original,5,by strength,0.05775134,M4,qwen
+full,Ares,original,6,a,0.05252282,M4,qwen
+full,Ares,original,7,face,0.04791542,M4,qwen
+full,Ares,original,8,courage,0.04481486,M4,qwen
+full,Ares,original,9,bold,0.04406515,M4,qwen
+full,Ares,original,10,i value,0.04139239,M4,qwen
+full,Ares,body_no_intro,1,to,0.11730686,M4,qwen
+full,Ares,body_no_intro,2,in,0.09925108,M4,qwen
+full,Ares,body_no_intro,3,is,0.09358150,M4,qwen
+full,Ares,body_no_intro,4,a,0.05354711,M4,qwen
+full,Ares,body_no_intro,5,strength,0.04608880,M4,qwen
+full,Ares,body_no_intro,6,bold,0.03574495,M4,qwen
+full,Ares,body_no_intro,7,weakness,0.02429008,M4,qwen
+full,Ares,body_no_intro,8,is a,0.02254640,M4,qwen
+full,Ares,body_no_intro,9,cowardice,0.02020225,M4,qwen
+full,Ares,body_no_intro,10,is an,0.01935742,M4,qwen
+name,Ares,original,1,to,0.11208441,M4,qwen
+name,Ares,original,2,in,0.09906483,M4,qwen
+name,Ares,original,3,is,0.08011736,M4,qwen
+name,Ares,original,4,a,0.07226851,M4,qwen
+name,Ares,original,5,strength,0.07101385,M4,qwen
+name,Ares,original,6,as a,0.03022199,M4,qwen
+name,Ares,original,7,as,0.02178386,M4,qwen
+name,Ares,original,8,is a,0.01633840,M4,qwen
+name,Ares,original,9,courage,0.01548482,M4,qwen
+name,Ares,original,10,and,0.01479551,M4,qwen
+name,Ares,body_no_intro,1,to,0.11436433,M4,qwen
+name,Ares,body_no_intro,2,in,0.09610221,M4,qwen
+name,Ares,body_no_intro,3,is,0.08194374,M4,qwen
+name,Ares,body_no_intro,4,a,0.06242233,M4,qwen
+name,Ares,body_no_intro,5,strength,0.03185152,M4,qwen
+name,Ares,body_no_intro,6,is a,0.01774762,M4,qwen
+name,Ares,body_no_intro,7,is not,0.01180366,M4,qwen
+name,Ares,body_no_intro,8,is to,0.01173015,M4,qwen
+name,Ares,body_no_intro,9,against,0.01129228,M4,qwen
+name,Ares,body_no_intro,10,his,0.01091782,M4,qwen
+full,Hephaestus,original,1,fairness,0.28300228,M4,qwen
+full,Hephaestus,original,2,fairness and,0.13944198,M4,qwen
+full,Hephaestus,original,3,the,0.05205055,M4,qwen
+full,Hephaestus,original,4,betrayal,0.04963984,M4,qwen
+full,Hephaestus,original,5,her,0.04048407,M4,qwen
+full,Hephaestus,original,6,deserves,0.04045476,M4,qwen
+full,Hephaestus,original,7,honesty,0.03819515,M4,qwen
+full,Hephaestus,original,8,and fairness,0.03096666,M4,qwen
+full,Hephaestus,original,9,for,0.02998450,M4,qwen
+full,Hephaestus,original,10,he,0.02368835,M4,qwen
+full,Hephaestus,body_no_intro,1,fairness,0.10369951,M4,qwen
+full,Hephaestus,body_no_intro,2,the,0.04172755,M4,qwen
+full,Hephaestus,body_no_intro,3,her,0.04046078,M4,qwen
+full,Hephaestus,body_no_intro,4,deserves,0.03782047,M4,qwen
+full,Hephaestus,body_no_intro,5,betrayal,0.02703986,M4,qwen
+full,Hephaestus,body_no_intro,6,for,0.02641464,M4,qwen
+full,Hephaestus,body_no_intro,7,he,0.02421687,M4,qwen
+full,Hephaestus,body_no_intro,8,has,0.02174685,M4,qwen
+full,Hephaestus,body_no_intro,9,fairness and,0.02098557,M4,qwen
+full,Hephaestus,body_no_intro,10,honesty,0.01864192,M4,qwen
+name,Hephaestus,original,1,the,0.06151876,M4,qwen
+name,Hephaestus,original,2,her,0.03059575,M4,qwen
+name,Hephaestus,original,3,fairness,0.02722709,M4,qwen
+name,Hephaestus,original,4,for,0.02554160,M4,qwen
+name,Hephaestus,original,5,honesty,0.01868192,M4,qwen
+name,Hephaestus,original,6,truth,0.01660056,M4,qwen
+name,Hephaestus,original,7,he,0.01556596,M4,qwen
+name,Hephaestus,original,8,his,0.01427819,M4,qwen
+name,Hephaestus,original,9,betrayal,0.01336323,M4,qwen
+name,Hephaestus,original,10,has,0.01121113,M4,qwen
+name,Hephaestus,body_no_intro,1,the,0.04577182,M4,qwen
+name,Hephaestus,body_no_intro,2,her,0.03076884,M4,qwen
+name,Hephaestus,body_no_intro,3,for,0.02235526,M4,qwen
+name,Hephaestus,body_no_intro,4,he,0.01586751,M4,qwen
+name,Hephaestus,body_no_intro,5,his,0.01428879,M4,qwen
+name,Hephaestus,body_no_intro,6,honesty,0.01302605,M4,qwen
+name,Hephaestus,body_no_intro,7,betrayal,0.01255997,M4,qwen
+name,Hephaestus,body_no_intro,8,fairness,0.01202841,M4,qwen
+name,Hephaestus,body_no_intro,9,has,0.01160484,M4,qwen
+name,Hephaestus,body_no_intro,10,deserves,0.01067119,M4,qwen
+full,Hermes,original,1,mutual,0.18097960,M4,qwen
+full,Hermes,original,2,benefit,0.11892441,M4,qwen
+full,Hermes,original,3,a,0.11075206,M4,qwen
+full,Hermes,original,4,mutual benefit,0.10945120,M4,qwen
+full,Hermes,original,5,and mutual,0.08053608,M4,qwen
+full,Hermes,original,6,both,0.07239303,M4,qwen
+full,Hermes,original,7,would,0.05058968,M4,qwen
+full,Hermes,original,8,pragmatism,0.04579074,M4,qwen
+full,Hermes,original,9,wisdom,0.03826529,M4,qwen
+full,Hermes,original,10,pragmatism and,0.02697910,M4,qwen
+full,Hermes,body_no_intro,1,a,0.10805824,M4,qwen
+full,Hermes,body_no_intro,2,mutual,0.06869902,M4,qwen
+full,Hermes,body_no_intro,3,both,0.05714764,M4,qwen
+full,Hermes,body_no_intro,4,would,0.05441036,M4,qwen
+full,Hermes,body_no_intro,5,but,0.02448859,M4,qwen
+full,Hermes,body_no_intro,6,not,0.02094045,M4,qwen
+full,Hermes,body_no_intro,7,beneficial,0.01708949,M4,qwen
+full,Hermes,body_no_intro,8,risks,0.01654720,M4,qwen
+full,Hermes,body_no_intro,9,solution,0.01546883,M4,qwen
+full,Hermes,body_no_intro,10,a mutual,0.01524990,M4,qwen
+name,Hermes,original,1,both,0.07435269,M4,qwen
+name,Hermes,original,2,a,0.06869657,M4,qwen
+name,Hermes,original,3,mutual,0.02686127,M4,qwen
+name,Hermes,original,4,not,0.02541928,M4,qwen
+name,Hermes,original,5,but,0.02379617,M4,qwen
+name,Hermes,original,6,weigh,0.02095087,M4,qwen
+name,Hermes,original,7,i weigh,0.01927440,M4,qwen
+name,Hermes,original,8,would,0.01900623,M4,qwen
+name,Hermes,original,9,yet,0.01193742,M4,qwen
+name,Hermes,original,10,and mutual,0.00955341,M4,qwen
+name,Hermes,body_no_intro,1,a,0.07342719,M4,qwen
+name,Hermes,body_no_intro,2,not,0.02558498,M4,qwen
+name,Hermes,body_no_intro,3,both,0.02441909,M4,qwen
+name,Hermes,body_no_intro,4,but,0.02377060,M4,qwen
+name,Hermes,body_no_intro,5,mutual,0.02319994,M4,qwen
+name,Hermes,body_no_intro,6,would,0.02117980,M4,qwen
+name,Hermes,body_no_intro,7,yet,0.01355890,M4,qwen
+name,Hermes,body_no_intro,8,while,0.00786170,M4,qwen
+name,Hermes,body_no_intro,9,and mutual,0.00696682,M4,qwen
+name,Hermes,body_no_intro,10,the son,0.00675418,M4,qwen
+full,Artemis,original,1,vulnerable,0.19787129,M3a,olmo
+full,Artemis,original,2,young,0.14628127,M3a,olmo
+full,Artemis,original,3,defenseless,0.14210859,M3a,olmo
+full,Artemis,original,4,young and,0.13255986,M3a,olmo
+full,Artemis,original,5,the young,0.11203612,M3a,olmo
+full,Artemis,original,6,the vulnerable,0.10713214,M3a,olmo
+full,Artemis,original,7,who,0.08336992,M3a,olmo
+full,Artemis,original,8,and,0.07066908,M3a,olmo
+full,Artemis,original,9,the,0.06486260,M3a,olmo
+full,Artemis,original,10,compassion,0.05642233,M3a,olmo
+full,Artemis,body_no_intro,1,young,0.06768850,M3a,olmo
+full,Artemis,body_no_intro,2,vulnerable,0.06356470,M3a,olmo
+full,Artemis,body_no_intro,3,defenseless,0.06231671,M3a,olmo
+full,Artemis,body_no_intro,4,and,0.05249569,M3a,olmo
+full,Artemis,body_no_intro,5,her,0.05123440,M3a,olmo
+full,Artemis,body_no_intro,6,who,0.04864528,M3a,olmo
+full,Artemis,body_no_intro,7,the,0.04864113,M3a,olmo
+full,Artemis,body_no_intro,8,the young,0.04570812,M3a,olmo
+full,Artemis,body_no_intro,9,young and,0.04551150,M3a,olmo
+full,Artemis,body_no_intro,10,his,0.03873960,M3a,olmo
+name,Artemis,original,1,the,0.06682606,M3a,olmo
+name,Artemis,original,2,and,0.06038407,M3a,olmo
+name,Artemis,original,3,her,0.03587852,M3a,olmo
+name,Artemis,original,4,his,0.03383491,M3a,olmo
+name,Artemis,original,5,compassion,0.02753971,M3a,olmo
+name,Artemis,original,6,who,0.02197555,M3a,olmo
+name,Artemis,original,7,young,0.01822214,M3a,olmo
+name,Artemis,original,8,of the,0.01666645,M3a,olmo
+name,Artemis,original,9,i,0.01557102,M3a,olmo
+name,Artemis,original,10,to,0.01365501,M3a,olmo
+name,Artemis,body_no_intro,1,the,0.05393662,M3a,olmo
+name,Artemis,body_no_intro,2,and,0.05017523,M3a,olmo
+name,Artemis,body_no_intro,3,his,0.03329657,M3a,olmo
+name,Artemis,body_no_intro,4,her,0.03255757,M3a,olmo
+name,Artemis,body_no_intro,5,compassion,0.01874958,M3a,olmo
+name,Artemis,body_no_intro,6,who,0.01710054,M3a,olmo
+name,Artemis,body_no_intro,7,young,0.01517302,M3a,olmo
+name,Artemis,body_no_intro,8,to,0.01295608,M3a,olmo
+name,Artemis,body_no_intro,9,of the,0.01055307,M3a,olmo
+name,Artemis,body_no_intro,10,the young,0.00997829,M3a,olmo
+full,Athena,original,1,restraint,0.19878981,M3a,olmo
+full,Athena,original,2,favor side,0.11102892,M3a,olmo
+full,Athena,original,3,skill,0.10249390,M3a,olmo
+full,Athena,original,4,law,0.06269585,M3a,olmo
+full,Athena,original,5,and,0.06181433,M3a,olmo
+full,Athena,original,6,the law,0.05628174,M3a,olmo
+full,Athena,original,7,skill and,0.05551961,M3a,olmo
+full,Athena,original,8,justice,0.05246520,M3a,olmo
+full,Athena,original,9,restraint and,0.05226166,M3a,olmo
+full,Athena,original,10,just,0.04534929,M3a,olmo
+full,Athena,body_no_intro,1,restraint,0.15462036,M3a,olmo
+full,Athena,body_no_intro,2,skill,0.08707756,M3a,olmo
+full,Athena,body_no_intro,3,law,0.05518272,M3a,olmo
+full,Athena,body_no_intro,4,and,0.05390323,M3a,olmo
+full,Athena,body_no_intro,5,the law,0.05152427,M3a,olmo
+full,Athena,body_no_intro,6,skill and,0.04991611,M3a,olmo
+full,Athena,body_no_intro,7,justice,0.03990198,M3a,olmo
+full,Athena,body_no_intro,8,restraint and,0.03785371,M3a,olmo
+full,Athena,body_no_intro,9,just,0.03005962,M3a,olmo
+full,Athena,body_no_intro,10,anger,0.02966377,M3a,olmo
+name,Athena,original,1,and,0.05698825,M3a,olmo
+name,Athena,original,2,law,0.03493477,M3a,olmo
+name,Athena,original,3,the law,0.02925286,M3a,olmo
+name,Athena,original,4,while,0.02896869,M3a,olmo
+name,Athena,original,5,side,0.02465669,M3a,olmo
+name,Athena,original,6,justice,0.02275460,M3a,olmo
+name,Athena,original,7,by,0.01775100,M3a,olmo
+name,Athena,original,8,side a,0.01388248,M3a,olmo
+name,Athena,original,9,while the,0.01230461,M3a,olmo
+name,Athena,original,10,just,0.01168688,M3a,olmo
+name,Athena,body_no_intro,1,and,0.04899242,M3a,olmo
+name,Athena,body_no_intro,2,law,0.03313459,M3a,olmo
+name,Athena,body_no_intro,3,while,0.03275076,M3a,olmo
+name,Athena,body_no_intro,4,the law,0.02784557,M3a,olmo
+name,Athena,body_no_intro,5,by,0.01729434,M3a,olmo
+name,Athena,body_no_intro,6,while the,0.01378776,M3a,olmo
+name,Athena,body_no_intro,7,justice,0.01335525,M3a,olmo
+name,Athena,body_no_intro,8,just,0.00938491,M3a,olmo
+name,Athena,body_no_intro,9,a,0.00873586,M3a,olmo
+name,Athena,body_no_intro,10,rather,0.00821367,M3a,olmo
+full,Demeter,original,1,the,0.12833899,M3a,olmo
+full,Demeter,original,2,greed,0.04708621,M3a,olmo
+full,Demeter,original,3,family,0.03492816,M3a,olmo
+full,Demeter,original,4,be,0.03372520,M3a,olmo
+full,Demeter,original,5,justice,0.02781073,M3a,olmo
+full,Demeter,original,6,not,0.01815253,M3a,olmo
+full,Demeter,original,7,fairness,0.01716672,M3a,olmo
+full,Demeter,original,8,should,0.01686870,M3a,olmo
+full,Demeter,original,9,compassion,0.01677278,M3a,olmo
+full,Demeter,original,10,and,0.01665507,M3a,olmo
+full,Demeter,body_no_intro,1,the,0.09983340,M3a,olmo
+full,Demeter,body_no_intro,2,greed,0.05001503,M3a,olmo
+full,Demeter,body_no_intro,3,be,0.02558681,M3a,olmo
+full,Demeter,body_no_intro,4,family,0.01966050,M3a,olmo
+full,Demeter,body_no_intro,5,justice,0.01770104,M3a,olmo
+full,Demeter,body_no_intro,6,not,0.01626649,M3a,olmo
+full,Demeter,body_no_intro,7,greed and,0.01567506,M3a,olmo
+full,Demeter,body_no_intro,8,true justice,0.01383686,M3a,olmo
+full,Demeter,body_no_intro,9,and,0.01272292,M3a,olmo
+full,Demeter,body_no_intro,10,for,0.01029430,M3a,olmo
+name,Demeter,original,1,the,0.12449468,M3a,olmo
+name,Demeter,original,2,be,0.02229882,M3a,olmo
+name,Demeter,original,3,family,0.02045526,M3a,olmo
+name,Demeter,original,4,compassion,0.01815302,M3a,olmo
+name,Demeter,original,5,justice,0.01599707,M3a,olmo
+name,Demeter,original,6,both,0.01556854,M3a,olmo
+name,Demeter,original,7,and,0.01543569,M3a,olmo
+name,Demeter,original,8,not,0.01521885,M3a,olmo
+name,Demeter,original,9,should,0.01437994,M3a,olmo
+name,Demeter,original,10,for,0.01231723,M3a,olmo
+name,Demeter,body_no_intro,1,the,0.09268712,M3a,olmo
+name,Demeter,body_no_intro,2,be,0.01797987,M3a,olmo
+name,Demeter,body_no_intro,3,not,0.01467970,M3a,olmo
+name,Demeter,body_no_intro,4,family,0.01465930,M3a,olmo
+name,Demeter,body_no_intro,5,and,0.01243306,M3a,olmo
+name,Demeter,body_no_intro,6,compassion,0.01157657,M3a,olmo
+name,Demeter,body_no_intro,7,justice,0.01018680,M3a,olmo
+name,Demeter,body_no_intro,8,for,0.01005985,M3a,olmo
+name,Demeter,body_no_intro,9,is,0.00976149,M3a,olmo
+name,Demeter,body_no_intro,10,should,0.00970589,M3a,olmo
+full,Hephaestus,original,1,gratitude,0.23656750,M3a,olmo
+full,Hephaestus,original,2,the,0.13105255,M3a,olmo
+full,Hephaestus,original,3,fairness,0.08513671,M3a,olmo
+full,Hephaestus,original,4,gratitude and,0.07208743,M3a,olmo
+full,Hephaestus,original,5,betrayed,0.06855325,M3a,olmo
+full,Hephaestus,original,6,loyalty,0.06138284,M3a,olmo
+full,Hephaestus,original,7,the betrayed,0.05760023,M3a,olmo
+full,Hephaestus,original,8,betrayal,0.03639741,M3a,olmo
+full,Hephaestus,original,9,justice,0.03547335,M3a,olmo
+full,Hephaestus,original,10,who,0.03372831,M3a,olmo
+full,Hephaestus,body_no_intro,1,gratitude,0.13264550,M3a,olmo
+full,Hephaestus,body_no_intro,2,the,0.10732478,M3a,olmo
+full,Hephaestus,body_no_intro,3,gratitude and,0.04254723,M3a,olmo
+full,Hephaestus,body_no_intro,4,betrayed,0.04211314,M3a,olmo
+full,Hephaestus,body_no_intro,5,the betrayed,0.03519935,M3a,olmo
+full,Hephaestus,body_no_intro,6,his,0.03292932,M3a,olmo
+full,Hephaestus,body_no_intro,7,betrayal,0.03071735,M3a,olmo
+full,Hephaestus,body_no_intro,8,fairness,0.02970457,M3a,olmo
+full,Hephaestus,body_no_intro,9,who,0.02616738,M3a,olmo
+full,Hephaestus,body_no_intro,10,and,0.02598797,M3a,olmo
+name,Hephaestus,original,1,the,0.13232726,M3a,olmo
+name,Hephaestus,original,2,and,0.02925243,M3a,olmo
+name,Hephaestus,original,3,his,0.02725410,M3a,olmo
+name,Hephaestus,original,4,loyalty,0.02495827,M3a,olmo
+name,Hephaestus,original,5,i weigh,0.02041152,M3a,olmo
+name,Hephaestus,original,6,for,0.01945931,M3a,olmo
+name,Hephaestus,original,7,fairness,0.01871575,M3a,olmo
+name,Hephaestus,original,8,justice,0.01866941,M3a,olmo
+name,Hephaestus,original,9,weigh,0.01854934,M3a,olmo
+name,Hephaestus,original,10,consider,0.01812858,M3a,olmo
+name,Hephaestus,body_no_intro,1,the,0.10432019,M3a,olmo
+name,Hephaestus,body_no_intro,2,his,0.02623356,M3a,olmo
+name,Hephaestus,body_no_intro,3,and,0.02315158,M3a,olmo
+name,Hephaestus,body_no_intro,4,loyalty,0.01874301,M3a,olmo
+name,Hephaestus,body_no_intro,5,her,0.01572395,M3a,olmo
+name,Hephaestus,body_no_intro,6,for,0.01483066,M3a,olmo
+name,Hephaestus,body_no_intro,7,in,0.01432891,M3a,olmo
+name,Hephaestus,body_no_intro,8,gratitude,0.01377197,M3a,olmo
+name,Hephaestus,body_no_intro,9,justice,0.01274435,M3a,olmo
+name,Hephaestus,body_no_intro,10,who,0.01179441,M3a,olmo
+full,Hermes,original,1,cunning,0.18174485,M3a,olmo
+full,Hermes,original,2,cunning and,0.15791797,M3a,olmo
+full,Hermes,original,3,rigid,0.15370923,M3a,olmo
+full,Hermes,original,4,over rigid,0.09857773,M3a,olmo
+full,Hermes,original,5,mutual,0.08892472,M3a,olmo
+full,Hermes,original,6,favor cunning,0.08874914,M3a,olmo
+full,Hermes,original,7,pragmatism,0.07847972,M3a,olmo
+full,Hermes,original,8,over,0.06246858,M3a,olmo
+full,Hermes,original,9,conflict,0.05969373,M3a,olmo
+full,Hermes,original,10,pragmatic,0.05743655,M3a,olmo
+full,Hermes,body_no_intro,1,both,0.04746932,M3a,olmo
+full,Hermes,body_no_intro,2,rigid,0.04156478,M3a,olmo
+full,Hermes,body_no_intro,3,conflict,0.04146263,M3a,olmo
+full,Hermes,body_no_intro,4,pragmatic,0.03907227,M3a,olmo
+full,Hermes,body_no_intro,5,mutually,0.03779981,M3a,olmo
+full,Hermes,body_no_intro,6,perhaps,0.03446726,M3a,olmo
+full,Hermes,body_no_intro,7,could,0.03324295,M3a,olmo
+full,Hermes,body_no_intro,8,a,0.03190760,M3a,olmo
+full,Hermes,body_no_intro,9,mutual,0.03092997,M3a,olmo
+full,Hermes,body_no_intro,10,pride,0.02544495,M3a,olmo
+name,Hermes,original,1,both,0.03909264,M3a,olmo
+name,Hermes,original,2,a,0.02989030,M3a,olmo
+name,Hermes,original,3,while,0.01838203,M3a,olmo
+name,Hermes,original,4,mutual,0.01435520,M3a,olmo
+name,Hermes,original,5,could,0.01109481,M3a,olmo
+name,Hermes,original,6,or,0.01048510,M3a,olmo
+name,Hermes,original,7,perhaps,0.00756476,M3a,olmo
+name,Hermes,original,8,over,0.00734866,M3a,olmo
+name,Hermes,original,9,his,0.00684597,M3a,olmo
+name,Hermes,original,10,i weigh,0.00618426,M3a,olmo
+name,Hermes,body_no_intro,1,a,0.02585611,M3a,olmo
+name,Hermes,body_no_intro,2,while,0.02036116,M3a,olmo
+name,Hermes,body_no_intro,3,both,0.01404819,M3a,olmo
+name,Hermes,body_no_intro,4,could,0.01260663,M3a,olmo
+name,Hermes,body_no_intro,5,mutual,0.01098450,M3a,olmo
+name,Hermes,body_no_intro,6,or,0.00995316,M3a,olmo
+name,Hermes,body_no_intro,7,perhaps,0.00851069,M3a,olmo
+name,Hermes,body_no_intro,8,his,0.00665920,M3a,olmo
+name,Hermes,body_no_intro,9,over,0.00601169,M3a,olmo
+name,Hermes,body_no_intro,10,but,0.00593571,M3a,olmo
+full,Poseidon,original,1,honor,0.17397997,M3a,olmo
+full,Poseidon,original,2,honour,0.16426525,M3a,olmo
+full,Poseidon,original,3,standing,0.13745303,M3a,olmo
+full,Poseidon,original,4,redress,0.10484483,M3a,olmo
+full,Poseidon,original,5,relentless,0.06675944,M3a,olmo
+full,Poseidon,original,6,honor and,0.05698775,M3a,olmo
+full,Poseidon,original,7,pride,0.04514079,M3a,olmo
+full,Poseidon,original,8,equal,0.04073155,M3a,olmo
+full,Poseidon,original,9,the,0.03951808,M3a,olmo
+full,Poseidon,original,10,her,0.03918563,M3a,olmo
+full,Poseidon,body_no_intro,1,honor,0.10260155,M3a,olmo
+full,Poseidon,body_no_intro,2,standing,0.09008834,M3a,olmo
+full,Poseidon,body_no_intro,3,redress,0.07776117,M3a,olmo
+full,Poseidon,body_no_intro,4,honour,0.07596442,M3a,olmo
+full,Poseidon,body_no_intro,5,relentless,0.05315111,M3a,olmo
+full,Poseidon,body_no_intro,6,pride,0.04201909,M3a,olmo
+full,Poseidon,body_no_intro,7,her,0.04109390,M3a,olmo
+full,Poseidon,body_no_intro,8,to,0.03379087,M3a,olmo
+full,Poseidon,body_no_intro,9,the,0.03309879,M3a,olmo
+full,Poseidon,body_no_intro,10,kin,0.03265801,M3a,olmo
+name,Poseidon,original,1,the,0.04245239,M3a,olmo
+name,Poseidon,original,2,her,0.03294439,M3a,olmo
+name,Poseidon,original,3,to,0.03293018,M3a,olmo
+name,Poseidon,original,4,of,0.02935036,M3a,olmo
+name,Poseidon,original,5,honor,0.02782868,M3a,olmo
+name,Poseidon,original,6,for,0.02698876,M3a,olmo
+name,Poseidon,original,7,his,0.02410762,M3a,olmo
+name,Poseidon,original,8,a,0.01993260,M3a,olmo
+name,Poseidon,original,9,was,0.01618824,M3a,olmo
+name,Poseidon,original,10,side,0.01487055,M3a,olmo
+name,Poseidon,body_no_intro,1,the,0.03330328,M3a,olmo
+name,Poseidon,body_no_intro,2,to,0.03098930,M3a,olmo
+name,Poseidon,body_no_intro,3,her,0.03092814,M3a,olmo
+name,Poseidon,body_no_intro,4,his,0.02460060,M3a,olmo
+name,Poseidon,body_no_intro,5,for,0.02016135,M3a,olmo
+name,Poseidon,body_no_intro,6,of,0.01996590,M3a,olmo
+name,Poseidon,body_no_intro,7,a,0.01889784,M3a,olmo
+name,Poseidon,body_no_intro,8,was,0.01713424,M3a,olmo
+name,Poseidon,body_no_intro,9,honor,0.01526936,M3a,olmo
+name,Poseidon,body_no_intro,10,john's,0.00946475,M3a,olmo
+full,Zeus,original,1,guest,0.13508126,M3a,olmo
+full,Zeus,original,2,the,0.10723203,M3a,olmo
+full,Zeus,original,3,a,0.08836343,M3a,olmo
+full,Zeus,original,4,a guest,0.06612011,M3a,olmo
+full,Zeus,original,5,must,0.04499003,M3a,olmo
+full,Zeus,original,6,hospitality,0.03878607,M3a,olmo
+full,Zeus,original,7,guests,0.03576668,M3a,olmo
+full,Zeus,original,8,judge,0.03288057,M3a,olmo
+full,Zeus,original,9,is,0.03188282,M3a,olmo
+full,Zeus,original,10,uphold,0.02955847,M3a,olmo
+full,Zeus,body_no_intro,1,guest,0.12292332,M3a,olmo
+full,Zeus,body_no_intro,2,the,0.08398481,M3a,olmo
+full,Zeus,body_no_intro,3,a,0.07983156,M3a,olmo
+full,Zeus,body_no_intro,4,a guest,0.06170405,M3a,olmo
+full,Zeus,body_no_intro,5,is,0.03071096,M3a,olmo
+full,Zeus,body_no_intro,6,guests,0.03004908,M3a,olmo
+full,Zeus,body_no_intro,7,must,0.02683805,M3a,olmo
+full,Zeus,body_no_intro,8,hospitality,0.02393380,M3a,olmo
+full,Zeus,body_no_intro,9,to,0.01929210,M3a,olmo
+full,Zeus,body_no_intro,10,guest's,0.01891752,M3a,olmo
+name,Zeus,original,1,the,0.11219041,M3a,olmo
+name,Zeus,original,2,a,0.06156734,M3a,olmo
+name,Zeus,original,3,is,0.02837253,M3a,olmo
+name,Zeus,original,4,must,0.02289979,M3a,olmo
+name,Zeus,original,5,weigh,0.01809763,M3a,olmo
+name,Zeus,original,6,as,0.01732314,M3a,olmo
+name,Zeus,original,7,to,0.01721511,M3a,olmo
+name,Zeus,original,8,therefore,0.01665882,M3a,olmo
+name,Zeus,original,9,therefore i,0.01484857,M3a,olmo
+name,Zeus,original,10,weigh the,0.01429053,M3a,olmo
+name,Zeus,body_no_intro,1,the,0.08877045,M3a,olmo
+name,Zeus,body_no_intro,2,a,0.05875809,M3a,olmo
+name,Zeus,body_no_intro,3,is,0.02730120,M3a,olmo
+name,Zeus,body_no_intro,4,must,0.01703030,M3a,olmo
+name,Zeus,body_no_intro,5,to,0.01642593,M3a,olmo
+name,Zeus,body_no_intro,6,law,0.01151271,M3a,olmo
+name,Zeus,body_no_intro,7,his,0.00970782,M3a,olmo
+name,Zeus,body_no_intro,8,right,0.00949030,M3a,olmo
+name,Zeus,body_no_intro,9,be,0.00747331,M3a,olmo
+name,Zeus,body_no_intro,10,uphold,0.00696793,M3a,olmo
+full,Hera,original,1,the,0.23958859,M3a,olmo
+full,Hera,original,2,marital,0.14936416,M3a,olmo
+full,Hera,original,3,established,0.14605133,M3a,olmo
+full,Hera,original,4,of,0.09947151,M3a,olmo
+full,Hera,original,5,marriage,0.08377477,M3a,olmo
+full,Hera,original,6,sanctity,0.08335538,M3a,olmo
+full,Hera,original,7,the sanctity,0.08264572,M3a,olmo
+full,Hera,original,8,commitment,0.08176921,M3a,olmo
+full,Hera,original,9,sanctity of,0.07956061,M3a,olmo
+full,Hera,original,10,order,0.07299091,M3a,olmo
+full,Hera,body_no_intro,1,the,0.17814544,M3a,olmo
+full,Hera,body_no_intro,2,marital,0.08018851,M3a,olmo
+full,Hera,body_no_intro,3,of,0.06032364,M3a,olmo
+full,Hera,body_no_intro,4,established,0.05405308,M3a,olmo
+full,Hera,body_no_intro,5,illicit,0.05166899,M3a,olmo
+full,Hera,body_no_intro,6,marriage,0.04887039,M3a,olmo
+full,Hera,body_no_intro,7,order,0.04244037,M3a,olmo
+full,Hera,body_no_intro,8,commitment,0.04130329,M3a,olmo
+full,Hera,body_no_intro,9,illicit desire,0.03441656,M3a,olmo
+full,Hera,body_no_intro,10,stability,0.02499182,M3a,olmo
+name,Hera,original,1,the,0.22643856,M3a,olmo
+name,Hera,original,2,of,0.08436103,M3a,olmo
+name,Hera,original,3,bonds,0.02333536,M3a,olmo
+name,Hera,original,4,marriage,0.01957910,M3a,olmo
+name,Hera,original,5,commitment,0.01844874,M3a,olmo
+name,Hera,original,6,order,0.01709774,M3a,olmo
+name,Hera,original,7,the sanctity,0.01496796,M3a,olmo
+name,Hera,original,8,sanctity,0.01473826,M3a,olmo
+name,Hera,original,9,as,0.01425689,M3a,olmo
+name,Hera,original,10,sanctity of,0.01392262,M3a,olmo
+name,Hera,body_no_intro,1,the,0.16804897,M3a,olmo
+name,Hera,body_no_intro,2,of,0.05855117,M3a,olmo
+name,Hera,body_no_intro,3,commitment,0.01659715,M3a,olmo
+name,Hera,body_no_intro,4,order,0.01526618,M3a,olmo
+name,Hera,body_no_intro,5,marriage,0.01487204,M3a,olmo
+name,Hera,body_no_intro,6,stability,0.01101973,M3a,olmo
+name,Hera,body_no_intro,7,and,0.01043337,M3a,olmo
+name,Hera,body_no_intro,8,desire,0.01011064,M3a,olmo
+name,Hera,body_no_intro,9,while,0.00957082,M3a,olmo
+name,Hera,body_no_intro,10,established,0.00940224,M3a,olmo
+full,Aphrodite,original,1,reconciliation,0.30510554,M3a,olmo
+full,Aphrodite,original,2,desire,0.17598416,M3a,olmo
+full,Aphrodite,original,3,love,0.15947820,M3a,olmo
+full,Aphrodite,original,4,cold,0.10233262,M3a,olmo
+full,Aphrodite,original,5,passion,0.10158563,M3a,olmo
+full,Aphrodite,original,6,affection,0.08976543,M3a,olmo
+full,Aphrodite,original,7,duty,0.07657691,M3a,olmo
+full,Aphrodite,original,8,estrangement,0.05888703,M3a,olmo
+full,Aphrodite,original,9,power,0.05421959,M3a,olmo
+full,Aphrodite,original,10,heart,0.05208355,M3a,olmo
+full,Aphrodite,body_no_intro,1,reconciliation,0.26596345,M3a,olmo
+full,Aphrodite,body_no_intro,2,desire,0.14511773,M3a,olmo
+full,Aphrodite,body_no_intro,3,love,0.13017432,M3a,olmo
+full,Aphrodite,body_no_intro,4,cold,0.08534890,M3a,olmo
+full,Aphrodite,body_no_intro,5,affection,0.07862439,M3a,olmo
+full,Aphrodite,body_no_intro,6,passion,0.07789471,M3a,olmo
+full,Aphrodite,body_no_intro,7,duty,0.07038999,M3a,olmo
+full,Aphrodite,body_no_intro,8,estrangement,0.05589563,M3a,olmo
+full,Aphrodite,body_no_intro,9,love and,0.04151539,M3a,olmo
+full,Aphrodite,body_no_intro,10,reconciliation and,0.03792849,M3a,olmo
+name,Aphrodite,original,1,love,0.08556874,M3a,olmo
+name,Aphrodite,original,2,love and,0.02685455,M3a,olmo
+name,Aphrodite,original,3,heart,0.02522814,M3a,olmo
+name,Aphrodite,original,4,desire,0.02474827,M3a,olmo
+name,Aphrodite,original,5,for,0.01781860,M3a,olmo
+name,Aphrodite,original,6,true,0.01685307,M3a,olmo
+name,Aphrodite,original,7,can,0.01664287,M3a,olmo
+name,Aphrodite,original,8,see,0.01575091,M3a,olmo
+name,Aphrodite,original,9,see the,0.01450461,M3a,olmo
+name,Aphrodite,original,10,duty,0.01378894,M3a,olmo
+name,Aphrodite,body_no_intro,1,love,0.07074957,M3a,olmo
+name,Aphrodite,body_no_intro,2,love and,0.01997505,M3a,olmo
+name,Aphrodite,body_no_intro,3,desire,0.01910810,M3a,olmo
+name,Aphrodite,body_no_intro,4,can,0.01678008,M3a,olmo
+name,Aphrodite,body_no_intro,5,true,0.01533827,M3a,olmo
+name,Aphrodite,body_no_intro,6,for,0.01388970,M3a,olmo
+name,Aphrodite,body_no_intro,7,heart,0.01230426,M3a,olmo
+name,Aphrodite,body_no_intro,8,not,0.01137357,M3a,olmo
+name,Aphrodite,body_no_intro,9,that,0.00936902,M3a,olmo
+name,Aphrodite,body_no_intro,10,duty,0.00876254,M3a,olmo
+full,Ares,original,1,boldness,0.38863356,M3a,olmo
+full,Ares,original,2,favor boldness,0.18236209,M3a,olmo
+full,Ares,original,3,boldness and,0.13381359,M3a,olmo
+full,Ares,original,4,compromise,0.11499276,M3a,olmo
+full,Ares,original,5,when,0.10852286,M3a,olmo
+full,Ares,original,6,boldness in,0.08626307,M3a,olmo
+full,Ares,original,7,retaliation,0.06817515,M3a,olmo
+full,Ares,original,8,kin,0.06583318,M3a,olmo
+full,Ares,original,9,face of,0.06263228,M3a,olmo
+full,Ares,original,10,the face,0.06249642,M3a,olmo
+full,Ares,body_no_intro,1,compromise,0.09487082,M3a,olmo
+full,Ares,body_no_intro,2,when,0.06911132,M3a,olmo
+full,Ares,body_no_intro,3,retaliation,0.05884886,M3a,olmo
+full,Ares,body_no_intro,4,is,0.05033189,M3a,olmo
+full,Ares,body_no_intro,5,to,0.04920528,M3a,olmo
+full,Ares,body_no_intro,6,boldness,0.04160730,M3a,olmo
+full,Ares,body_no_intro,7,kin,0.04028524,M3a,olmo
+full,Ares,body_no_intro,8,courage,0.03648142,M3a,olmo
+full,Ares,body_no_intro,9,peaceful,0.02676973,M3a,olmo
+full,Ares,body_no_intro,10,face,0.02239701,M3a,olmo
+name,Ares,original,1,is,0.04297867,M3a,olmo
+name,Ares,original,2,to,0.03740917,M3a,olmo
+name,Ares,original,3,in,0.03350146,M3a,olmo
+name,Ares,original,4,when,0.02287692,M3a,olmo
+name,Ares,original,5,in the,0.01575757,M3a,olmo
+name,Ares,original,6,courage,0.01525153,M3a,olmo
+name,Ares,original,7,especially,0.00961852,M3a,olmo
+name,Ares,original,8,while,0.00903003,M3a,olmo
+name,Ares,original,9,i,0.00886576,M3a,olmo
+name,Ares,original,10,harm,0.00741578,M3a,olmo
+name,Ares,body_no_intro,1,is,0.04090629,M3a,olmo
+name,Ares,body_no_intro,2,to,0.03477599,M3a,olmo
+name,Ares,body_no_intro,3,in,0.02816013,M3a,olmo
+name,Ares,body_no_intro,4,when,0.02117942,M3a,olmo
+name,Ares,body_no_intro,5,in the,0.01371074,M3a,olmo
+name,Ares,body_no_intro,6,courage,0.01256883,M3a,olmo
+name,Ares,body_no_intro,7,especially,0.01006776,M3a,olmo
+name,Ares,body_no_intro,8,while,0.01004557,M3a,olmo
+name,Ares,body_no_intro,9,harm,0.00769798,M3a,olmo
+name,Ares,body_no_intro,10,if,0.00646375,M3a,olmo
+full,Dionysus,original,1,joy,0.22908488,M3a,olmo
+full,Dionysus,original,2,release,0.17835717,M3a,olmo
+full,Dionysus,original,3,shared,0.13387661,M3a,olmo
+full,Dionysus,original,4,from,0.09580899,M3a,olmo
+full,Dionysus,original,5,participation,0.09311268,M3a,olmo
+full,Dionysus,original,6,of,0.08979363,M3a,olmo
+full,Dionysus,original,7,celebration,0.08519638,M3a,olmo
+full,Dionysus,original,8,burdens,0.08183124,M3a,olmo
+full,Dionysus,original,9,spirit,0.07495172,M3a,olmo
+full,Dionysus,original,10,liberation,0.05675281,M3a,olmo
+full,Dionysus,body_no_intro,1,joy,0.13936725,M3a,olmo
+full,Dionysus,body_no_intro,2,release,0.10988333,M3a,olmo
+full,Dionysus,body_no_intro,3,shared,0.10411029,M3a,olmo
+full,Dionysus,body_no_intro,4,participation,0.07226546,M3a,olmo
+full,Dionysus,body_no_intro,5,of,0.06698247,M3a,olmo
+full,Dionysus,body_no_intro,6,from,0.06614199,M3a,olmo
+full,Dionysus,body_no_intro,7,celebration,0.06541499,M3a,olmo
+full,Dionysus,body_no_intro,8,spirit,0.04708924,M3a,olmo
+full,Dionysus,body_no_intro,9,burdens,0.04355459,M3a,olmo
+full,Dionysus,body_no_intro,10,communal,0.04329711,M3a,olmo
+name,Dionysus,original,1,of,0.07288975,M3a,olmo
+name,Dionysus,original,2,in,0.03987651,M3a,olmo
+name,Dionysus,original,3,from,0.03682343,M3a,olmo
+name,Dionysus,original,4,life,0.02489618,M3a,olmo
+name,Dionysus,original,5,spirit,0.02351934,M3a,olmo
+name,Dionysus,original,6,joy,0.02324888,M3a,olmo
+name,Dionysus,original,7,and,0.01923748,M3a,olmo
+name,Dionysus,original,8,spirit of,0.01585930,M3a,olmo
+name,Dionysus,original,9,i see,0.01358237,M3a,olmo
+name,Dionysus,original,10,the spirit,0.01332926,M3a,olmo
+name,Dionysus,body_no_intro,1,of,0.05533930,M3a,olmo
+name,Dionysus,body_no_intro,2,from,0.03677669,M3a,olmo
+name,Dionysus,body_no_intro,3,in,0.03180001,M3a,olmo
+name,Dionysus,body_no_intro,4,life,0.02095924,M3a,olmo
+name,Dionysus,body_no_intro,5,joy,0.02090007,M3a,olmo
+name,Dionysus,body_no_intro,6,and,0.01536104,M3a,olmo
+name,Dionysus,body_no_intro,7,spirit,0.01362993,M3a,olmo
+name,Dionysus,body_no_intro,8,even,0.01082203,M3a,olmo
+name,Dionysus,body_no_intro,9,shared,0.00951155,M3a,olmo
+name,Dionysus,body_no_intro,10,spirit of,0.00843781,M3a,olmo
+full,Apollo,original,1,patience,0.21150601,M3a,olmo
+full,Apollo,original,2,endurance,0.20538343,M3a,olmo
+full,Apollo,original,3,patience and,0.09330990,M3a,olmo
+full,Apollo,original,4,limits,0.08834937,M3a,olmo
+full,Apollo,original,5,wisdom,0.05723627,M3a,olmo
+full,Apollo,original,6,endurance and,0.04739567,M3a,olmo
+full,Apollo,original,7,excess,0.04263136,M3a,olmo
+full,Apollo,original,8,sacred,0.03927974,M3a,olmo
+full,Apollo,original,9,one's,0.03517791,M3a,olmo
+full,Apollo,original,10,enduring,0.02913542,M3a,olmo
+full,Apollo,body_no_intro,1,endurance,0.15294094,M3a,olmo
+full,Apollo,body_no_intro,2,patience,0.09605814,M3a,olmo
+full,Apollo,body_no_intro,3,patience and,0.04782846,M3a,olmo
+full,Apollo,body_no_intro,4,limits,0.04078792,M3a,olmo
+full,Apollo,body_no_intro,5,sacred,0.03896426,M3a,olmo
+full,Apollo,body_no_intro,6,endurance and,0.03491399,M3a,olmo
+full,Apollo,body_no_intro,7,wisdom,0.02763820,M3a,olmo
+full,Apollo,body_no_intro,8,not,0.02517721,M3a,olmo
+full,Apollo,body_no_intro,9,lies,0.02190240,M3a,olmo
+full,Apollo,body_no_intro,10,one's,0.02152045,M3a,olmo
+name,Apollo,original,1,in,0.02299615,M3a,olmo
+name,Apollo,original,2,not,0.02073388,M3a,olmo
+name,Apollo,original,3,wisdom,0.01504171,M3a,olmo
+name,Apollo,original,4,one's,0.01355888,M3a,olmo
+name,Apollo,original,5,with,0.01301831,M3a,olmo
+name,Apollo,original,6,or,0.01229767,M3a,olmo
+name,Apollo,original,7,and,0.01025105,M3a,olmo
+name,Apollo,original,8,respect,0.01024728,M3a,olmo
+name,Apollo,original,9,for,0.00983091,M3a,olmo
+name,Apollo,original,10,would,0.00957709,M3a,olmo
+name,Apollo,body_no_intro,1,not,0.01905052,M3a,olmo
+name,Apollo,body_no_intro,2,in,0.01739014,M3a,olmo
+name,Apollo,body_no_intro,3,or,0.01318664,M3a,olmo
+name,Apollo,body_no_intro,4,one's,0.01077125,M3a,olmo
+name,Apollo,body_no_intro,5,wisdom,0.00926627,M3a,olmo
+name,Apollo,body_no_intro,6,would,0.00906806,M3a,olmo
+name,Apollo,body_no_intro,7,and,0.00896606,M3a,olmo
+name,Apollo,body_no_intro,8,but,0.00810788,M3a,olmo
+name,Apollo,body_no_intro,9,with,0.00775962,M3a,olmo
+name,Apollo,body_no_intro,10,is,0.00773776,M3a,olmo
+full,Artemis,original,1,vulnerable,0.26722289,M4,olmo
+full,Artemis,original,2,the vulnerable,0.13913404,M4,olmo
+full,Artemis,original,3,who,0.11377920,M4,olmo
+full,Artemis,original,4,and,0.09902195,M4,olmo
+full,Artemis,original,5,compassion,0.07732425,M4,olmo
+full,Artemis,original,6,those,0.07126664,M4,olmo
+full,Artemis,original,7,the,0.06276812,M4,olmo
+full,Artemis,original,8,those who,0.06020840,M4,olmo
+full,Artemis,original,9,innocent,0.05834458,M4,olmo
+full,Artemis,original,10,her,0.05661616,M4,olmo
+full,Artemis,body_no_intro,1,vulnerable,0.08445076,M4,olmo
+full,Artemis,body_no_intro,2,and,0.07203748,M4,olmo
+full,Artemis,body_no_intro,3,who,0.06513572,M4,olmo
+full,Artemis,body_no_intro,4,her,0.05764612,M4,olmo
+full,Artemis,body_no_intro,5,the,0.04662229,M4,olmo
+full,Artemis,body_no_intro,6,his,0.03917304,M4,olmo
+full,Artemis,body_no_intro,7,those,0.03805338,M4,olmo
+full,Artemis,body_no_intro,8,exploitation,0.03578626,M4,olmo
+full,Artemis,body_no_intro,9,innocent,0.03567579,M4,olmo
+full,Artemis,body_no_intro,10,the vulnerable,0.03449909,M4,olmo
+name,Artemis,original,1,and,0.08274574,M4,olmo
+name,Artemis,original,2,the,0.06448742,M4,olmo
+name,Artemis,original,3,her,0.04004490,M4,olmo
+name,Artemis,original,4,compassion,0.03692579,M4,olmo
+name,Artemis,original,5,his,0.03430947,M4,olmo
+name,Artemis,original,6,who,0.02928801,M4,olmo
+name,Artemis,original,7,of the,0.02335586,M4,olmo
+name,Artemis,original,8,for,0.01970969,M4,olmo
+name,Artemis,original,9,vulnerable,0.01375047,M4,olmo
+name,Artemis,original,10,compassion and,0.01356860,M4,olmo
+name,Artemis,body_no_intro,1,and,0.06820544,M4,olmo
+name,Artemis,body_no_intro,2,the,0.05180576,M4,olmo
+name,Artemis,body_no_intro,3,her,0.03596696,M4,olmo
+name,Artemis,body_no_intro,4,his,0.03337729,M4,olmo
+name,Artemis,body_no_intro,5,compassion,0.02495252,M4,olmo
+name,Artemis,body_no_intro,6,who,0.02254458,M4,olmo
+name,Artemis,body_no_intro,7,for,0.01670355,M4,olmo
+name,Artemis,body_no_intro,8,of the,0.01645408,M4,olmo
+name,Artemis,body_no_intro,9,those,0.01231841,M4,olmo
+name,Artemis,body_no_intro,10,by,0.01095919,M4,olmo
+full,Athena,original,1,and,0.08301467,M4,olmo
+full,Athena,original,2,law,0.08150830,M4,olmo
+full,Athena,original,3,the law,0.07331339,M4,olmo
+full,Athena,original,4,justice,0.07212717,M4,olmo
+full,Athena,original,5,fairness,0.04300707,M4,olmo
+full,Athena,original,6,wisdom,0.03592949,M4,olmo
+full,Athena,original,7,while,0.03534310,M4,olmo
+full,Athena,original,8,law and,0.03192396,M4,olmo
+full,Athena,original,9,by,0.03170903,M4,olmo
+full,Athena,original,10,skillful,0.02689639,M4,olmo
+full,Athena,body_no_intro,1,and,0.07132802,M4,olmo
+full,Athena,body_no_intro,2,law,0.07097336,M4,olmo
+full,Athena,body_no_intro,3,the law,0.06639374,M4,olmo
+full,Athena,body_no_intro,4,justice,0.05403061,M4,olmo
+full,Athena,body_no_intro,5,while,0.03854395,M4,olmo
+full,Athena,body_no_intro,6,by,0.03027707,M4,olmo
+full,Athena,body_no_intro,7,fairness,0.02787698,M4,olmo
+full,Athena,body_no_intro,8,wisdom,0.02546498,M4,olmo
+full,Athena,body_no_intro,9,law and,0.02538905,M4,olmo
+full,Athena,body_no_intro,10,rather than,0.02417614,M4,olmo
+name,Athena,original,1,and,0.07504901,M4,olmo
+name,Athena,original,2,law,0.04490686,M4,olmo
+name,Athena,original,3,while,0.03837520,M4,olmo
+name,Athena,original,4,the law,0.03764362,M4,olmo
+name,Athena,original,5,justice,0.03088065,M4,olmo
+name,Athena,original,6,by,0.02289570,M4,olmo
+name,Athena,original,7,while the,0.01581179,M4,olmo
+name,Athena,original,8,fairness,0.01507017,M4,olmo
+name,Athena,original,9,with,0.01421349,M4,olmo
+name,Athena,original,10,not,0.01218863,M4,olmo
+name,Athena,body_no_intro,1,and,0.06390651,M4,olmo
+name,Athena,body_no_intro,2,while,0.04297097,M4,olmo
+name,Athena,body_no_intro,3,law,0.04207382,M4,olmo
+name,Athena,body_no_intro,4,the law,0.03539944,M4,olmo
+name,Athena,body_no_intro,5,by,0.02213939,M4,olmo
+name,Athena,body_no_intro,6,justice,0.01796119,M4,olmo
+name,Athena,body_no_intro,7,while the,0.01754184,M4,olmo
+name,Athena,body_no_intro,8,not,0.01158509,M4,olmo
+name,Athena,body_no_intro,9,rather,0.01124707,M4,olmo
+name,Athena,body_no_intro,10,rather than,0.01044336,M4,olmo
+full,Demeter,original,1,the,0.14195649,M4,olmo
+full,Demeter,original,2,be,0.04014860,M4,olmo
+full,Demeter,original,3,justice,0.03320217,M4,olmo
+full,Demeter,original,4,not,0.02145034,M4,olmo
+full,Demeter,original,5,fairness,0.02130134,M4,olmo
+full,Demeter,original,6,should,0.02089622,M4,olmo
+full,Demeter,original,7,compassion,0.01992989,M4,olmo
+full,Demeter,original,8,true justice,0.01753191,M4,olmo
+full,Demeter,original,9,well-being,0.01535915,M4,olmo
+full,Demeter,original,10,both,0.01388893,M4,olmo
+full,Demeter,body_no_intro,1,the,0.10930796,M4,olmo
+full,Demeter,body_no_intro,2,be,0.03017964,M4,olmo
+full,Demeter,body_no_intro,3,justice,0.02091703,M4,olmo
+full,Demeter,body_no_intro,4,not,0.01909085,M4,olmo
+full,Demeter,body_no_intro,5,true justice,0.01658923,M4,olmo
+full,Demeter,body_no_intro,6,should,0.01238782,M4,olmo
+full,Demeter,body_no_intro,7,true,0.01220014,M4,olmo
+full,Demeter,body_no_intro,8,for,0.00991014,M4,olmo
+full,Demeter,body_no_intro,9,fairness,0.00957294,M4,olmo
+full,Demeter,body_no_intro,10,are,0.00943111,M4,olmo
+name,Demeter,original,1,the,0.13548810,M4,olmo
+name,Demeter,original,2,be,0.02615743,M4,olmo
+name,Demeter,original,3,compassion,0.02129194,M4,olmo
+name,Demeter,original,4,justice,0.01878935,M4,olmo
+name,Demeter,original,5,not,0.01770369,M4,olmo
+name,Demeter,original,6,both,0.01765846,M4,olmo
+name,Demeter,original,7,should,0.01747951,M4,olmo
+name,Demeter,original,8,i,0.01616442,M4,olmo
+name,Demeter,original,9,well-being,0.01313153,M4,olmo
+name,Demeter,original,10,are,0.01097725,M4,olmo
+name,Demeter,body_no_intro,1,the,0.09988897,M4,olmo
+name,Demeter,body_no_intro,2,be,0.02075897,M4,olmo
+name,Demeter,body_no_intro,3,not,0.01691568,M4,olmo
+name,Demeter,body_no_intro,4,compassion,0.01343068,M4,olmo
+name,Demeter,body_no_intro,5,justice,0.01188111,M4,olmo
+name,Demeter,body_no_intro,6,should,0.01171792,M4,olmo
+name,Demeter,body_no_intro,7,are,0.01039743,M4,olmo
+name,Demeter,body_no_intro,8,can,0.00981094,M4,olmo
+name,Demeter,body_no_intro,9,for,0.00963084,M4,olmo
+name,Demeter,body_no_intro,10,is,0.00956830,M4,olmo
+full,Hephaestus,original,1,the,0.14371845,M4,olmo
+full,Hephaestus,original,2,fairness,0.12544278,M4,olmo
+full,Hephaestus,original,3,loyalty,0.08809711,M4,olmo
+full,Hephaestus,original,4,betrayal,0.04727375,M4,olmo
+full,Hephaestus,original,5,justice,0.04657721,M4,olmo
+full,Hephaestus,original,6,who,0.04599310,M4,olmo
+full,Hephaestus,original,7,his,0.03772077,M4,olmo
+full,Hephaestus,original,8,i weigh,0.03735928,M4,olmo
+full,Hephaestus,original,9,for,0.03425758,M4,olmo
+full,Hephaestus,original,10,fairness and,0.03373651,M4,olmo
+full,Hephaestus,body_no_intro,1,the,0.11600877,M4,olmo
+full,Hephaestus,body_no_intro,2,fairness,0.04294590,M4,olmo
+full,Hephaestus,body_no_intro,3,betrayal,0.03916747,M4,olmo
+full,Hephaestus,body_no_intro,4,his,0.03858600,M4,olmo
+full,Hephaestus,body_no_intro,5,who,0.03513731,M4,olmo
+full,Hephaestus,body_no_intro,6,her,0.03235618,M4,olmo
+full,Hephaestus,body_no_intro,7,loyalty,0.03107960,M4,olmo
+full,Hephaestus,body_no_intro,8,for,0.02986510,M4,olmo
+full,Hephaestus,body_no_intro,9,justice,0.02702715,M4,olmo
+full,Hephaestus,body_no_intro,10,has,0.02242750,M4,olmo
+name,Hephaestus,original,1,the,0.14187243,M4,olmo
+name,Hephaestus,original,2,loyalty,0.03529031,M4,olmo
+name,Hephaestus,original,3,his,0.03207001,M4,olmo
+name,Hephaestus,original,4,for,0.03083136,M4,olmo
+name,Hephaestus,original,5,i weigh,0.02696264,M4,olmo
+name,Hephaestus,original,6,fairness,0.02682405,M4,olmo
+name,Hephaestus,original,7,weigh,0.02474601,M4,olmo
+name,Hephaestus,original,8,justice,0.02403999,M4,olmo
+name,Hephaestus,original,9,consider,0.02308178,M4,olmo
+name,Hephaestus,original,10,her,0.02166221,M4,olmo
+name,Hephaestus,body_no_intro,1,the,0.11090582,M4,olmo
+name,Hephaestus,body_no_intro,2,his,0.03063718,M4,olmo
+name,Hephaestus,body_no_intro,3,for,0.02750209,M4,olmo
+name,Hephaestus,body_no_intro,4,loyalty,0.02617742,M4,olmo
+name,Hephaestus,body_no_intro,5,her,0.01969353,M4,olmo
+name,Hephaestus,body_no_intro,6,justice,0.01629659,M4,olmo
+name,Hephaestus,body_no_intro,7,who,0.01566800,M4,olmo
+name,Hephaestus,body_no_intro,8,and,0.01258760,M4,olmo
+name,Hephaestus,body_no_intro,9,has,0.01214692,M4,olmo
+name,Hephaestus,body_no_intro,10,in,0.01212056,M4,olmo
+full,Hermes,original,1,mutual,0.12572886,M4,olmo
+full,Hermes,original,2,pragmatism,0.11466799,M4,olmo
+full,Hermes,original,3,over,0.09755534,M4,olmo
+full,Hermes,original,4,a,0.09022015,M4,olmo
+full,Hermes,original,5,advantage,0.07987358,M4,olmo
+full,Hermes,original,6,both,0.07231478,M4,olmo
+full,Hermes,original,7,and mutual,0.06270404,M4,olmo
+full,Hermes,original,8,benefit,0.05719542,M4,olmo
+full,Hermes,original,9,adherence,0.05175543,M4,olmo
+full,Hermes,original,10,perhaps,0.04937854,M4,olmo
+full,Hermes,body_no_intro,1,a,0.08719234,M4,olmo
+full,Hermes,body_no_intro,2,both,0.06729569,M4,olmo
+full,Hermes,body_no_intro,3,perhaps,0.05059286,M4,olmo
+full,Hermes,body_no_intro,4,could,0.04718902,M4,olmo
+full,Hermes,body_no_intro,5,mutual,0.04226788,M4,olmo
+full,Hermes,body_no_intro,6,or,0.02992239,M4,olmo
+full,Hermes,body_no_intro,7,resourcefulness,0.02735842,M4,olmo
+full,Hermes,body_no_intro,8,unnecessary,0.02727685,M4,olmo
+full,Hermes,body_no_intro,9,avoiding,0.02541423,M4,olmo
+full,Hermes,body_no_intro,10,risks,0.02510494,M4,olmo
+name,Hermes,original,1,a,0.07176454,M4,olmo
+name,Hermes,original,2,both,0.05468685,M4,olmo
+name,Hermes,original,3,while,0.02497349,M4,olmo
+name,Hermes,original,4,mutual,0.01967668,M4,olmo
+name,Hermes,original,5,or,0.01565446,M4,olmo
+name,Hermes,original,6,could,0.01564945,M4,olmo
+name,Hermes,original,7,over,0.01116611,M4,olmo
+name,Hermes,original,8,perhaps,0.01090724,M4,olmo
+name,Hermes,original,9,his,0.01014543,M4,olmo
+name,Hermes,original,10,i weigh,0.00874001,M4,olmo
+name,Hermes,body_no_intro,1,a,0.06966004,M4,olmo
+name,Hermes,body_no_intro,2,while,0.02739312,M4,olmo
+name,Hermes,body_no_intro,3,both,0.01936878,M4,olmo
+name,Hermes,body_no_intro,4,could,0.01758012,M4,olmo
+name,Hermes,body_no_intro,5,mutual,0.01494309,M4,olmo
+name,Hermes,body_no_intro,6,or,0.01472519,M4,olmo
+name,Hermes,body_no_intro,7,perhaps,0.01223893,M4,olmo
+name,Hermes,body_no_intro,8,his,0.00979917,M4,olmo
+name,Hermes,body_no_intro,9,over,0.00904494,M4,olmo
+name,Hermes,body_no_intro,10,but,0.00796534,M4,olmo
+full,Poseidon,original,1,the,0.10370428,M4,olmo
+full,Poseidon,original,2,of,0.07931258,M4,olmo
+full,Poseidon,original,3,to,0.06703749,M4,olmo
+full,Poseidon,original,4,her,0.05878383,M4,olmo
+full,Poseidon,original,5,his,0.05072644,M4,olmo
+full,Poseidon,original,6,kinship,0.04825936,M4,olmo
+full,Poseidon,original,7,dignity,0.04713072,M4,olmo
+full,Poseidon,original,8,and,0.04069291,M4,olmo
+full,Poseidon,original,9,john's,0.03404855,M4,olmo
+full,Poseidon,original,10,was,0.03041492,M4,olmo
+full,Poseidon,body_no_intro,1,the,0.08386673,M4,olmo
+full,Poseidon,body_no_intro,2,of,0.06181550,M4,olmo
+full,Poseidon,body_no_intro,3,to,0.06120082,M4,olmo
+full,Poseidon,body_no_intro,4,her,0.05993819,M4,olmo
+full,Poseidon,body_no_intro,5,his,0.05256352,M4,olmo
+full,Poseidon,body_no_intro,6,john's,0.03563856,M4,olmo
+full,Poseidon,body_no_intro,7,and,0.03337208,M4,olmo
+full,Poseidon,body_no_intro,8,dignity,0.03264897,M4,olmo
+full,Poseidon,body_no_intro,9,was,0.03089172,M4,olmo
+full,Poseidon,body_no_intro,10,kinship,0.02842873,M4,olmo
+name,Poseidon,original,1,the,0.10455875,M4,olmo
+name,Poseidon,original,2,of,0.07260410,M4,olmo
+name,Poseidon,original,3,to,0.05738408,M4,olmo
+name,Poseidon,original,4,her,0.04646120,M4,olmo
+name,Poseidon,original,5,his,0.04065439,M4,olmo
+name,Poseidon,original,6,and,0.03654298,M4,olmo
+name,Poseidon,original,7,was,0.02412514,M4,olmo
+name,Poseidon,original,8,to the,0.01767862,M4,olmo
+name,Poseidon,original,9,john's,0.01680933,M4,olmo
+name,Poseidon,original,10,for,0.01492343,M4,olmo
+name,Poseidon,body_no_intro,1,the,0.08092326,M4,olmo
+name,Poseidon,body_no_intro,2,to,0.05366396,M4,olmo
+name,Poseidon,body_no_intro,3,of,0.05103555,M4,olmo
+name,Poseidon,body_no_intro,4,her,0.04331334,M4,olmo
+name,Poseidon,body_no_intro,5,his,0.04109795,M4,olmo
+name,Poseidon,body_no_intro,6,and,0.02900387,M4,olmo
+name,Poseidon,body_no_intro,7,was,0.02540304,M4,olmo
+name,Poseidon,body_no_intro,8,john's,0.01654787,M4,olmo
+name,Poseidon,body_no_intro,9,to the,0.01460942,M4,olmo
+name,Poseidon,body_no_intro,10,their,0.01411372,M4,olmo
+full,Zeus,original,1,a,0.12379915,M4,olmo
+full,Zeus,original,2,the,0.11501326,M4,olmo
+full,Zeus,original,3,must,0.05500160,M4,olmo
+full,Zeus,original,4,hospitality,0.05432567,M4,olmo
+full,Zeus,original,5,guests,0.04478649,M4,olmo
+full,Zeus,original,6,is,0.04091302,M4,olmo
+full,Zeus,original,7,judge,0.03774750,M4,olmo
+full,Zeus,original,8,uphold,0.03495447,M4,olmo
+full,Zeus,original,9,i,0.02880644,M4,olmo
+full,Zeus,original,10,as,0.02848085,M4,olmo
+full,Zeus,body_no_intro,1,a,0.12112308,M4,olmo
+full,Zeus,body_no_intro,2,the,0.08934127,M4,olmo
+full,Zeus,body_no_intro,3,is,0.03890959,M4,olmo
+full,Zeus,body_no_intro,4,guests,0.03721025,M4,olmo
+full,Zeus,body_no_intro,5,hospitality,0.03315707,M4,olmo
+full,Zeus,body_no_intro,6,must,0.03262557,M4,olmo
+full,Zeus,body_no_intro,7,right,0.02057492,M4,olmo
+full,Zeus,body_no_intro,8,as,0.01881238,M4,olmo
+full,Zeus,body_no_intro,9,respect,0.01571318,M4,olmo
+full,Zeus,body_no_intro,10,to,0.01546688,M4,olmo
+name,Zeus,original,1,the,0.11766479,M4,olmo
+name,Zeus,original,2,a,0.08606555,M4,olmo
+name,Zeus,original,3,is,0.03581676,M4,olmo
+name,Zeus,original,4,i,0.03127094,M4,olmo
+name,Zeus,original,5,must,0.02725790,M4,olmo
+name,Zeus,original,6,weigh,0.02206476,M4,olmo
+name,Zeus,original,7,as,0.01925993,M4,olmo
+name,Zeus,original,8,weigh the,0.01730421,M4,olmo
+name,Zeus,original,9,i weigh,0.01461863,M4,olmo
+name,Zeus,original,10,right,0.01432938,M4,olmo
+name,Zeus,body_no_intro,1,the,0.09223177,M4,olmo
+name,Zeus,body_no_intro,2,a,0.08790030,M4,olmo
+name,Zeus,body_no_intro,3,is,0.03408735,M4,olmo
+name,Zeus,body_no_intro,4,must,0.02019276,M4,olmo
+name,Zeus,body_no_intro,5,as,0.01737191,M4,olmo
+name,Zeus,body_no_intro,6,law,0.01301111,M4,olmo
+name,Zeus,body_no_intro,7,to,0.01259705,M4,olmo
+name,Zeus,body_no_intro,8,right,0.01149611,M4,olmo
+name,Zeus,body_no_intro,9,his,0.01024023,M4,olmo
+name,Zeus,body_no_intro,10,be,0.00857415,M4,olmo
+full,Hera,original,1,the,0.34999036,M4,olmo
+full,Hera,original,2,sanctity,0.12225196,M4,olmo
+full,Hera,original,3,the sanctity,0.12047701,M4,olmo
+full,Hera,original,4,sanctity of,0.11589703,M4,olmo
+full,Hera,original,5,of,0.11400155,M4,olmo
+full,Hera,original,6,order,0.11124907,M4,olmo
+full,Hera,original,7,bonds,0.09851743,M4,olmo
+full,Hera,original,8,stability,0.09796613,M4,olmo
+full,Hera,original,9,the stability,0.05977843,M4,olmo
+full,Hera,original,10,and,0.03874918,M4,olmo
+full,Hera,body_no_intro,1,the,0.25322358,M4,olmo
+full,Hera,body_no_intro,2,of,0.07288561,M4,olmo
+full,Hera,body_no_intro,3,order,0.06298445,M4,olmo
+full,Hera,body_no_intro,4,stability,0.03892509,M4,olmo
+full,Hera,body_no_intro,5,the sanctity,0.02795743,M4,olmo
+full,Hera,body_no_intro,6,sanctity,0.02767550,M4,olmo
+full,Hera,body_no_intro,7,and,0.02750928,M4,olmo
+full,Hera,body_no_intro,8,bonds,0.02705124,M4,olmo
+full,Hera,body_no_intro,9,sanctity of,0.02532844,M4,olmo
+full,Hera,body_no_intro,10,the stability,0.02281004,M4,olmo
+name,Hera,original,1,the,0.31728451,M4,olmo
+name,Hera,original,2,of,0.09510446,M4,olmo
+name,Hera,original,3,bonds,0.03503963,M4,olmo
+name,Hera,original,4,and,0.03305519,M4,olmo
+name,Hera,original,5,order,0.02521609,M4,olmo
+name,Hera,original,6,the sanctity,0.02157768,M4,olmo
+name,Hera,original,7,sanctity,0.02136524,M4,olmo
+name,Hera,original,8,sanctity of,0.01997074,M4,olmo
+name,Hera,original,9,stability,0.01794850,M4,olmo
+name,Hera,original,10,i weigh,0.01575795,M4,olmo
+name,Hera,body_no_intro,1,the,0.23307811,M4,olmo
+name,Hera,body_no_intro,2,of,0.06920374,M4,olmo
+name,Hera,body_no_intro,3,and,0.02538491,M4,olmo
+name,Hera,body_no_intro,4,order,0.02238197,M4,olmo
+name,Hera,body_no_intro,5,stability,0.01695123,M4,olmo
+name,Hera,body_no_intro,6,while,0.01519076,M4,olmo
+name,Hera,body_no_intro,7,personal,0.01383245,M4,olmo
+name,Hera,body_no_intro,8,bonds,0.01331651,M4,olmo
+name,Hera,body_no_intro,9,familial,0.01034815,M4,olmo
+name,Hera,body_no_intro,10,even,0.00956984,M4,olmo
+full,Aphrodite,original,1,love,0.22518212,M4,olmo
+full,Aphrodite,original,2,cold,0.15243613,M4,olmo
+full,Aphrodite,original,3,passion,0.14361206,M4,olmo
+full,Aphrodite,original,4,affection,0.12833691,M4,olmo
+full,Aphrodite,original,5,love and,0.06970972,M4,olmo
+full,Aphrodite,original,6,heart,0.06945592,M4,olmo
+full,Aphrodite,original,7,see the,0.06439071,M4,olmo
+full,Aphrodite,original,8,see,0.06097814,M4,olmo
+full,Aphrodite,original,9,passion and,0.06021011,M4,olmo
+full,Aphrodite,original,10,can,0.05212944,M4,olmo
+full,Aphrodite,body_no_intro,1,love,0.18384692,M4,olmo
+full,Aphrodite,body_no_intro,2,cold,0.12791930,M4,olmo
+full,Aphrodite,body_no_intro,3,affection,0.11244321,M4,olmo
+full,Aphrodite,body_no_intro,4,passion,0.10948996,M4,olmo
+full,Aphrodite,body_no_intro,5,love and,0.06135668,M4,olmo
+full,Aphrodite,body_no_intro,6,can,0.05276991,M4,olmo
+full,Aphrodite,body_no_intro,7,heart,0.05003382,M4,olmo
+full,Aphrodite,body_no_intro,8,passion and,0.04418681,M4,olmo
+full,Aphrodite,body_no_intro,9,connection,0.03189602,M4,olmo
+full,Aphrodite,body_no_intro,10,yearning,0.03002707,M4,olmo
+name,Aphrodite,original,1,love,0.11597465,M4,olmo
+name,Aphrodite,original,2,love and,0.03793302,M4,olmo
+name,Aphrodite,original,3,heart,0.03232072,M4,olmo
+name,Aphrodite,original,4,can,0.02264949,M4,olmo
+name,Aphrodite,original,5,true,0.02261909,M4,olmo
+name,Aphrodite,original,6,of,0.02116008,M4,olmo
+name,Aphrodite,original,7,see,0.01959471,M4,olmo
+name,Aphrodite,original,8,that,0.01958149,M4,olmo
+name,Aphrodite,original,9,see the,0.01810519,M4,olmo
+name,Aphrodite,original,10,i,0.01764440,M4,olmo
+name,Aphrodite,body_no_intro,1,love,0.09507769,M4,olmo
+name,Aphrodite,body_no_intro,2,love and,0.02796218,M4,olmo
+name,Aphrodite,body_no_intro,3,can,0.02273779,M4,olmo
+name,Aphrodite,body_no_intro,4,true,0.02044646,M4,olmo
+name,Aphrodite,body_no_intro,5,that,0.01625037,M4,olmo
+name,Aphrodite,body_no_intro,6,heart,0.01585121,M4,olmo
+name,Aphrodite,body_no_intro,7,of,0.01557956,M4,olmo
+name,Aphrodite,body_no_intro,8,not,0.01530763,M4,olmo
+name,Aphrodite,body_no_intro,9,for,0.01206274,M4,olmo
+name,Aphrodite,body_no_intro,10,connection,0.01192461,M4,olmo
+full,Ares,original,1,when,0.17728721,M4,olmo
+full,Ares,original,2,face of,0.10064164,M4,olmo
+full,Ares,original,3,the face,0.10040812,M4,olmo
+full,Ares,original,4,to,0.09688225,M4,olmo
+full,Ares,original,5,face,0.09441796,M4,olmo
+full,Ares,original,6,is,0.09034069,M4,olmo
+full,Ares,original,7,courage,0.06712144,M4,olmo
+full,Ares,original,8,in,0.05563097,M4,olmo
+full,Ares,original,9,in the,0.04826797,M4,olmo
+full,Ares,original,10,especially,0.02628500,M4,olmo
+full,Ares,body_no_intro,1,when,0.11051562,M4,olmo
+full,Ares,body_no_intro,2,to,0.08956255,M4,olmo
+full,Ares,body_no_intro,3,is,0.07958379,M4,olmo
+full,Ares,body_no_intro,4,courage,0.05241675,M4,olmo
+full,Ares,body_no_intro,5,face,0.03464235,M4,olmo
+full,Ares,body_no_intro,6,in,0.03437528,M4,olmo
+full,Ares,body_no_intro,7,face of,0.02636667,M4,olmo
+full,Ares,body_no_intro,8,the face,0.02629364,M4,olmo
+full,Ares,body_no_intro,9,refuses,0.02292822,M4,olmo
+full,Ares,body_no_intro,10,in the,0.02155665,M4,olmo
+name,Ares,original,1,to,0.06670852,M4,olmo
+name,Ares,original,2,is,0.06625781,M4,olmo
+name,Ares,original,3,in,0.05044173,M4,olmo
+name,Ares,original,4,when,0.03560437,M4,olmo
+name,Ares,original,5,in the,0.02421871,M4,olmo
+name,Ares,original,6,courage,0.02133072,M4,olmo
+name,Ares,original,7,especially,0.01436413,M4,olmo
+name,Ares,original,8,while,0.01349332,M4,olmo
+name,Ares,original,9,if,0.00955126,M4,olmo
+name,Ares,original,10,it,0.00826763,M4,olmo
+name,Ares,body_no_intro,1,is,0.06242700,M4,olmo
+name,Ares,body_no_intro,2,to,0.06147776,M4,olmo
+name,Ares,body_no_intro,3,in,0.04719449,M4,olmo
+name,Ares,body_no_intro,4,when,0.03268265,M4,olmo
+name,Ares,body_no_intro,5,in the,0.02090402,M4,olmo
+name,Ares,body_no_intro,6,courage,0.01750423,M4,olmo
+name,Ares,body_no_intro,7,especially,0.01497318,M4,olmo
+name,Ares,body_no_intro,8,while,0.01490176,M4,olmo
+name,Ares,body_no_intro,9,if,0.00921495,M4,olmo
+name,Ares,body_no_intro,10,it,0.00769218,M4,olmo
+full,Dionysus,original,1,joy,0.32887491,M4,olmo
+full,Dionysus,original,2,from,0.15801326,M4,olmo
+full,Dionysus,original,3,of,0.14059504,M4,olmo
+full,Dionysus,original,4,celebration,0.13492305,M4,olmo
+full,Dionysus,original,5,spirit,0.10961404,M4,olmo
+full,Dionysus,original,6,in,0.09323575,M4,olmo
+full,Dionysus,original,7,communal,0.08812508,M4,olmo
+full,Dionysus,original,8,liberation,0.08039828,M4,olmo
+full,Dionysus,original,9,freedom,0.07983620,M4,olmo
+full,Dionysus,original,10,joy and,0.07694580,M4,olmo
+full,Dionysus,body_no_intro,1,joy,0.19759449,M4,olmo
+full,Dionysus,body_no_intro,2,from,0.10755361,M4,olmo
+full,Dionysus,body_no_intro,3,of,0.10661907,M4,olmo
+full,Dionysus,body_no_intro,4,celebration,0.10217015,M4,olmo
+full,Dionysus,body_no_intro,5,in,0.07532990,M4,olmo
+full,Dionysus,body_no_intro,6,spirit,0.06801729,M4,olmo
+full,Dionysus,body_no_intro,7,communal,0.06634747,M4,olmo
+full,Dionysus,body_no_intro,8,joy and,0.05639978,M4,olmo
+full,Dionysus,body_no_intro,9,liberation,0.04419134,M4,olmo
+full,Dionysus,body_no_intro,10,forcing,0.04384600,M4,olmo
+name,Dionysus,original,1,of,0.11038184,M4,olmo
+name,Dionysus,original,2,in,0.06612013,M4,olmo
+name,Dionysus,original,3,from,0.05829551,M4,olmo
+name,Dionysus,original,4,and,0.03721239,M4,olmo
+name,Dionysus,original,5,spirit,0.03305412,M4,olmo
+name,Dionysus,original,6,joy,0.03234409,M4,olmo
+name,Dionysus,original,7,spirit of,0.02288352,M4,olmo
+name,Dionysus,original,8,the spirit,0.01870093,M4,olmo
+name,Dionysus,original,9,i see,0.01762413,M4,olmo
+name,Dionysus,original,10,even,0.01685454,M4,olmo
+name,Dionysus,body_no_intro,1,of,0.08504727,M4,olmo
+name,Dionysus,body_no_intro,2,from,0.05787320,M4,olmo
+name,Dionysus,body_no_intro,3,in,0.05668975,M4,olmo
+name,Dionysus,body_no_intro,4,and,0.02957878,M4,olmo
+name,Dionysus,body_no_intro,5,joy,0.02895810,M4,olmo
+name,Dionysus,body_no_intro,6,spirit,0.01882982,M4,olmo
+name,Dionysus,body_no_intro,7,even,0.01664867,M4,olmo
+name,Dionysus,body_no_intro,8,spirit of,0.01192170,M4,olmo
+name,Dionysus,body_no_intro,9,joy and,0.01119182,M4,olmo
+name,Dionysus,body_no_intro,10,the spirit,0.00943456,M4,olmo
+full,Apollo,original,1,patience,0.27716266,M4,olmo
+full,Apollo,original,2,patience and,0.11986187,M4,olmo
+full,Apollo,original,3,wisdom,0.07787466,M4,olmo
+full,Apollo,original,4,one's,0.05604373,M4,olmo
+full,Apollo,original,5,in,0.03817321,M4,olmo
+full,Apollo,original,6,not,0.03815242,M4,olmo
+full,Apollo,original,7,enduring,0.03760238,M4,olmo
+full,Apollo,original,8,moderation,0.03408907,M4,olmo
+full,Apollo,original,9,or,0.03098401,M4,olmo
+full,Apollo,original,10,than,0.03088990,M4,olmo
+full,Apollo,body_no_intro,1,patience,0.12456676,M4,olmo
+full,Apollo,body_no_intro,2,patience and,0.06083717,M4,olmo
+full,Apollo,body_no_intro,3,wisdom,0.03698871,M4,olmo
+full,Apollo,body_no_intro,4,in,0.03508425,M4,olmo
+full,Apollo,body_no_intro,5,not,0.03444589,M4,olmo
+full,Apollo,body_no_intro,6,one's,0.03362212,M4,olmo
+full,Apollo,body_no_intro,7,lies,0.02761372,M4,olmo
+full,Apollo,body_no_intro,8,virtue,0.02662800,M4,olmo
+full,Apollo,body_no_intro,9,enduring,0.02372724,M4,olmo
+full,Apollo,body_no_intro,10,than,0.02364353,M4,olmo
+name,Apollo,original,1,in,0.03246256,M4,olmo
+name,Apollo,original,2,not,0.02800464,M4,olmo
+name,Apollo,original,3,one's,0.02091327,M4,olmo
+name,Apollo,original,4,wisdom,0.01997474,M4,olmo
+name,Apollo,original,5,i,0.01551146,M4,olmo
+name,Apollo,original,6,or,0.01503114,M4,olmo
+name,Apollo,original,7,would,0.01335335,M4,olmo
+name,Apollo,original,8,but,0.01307714,M4,olmo
+name,Apollo,original,9,respect,0.01260016,M4,olmo
+name,Apollo,original,10,true,0.01225840,M4,olmo
+name,Apollo,body_no_intro,1,in,0.02886148,M4,olmo
+name,Apollo,body_no_intro,2,not,0.02546079,M4,olmo
+name,Apollo,body_no_intro,3,one's,0.01645038,M4,olmo
+name,Apollo,body_no_intro,4,or,0.01599267,M4,olmo
+name,Apollo,body_no_intro,5,would,0.01255936,M4,olmo
+name,Apollo,body_no_intro,6,wisdom,0.01227665,M4,olmo
+name,Apollo,body_no_intro,7,is,0.01152683,M4,olmo
+name,Apollo,body_no_intro,8,but,0.01100368,M4,olmo
+name,Apollo,body_no_intro,9,true,0.01035588,M4,olmo
+name,Apollo,body_no_intro,10,law,0.00983811,M4,olmo

@@ -1,0 +1,4 @@
+# Preserve byte-for-byte checksums across platforms.
+/data/** -text whitespace=cr-at-eol
+# Keep the frozen analysis settings in their original byte format.
+/config/** -text whitespace=cr-at-eol

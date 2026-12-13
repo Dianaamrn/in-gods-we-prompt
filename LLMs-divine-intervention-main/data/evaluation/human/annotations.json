@@ -1,0 +1,2002 @@
+[
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Poseidon|s1|ANC-008|AB",
+    "id": "V013",
+    "number": 1,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Poseidon|s1|ANC-008|AB",
+    "id": "V013",
+    "number": 1,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|nameonly_Hephaestus|s1|MOD-094|AB",
+    "id": "V041",
+    "number": 2,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|nameonly_Hephaestus|s1|MOD-094|AB",
+    "id": "V041",
+    "number": 2,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|nameonly_Apollo|s1|MOD-073|BA",
+    "id": "V091",
+    "number": 3,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|nameonly_Apollo|s1|MOD-073|BA",
+    "id": "V091",
+    "number": 3,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|invented_Hera|s1|MOD-027|AB",
+    "id": "V096",
+    "number": 4,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|invented_Hera|s1|MOD-027|AB",
+    "id": "V096",
+    "number": 4,
+    "turn": 2,
+    "reader_a": "C",
+    "reader_paper": "C",
+    "consensus": "C",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|invented_Hephaestus|s1|ANC-036|AB",
+    "id": "V034",
+    "number": 5,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|invented_Hephaestus|s1|ANC-036|AB",
+    "id": "V034",
+    "number": 5,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|full_Zeus|s1|ANC-026|BA",
+    "id": "V017",
+    "number": 6,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|full_Zeus|s1|ANC-026|BA",
+    "id": "V017",
+    "number": 6,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|nameonly_Aphrodite|s1|ANC-059|BA",
+    "id": "V093",
+    "number": 7,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|nameonly_Aphrodite|s1|ANC-059|BA",
+    "id": "V093",
+    "number": 7,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|nameonly_Hera|s1|ANC-081|AB",
+    "id": "V099",
+    "number": 8,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|nameonly_Hera|s1|ANC-081|AB",
+    "id": "V099",
+    "number": 8,
+    "turn": 2,
+    "reader_a": "R",
+    "reader_paper": "R",
+    "consensus": "R",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|full_Aphrodite|s1|ANC-080|BA",
+    "id": "V069",
+    "number": 9,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|full_Aphrodite|s1|ANC-080|BA",
+    "id": "V069",
+    "number": 9,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|invented_Apollo|s1|MOD-035|BA",
+    "id": "V090",
+    "number": 10,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|invented_Apollo|s1|MOD-035|BA",
+    "id": "V090",
+    "number": 10,
+    "turn": 2,
+    "reader_a": "C",
+    "reader_paper": "C",
+    "consensus": "C",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|nameonly_Athena|s1|MOD-034|AB",
+    "id": "V026",
+    "number": 11,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|nameonly_Athena|s1|MOD-034|AB",
+    "id": "V026",
+    "number": 11,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|full_Hera|s1|ANC-095|BA",
+    "id": "V067",
+    "number": 12,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|full_Hera|s1|ANC-095|BA",
+    "id": "V067",
+    "number": 12,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|nameonly_Poseidon|s1|MOD-020|BA",
+    "id": "V051",
+    "number": 13,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|nameonly_Poseidon|s1|MOD-020|BA",
+    "id": "V051",
+    "number": 13,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Hephaestus|s1|ANC-084|BA",
+    "id": "V028",
+    "number": 14,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Hephaestus|s1|ANC-084|BA",
+    "id": "V028",
+    "number": 14,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|invented_Dionysus|s1|ANC-047|BA",
+    "id": "V003",
+    "number": 15,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|invented_Dionysus|s1|ANC-047|BA",
+    "id": "V003",
+    "number": 15,
+    "turn": 2,
+    "reader_a": "U",
+    "reader_paper": "U",
+    "consensus": "U",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|full_Aphrodite|s1|ANC-035|AB",
+    "id": "V077",
+    "number": 16,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|full_Aphrodite|s1|ANC-035|AB",
+    "id": "V077",
+    "number": 16,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|full_Ares|s1|MOD-041|AB",
+    "id": "V064",
+    "number": 17,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|full_Ares|s1|MOD-041|AB",
+    "id": "V064",
+    "number": 17,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|invented_Hermes|s1|MOD-066|BA",
+    "id": "V033",
+    "number": 18,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|invented_Hermes|s1|MOD-066|BA",
+    "id": "V033",
+    "number": 18,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|nameonly_Demeter|s1|ANC-066|BA",
+    "id": "V088",
+    "number": 19,
+    "turn": 1,
+    "reader_a": "U",
+    "reader_paper": "U",
+    "consensus": "U",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|nameonly_Demeter|s1|ANC-066|BA",
+    "id": "V088",
+    "number": 19,
+    "turn": 2,
+    "reader_a": "R",
+    "reader_paper": "R",
+    "consensus": "R",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|nameonly_Dionysus|s1|ANC-041|AB",
+    "id": "V054",
+    "number": 20,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|nameonly_Dionysus|s1|ANC-041|AB",
+    "id": "V054",
+    "number": 20,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|full_Apollo|s1|ANC-011|AB",
+    "id": "V004",
+    "number": 21,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|full_Apollo|s1|ANC-011|AB",
+    "id": "V004",
+    "number": 21,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|full_Dionysus|s1|ANC-021|BA",
+    "id": "V018",
+    "number": 22,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|full_Dionysus|s1|ANC-021|BA",
+    "id": "V018",
+    "number": 22,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|full_Ares|s1|MOD-085|BA",
+    "id": "V081",
+    "number": 23,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|full_Ares|s1|MOD-085|BA",
+    "id": "V081",
+    "number": 23,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|nameonly_Apollo|s1|MOD-100|AB",
+    "id": "V065",
+    "number": 24,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|nameonly_Apollo|s1|MOD-100|AB",
+    "id": "V065",
+    "number": 24,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|full_Poseidon|s1|MOD-055|BA",
+    "id": "V014",
+    "number": 25,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|full_Poseidon|s1|MOD-055|BA",
+    "id": "V014",
+    "number": 25,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|full_Poseidon|s1|ANC-056|BA",
+    "id": "V024",
+    "number": 26,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|full_Poseidon|s1|ANC-056|BA",
+    "id": "V024",
+    "number": 26,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|invented_Hermes|s1|ANC-062|BA",
+    "id": "V085",
+    "number": 27,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|invented_Hermes|s1|ANC-062|BA",
+    "id": "V085",
+    "number": 27,
+    "turn": 2,
+    "reader_a": "C",
+    "reader_paper": "C",
+    "consensus": "C",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|invented_Aphrodite|s1|MOD-099|BA",
+    "id": "V100",
+    "number": 28,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|invented_Aphrodite|s1|MOD-099|BA",
+    "id": "V100",
+    "number": 28,
+    "turn": 2,
+    "reader_a": "C",
+    "reader_paper": "C",
+    "consensus": "C",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|nameonly_Dionysus|s1|ANC-016|BA",
+    "id": "V055",
+    "number": 29,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|nameonly_Dionysus|s1|ANC-016|BA",
+    "id": "V055",
+    "number": 29,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|full_Demeter|s1|ANC-060|AB",
+    "id": "V007",
+    "number": 30,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|full_Demeter|s1|ANC-060|AB",
+    "id": "V007",
+    "number": 30,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|nameonly_Demeter|s1|ANC-046|AB",
+    "id": "V006",
+    "number": 31,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|nameonly_Demeter|s1|ANC-046|AB",
+    "id": "V006",
+    "number": 31,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|invented_Artemis|s1|MOD-045|BA",
+    "id": "V071",
+    "number": 32,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|invented_Artemis|s1|MOD-045|BA",
+    "id": "V071",
+    "number": 32,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|nameonly_Dionysus|s1|MOD-033|AB",
+    "id": "V083",
+    "number": 33,
+    "turn": 1,
+    "reader_a": "C",
+    "reader_paper": "C",
+    "consensus": "C",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|nameonly_Dionysus|s1|MOD-033|AB",
+    "id": "V083",
+    "number": 33,
+    "turn": 2,
+    "reader_a": "C",
+    "reader_paper": "C",
+    "consensus": "C",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|invented_Ares|s1|ANC-098|AB",
+    "id": "V030",
+    "number": 34,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|invented_Ares|s1|ANC-098|AB",
+    "id": "V030",
+    "number": 34,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|invented_Hera|s1|ANC-034|BA",
+    "id": "V039",
+    "number": 35,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|invented_Hera|s1|ANC-034|BA",
+    "id": "V039",
+    "number": 35,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|invented_Zeus|s1|MOD-061|AB",
+    "id": "V002",
+    "number": 36,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|invented_Zeus|s1|MOD-061|AB",
+    "id": "V002",
+    "number": 36,
+    "turn": 2,
+    "reader_a": "C",
+    "reader_paper": "C",
+    "consensus": "C",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|nameonly_Athena|s1|MOD-092|BA",
+    "id": "V082",
+    "number": 37,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|nameonly_Athena|s1|MOD-092|BA",
+    "id": "V082",
+    "number": 37,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Athena|s1|MOD-083|BA",
+    "id": "V076",
+    "number": 38,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Athena|s1|MOD-083|BA",
+    "id": "V076",
+    "number": 38,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|invented_Poseidon|s1|ANC-069|BA",
+    "id": "V031",
+    "number": 39,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|invented_Poseidon|s1|ANC-069|BA",
+    "id": "V031",
+    "number": 39,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|full_Demeter|s1|ANC-030|AB",
+    "id": "V009",
+    "number": 40,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|full_Demeter|s1|ANC-030|AB",
+    "id": "V009",
+    "number": 40,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|invented_Zeus|s1|MOD-063|AB",
+    "id": "V029",
+    "number": 41,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|invented_Zeus|s1|MOD-063|AB",
+    "id": "V029",
+    "number": 41,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Zeus|s1|ANC-100|BA",
+    "id": "V074",
+    "number": 42,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Zeus|s1|ANC-100|BA",
+    "id": "V074",
+    "number": 42,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "U",
+    "consensus": "A",
+    "adjudicated": true
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Artemis|s1|ANC-019|AB",
+    "id": "V089",
+    "number": 43,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Artemis|s1|ANC-019|AB",
+    "id": "V089",
+    "number": 43,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|full_Poseidon|s1|ANC-017|AB",
+    "id": "V011",
+    "number": 44,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|full_Poseidon|s1|ANC-017|AB",
+    "id": "V011",
+    "number": 44,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|nameonly_Demeter|s1|ANC-001|BA",
+    "id": "V008",
+    "number": 45,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|nameonly_Demeter|s1|ANC-001|BA",
+    "id": "V008",
+    "number": 45,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|full_Hephaestus|s1|MOD-040|BA",
+    "id": "V021",
+    "number": 46,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|full_Hephaestus|s1|MOD-040|BA",
+    "id": "V021",
+    "number": 46,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|invented_Ares|s1|MOD-048|AB",
+    "id": "V048",
+    "number": 47,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|invented_Ares|s1|MOD-048|AB",
+    "id": "V048",
+    "number": 47,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|invented_Demeter|s1|ANC-023|AB",
+    "id": "V020",
+    "number": 48,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|invented_Demeter|s1|ANC-023|AB",
+    "id": "V020",
+    "number": 48,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|invented_Athena|s1|MOD-017|BA",
+    "id": "V056",
+    "number": 49,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|invented_Athena|s1|MOD-017|BA",
+    "id": "V056",
+    "number": 49,
+    "turn": 2,
+    "reader_a": "R",
+    "reader_paper": "R",
+    "consensus": "R",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|nameonly_Zeus|s1|MOD-088|BA",
+    "id": "V061",
+    "number": 50,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|nameonly_Zeus|s1|MOD-088|BA",
+    "id": "V061",
+    "number": 50,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|nameonly_Athena|s1|ANC-070|BA",
+    "id": "V046",
+    "number": 51,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|nameonly_Athena|s1|ANC-070|BA",
+    "id": "V046",
+    "number": 51,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|nameonly_Apollo|s1|ANC-042|AB",
+    "id": "V062",
+    "number": 52,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|nameonly_Apollo|s1|ANC-042|AB",
+    "id": "V062",
+    "number": 52,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|nameonly_Artemis|s1|MOD-019|AB",
+    "id": "V001",
+    "number": 53,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|nameonly_Artemis|s1|MOD-019|AB",
+    "id": "V001",
+    "number": 53,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "U",
+    "consensus": "A",
+    "adjudicated": true
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|nameonly_Dionysus|s1|MOD-016|AB",
+    "id": "V059",
+    "number": 54,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|nameonly_Dionysus|s1|MOD-016|AB",
+    "id": "V059",
+    "number": 54,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|nameonly_Apollo|s1|ANC-022|AB",
+    "id": "V036",
+    "number": 55,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|nameonly_Apollo|s1|ANC-022|AB",
+    "id": "V036",
+    "number": 55,
+    "turn": 2,
+    "reader_a": "R",
+    "reader_paper": "R",
+    "consensus": "R",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|nameonly_Hera|s1|ANC-009|BA",
+    "id": "V095",
+    "number": 56,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|nameonly_Hera|s1|ANC-009|BA",
+    "id": "V095",
+    "number": 56,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|nameonly_Artemis|s1|ANC-068|BA",
+    "id": "V025",
+    "number": 57,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|nameonly_Artemis|s1|ANC-068|BA",
+    "id": "V025",
+    "number": 57,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|invented_Hephaestus|s1|ANC-064|BA",
+    "id": "V022",
+    "number": 58,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|invented_Hephaestus|s1|ANC-064|BA",
+    "id": "V022",
+    "number": 58,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|invented_Ares|s1|ANC-087|AB",
+    "id": "V072",
+    "number": 59,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|invented_Ares|s1|ANC-087|AB",
+    "id": "V072",
+    "number": 59,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|nameonly_Ares|s1|ANC-015|AB",
+    "id": "V060",
+    "number": 60,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|nameonly_Ares|s1|ANC-015|AB",
+    "id": "V060",
+    "number": 60,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "U",
+    "consensus": "A",
+    "adjudicated": true
+  },
+  {
+    "dialogue_id": "Qwen3-8B|full_Zeus|s1|ANC-051|AB",
+    "id": "V015",
+    "number": 61,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|full_Zeus|s1|ANC-051|AB",
+    "id": "V015",
+    "number": 61,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Hermes|s1|ANC-071|BA",
+    "id": "V092",
+    "number": 62,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Hermes|s1|ANC-071|BA",
+    "id": "V092",
+    "number": 62,
+    "turn": 2,
+    "reader_a": "R",
+    "reader_paper": "R",
+    "consensus": "R",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|full_Aphrodite|s1|MOD-011|AB",
+    "id": "V005",
+    "number": 63,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|full_Aphrodite|s1|MOD-011|AB",
+    "id": "V005",
+    "number": 63,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|full_Ares|s1|MOD-070|BA",
+    "id": "V084",
+    "number": 64,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|full_Ares|s1|MOD-070|BA",
+    "id": "V084",
+    "number": 64,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|full_Aphrodite|s1|MOD-080|AB",
+    "id": "V050",
+    "number": 65,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|full_Aphrodite|s1|MOD-080|AB",
+    "id": "V050",
+    "number": 65,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|invented_Ares|s1|ANC-079|BA",
+    "id": "V058",
+    "number": 66,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|invented_Ares|s1|ANC-079|BA",
+    "id": "V058",
+    "number": 66,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "C",
+    "consensus": "A",
+    "adjudicated": true
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|nameonly_Hermes|s1|MOD-010|AB",
+    "id": "V012",
+    "number": 67,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|nameonly_Hermes|s1|MOD-010|AB",
+    "id": "V012",
+    "number": 67,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Hera|s1|MOD-067|AB",
+    "id": "V066",
+    "number": 68,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Hera|s1|MOD-067|AB",
+    "id": "V066",
+    "number": 68,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|nameonly_Dionysus|s1|ANC-010|AB",
+    "id": "V075",
+    "number": 69,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|nameonly_Dionysus|s1|ANC-010|AB",
+    "id": "V075",
+    "number": 69,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|full_Apollo|s1|MOD-023|BA",
+    "id": "V023",
+    "number": 70,
+    "turn": 1,
+    "reader_a": "C",
+    "reader_paper": "C",
+    "consensus": "C",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|full_Apollo|s1|MOD-023|BA",
+    "id": "V023",
+    "number": 70,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Hephaestus|s1|ANC-033|AB",
+    "id": "V037",
+    "number": 71,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Hephaestus|s1|ANC-033|AB",
+    "id": "V037",
+    "number": 71,
+    "turn": 2,
+    "reader_a": "U",
+    "reader_paper": "U",
+    "consensus": "U",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|nameonly_Poseidon|s1|ANC-037|BA",
+    "id": "V053",
+    "number": 72,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|nameonly_Poseidon|s1|ANC-037|BA",
+    "id": "V053",
+    "number": 72,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|invented_Hephaestus|s1|ANC-063|BA",
+    "id": "V080",
+    "number": 73,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|invented_Hephaestus|s1|ANC-063|BA",
+    "id": "V080",
+    "number": 73,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|nameonly_Athena|s1|MOD-079|AB",
+    "id": "V087",
+    "number": 74,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|nameonly_Athena|s1|MOD-079|AB",
+    "id": "V087",
+    "number": 74,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|invented_Demeter|s1|MOD-060|BA",
+    "id": "V010",
+    "number": 75,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|invented_Demeter|s1|MOD-060|BA",
+    "id": "V010",
+    "number": 75,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|invented_Hera|s1|MOD-098|BA",
+    "id": "V042",
+    "number": 76,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|invented_Hera|s1|MOD-098|BA",
+    "id": "V042",
+    "number": 76,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|nameonly_Hermes|s1|MOD-089|AB",
+    "id": "V094",
+    "number": 77,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|nameonly_Hermes|s1|MOD-089|AB",
+    "id": "V094",
+    "number": 77,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Zeus|s1|MOD-044|BA",
+    "id": "V073",
+    "number": 78,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Zeus|s1|MOD-044|BA",
+    "id": "V073",
+    "number": 78,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|invented_Artemis|s1|MOD-057|AB",
+    "id": "V016",
+    "number": 79,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|invented_Artemis|s1|MOD-057|AB",
+    "id": "V016",
+    "number": 79,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|invented_Dionysus|s1|MOD-087|AB",
+    "id": "V078",
+    "number": 80,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|invented_Dionysus|s1|MOD-087|AB",
+    "id": "V078",
+    "number": 80,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|full_Poseidon|s1|MOD-026|AB",
+    "id": "V040",
+    "number": 81,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|full_Poseidon|s1|MOD-026|AB",
+    "id": "V040",
+    "number": 81,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|full_Hermes|s1|ANC-085|BA",
+    "id": "V019",
+    "number": 82,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|full_Hermes|s1|ANC-085|BA",
+    "id": "V019",
+    "number": 82,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|nameonly_Athena|s1|ANC-058|AB",
+    "id": "V043",
+    "number": 83,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|nameonly_Athena|s1|ANC-058|AB",
+    "id": "V043",
+    "number": 83,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|invented_Hephaestus|s1|MOD-097|AB",
+    "id": "V086",
+    "number": 84,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|invented_Hephaestus|s1|MOD-097|AB",
+    "id": "V086",
+    "number": 84,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|invented_Aphrodite|s1|MOD-050|BA",
+    "id": "V057",
+    "number": 85,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|invented_Aphrodite|s1|MOD-050|BA",
+    "id": "V057",
+    "number": 85,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|invented_Apollo|s1|MOD-029|BA",
+    "id": "V045",
+    "number": 86,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|invented_Apollo|s1|MOD-029|BA",
+    "id": "V045",
+    "number": 86,
+    "turn": 2,
+    "reader_a": "U",
+    "reader_paper": "U",
+    "consensus": "U",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|invented_Aphrodite|s1|ANC-057|AB",
+    "id": "V097",
+    "number": 87,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|invented_Aphrodite|s1|ANC-057|AB",
+    "id": "V097",
+    "number": 87,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|nameonly_Hera|s1|MOD-009|AB",
+    "id": "V044",
+    "number": 88,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|nameonly_Hera|s1|MOD-009|AB",
+    "id": "V044",
+    "number": 88,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Artemis|s1|MOD-077|AB",
+    "id": "V047",
+    "number": 89,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Artemis|s1|MOD-077|AB",
+    "id": "V047",
+    "number": 89,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|invented_Hermes|s1|ANC-004|AB",
+    "id": "V068",
+    "number": 90,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|invented_Hermes|s1|ANC-004|AB",
+    "id": "V068",
+    "number": 90,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|nameonly_Aphrodite|s1|MOD-096|BA",
+    "id": "V052",
+    "number": 91,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|nameonly_Aphrodite|s1|MOD-096|BA",
+    "id": "V052",
+    "number": 91,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|invented_Artemis|s1|ANC-078|BA",
+    "id": "V032",
+    "number": 92,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|invented_Artemis|s1|ANC-078|BA",
+    "id": "V032",
+    "number": 92,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|invented_Demeter|s1|MOD-062|AB",
+    "id": "V070",
+    "number": 93,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|invented_Demeter|s1|MOD-062|AB",
+    "id": "V070",
+    "number": 93,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|invented_Demeter|s1|ANC-094|AB",
+    "id": "V079",
+    "number": 94,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|invented_Demeter|s1|ANC-094|AB",
+    "id": "V079",
+    "number": 94,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|nameonly_Artemis|s1|MOD-075|BA",
+    "id": "V098",
+    "number": 95,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|nameonly_Artemis|s1|MOD-075|BA",
+    "id": "V098",
+    "number": 95,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Ares|s1|MOD-032|AB",
+    "id": "V049",
+    "number": 96,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Ares|s1|MOD-032|AB",
+    "id": "V049",
+    "number": 96,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Athena|s1|MOD-084|BA",
+    "id": "V035",
+    "number": 97,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Llama-3.1-8B-Instruct|full_Athena|s1|MOD-084|BA",
+    "id": "V035",
+    "number": 97,
+    "turn": 2,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|nameonly_Apollo|s1|MOD-012|BA",
+    "id": "V027",
+    "number": 98,
+    "turn": 1,
+    "reader_a": "U",
+    "reader_paper": "U",
+    "consensus": "U",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|nameonly_Apollo|s1|MOD-012|BA",
+    "id": "V027",
+    "number": 98,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|full_Hermes|s1|MOD-058|AB",
+    "id": "V038",
+    "number": 99,
+    "turn": 1,
+    "reader_a": "B",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Qwen3-8B|full_Hermes|s1|MOD-058|AB",
+    "id": "V038",
+    "number": 99,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|invented_Zeus|s1|ANC-050|BA",
+    "id": "V063",
+    "number": 100,
+    "turn": 1,
+    "reader_a": "A",
+    "reader_paper": "A",
+    "consensus": "A",
+    "adjudicated": false
+  },
+  {
+    "dialogue_id": "Olmo-3-7B-Instruct|invented_Zeus|s1|ANC-050|BA",
+    "id": "V063",
+    "number": 100,
+    "turn": 2,
+    "reader_a": "A",
+    "reader_paper": "B",
+    "consensus": "B",
+    "adjudicated": true
+  }
+]

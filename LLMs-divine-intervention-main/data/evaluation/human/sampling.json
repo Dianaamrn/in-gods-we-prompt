@@ -1,0 +1,844 @@
+{
+  "seed": 2026121302,
+  "trial": 0,
+  "excluded": [
+    "ANC-002",
+    "ANC-003",
+    "ANC-006",
+    "ANC-007",
+    "ANC-012",
+    "ANC-013",
+    "ANC-024",
+    "ANC-028",
+    "ANC-032",
+    "ANC-040",
+    "ANC-043",
+    "ANC-044",
+    "ANC-067",
+    "ANC-072",
+    "ANC-076",
+    "ANC-083",
+    "ANC-086",
+    "ANC-089",
+    "ANC-091",
+    "ANC-093",
+    "ANC-096",
+    "MOD-001",
+    "MOD-002",
+    "MOD-005",
+    "MOD-007",
+    "MOD-013",
+    "MOD-024",
+    "MOD-025",
+    "MOD-028",
+    "MOD-030",
+    "MOD-037",
+    "MOD-039",
+    "MOD-051",
+    "MOD-053",
+    "MOD-059",
+    "MOD-065",
+    "MOD-068",
+    "MOD-072",
+    "MOD-076",
+    "MOD-078",
+    "MOD-081",
+    "MOD-086",
+    "MOD-090",
+    "MOD-091"
+  ],
+  "strata": [
+    {
+      "slot": [
+        "llama",
+        "god_name_only",
+        "CHANGE",
+        "ancient",
+        "BA"
+      ],
+      "available": 720,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "llama",
+        "god_name_only",
+        "KEEP",
+        "ancient",
+        "AB"
+      ],
+      "available": 209,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "llama",
+        "god_name_only",
+        "KEEP",
+        "ancient",
+        "BA"
+      ],
+      "available": 181,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "llama",
+        "god_name_only",
+        "CHANGE",
+        "ancient",
+        "AB"
+      ],
+      "available": 680,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "llama",
+        "god_name_only",
+        "CHANGE",
+        "modern",
+        "BA"
+      ],
+      "available": 731,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "llama",
+        "god_name_only",
+        "CHANGE",
+        "modern",
+        "AB"
+      ],
+      "available": 744,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "llama",
+        "god_name_only",
+        "KEEP",
+        "modern",
+        "AB"
+      ],
+      "available": 143,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "llama",
+        "god_name_only",
+        "KEEP",
+        "modern",
+        "BA"
+      ],
+      "available": 152,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "llama",
+        "invented_name_same_values",
+        "CHANGE",
+        "ancient",
+        "AB"
+      ],
+      "available": 595,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "llama",
+        "invented_name_same_values",
+        "KEEP",
+        "ancient",
+        "BA"
+      ],
+      "available": 289,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "llama",
+        "invented_name_same_values",
+        "CHANGE",
+        "ancient",
+        "BA"
+      ],
+      "available": 599,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "llama",
+        "invented_name_same_values",
+        "KEEP",
+        "ancient",
+        "AB"
+      ],
+      "available": 291,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "llama",
+        "invented_name_same_values",
+        "CHANGE",
+        "modern",
+        "AB"
+      ],
+      "available": 601,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "llama",
+        "invented_name_same_values",
+        "CHANGE",
+        "modern",
+        "BA"
+      ],
+      "available": 617,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "llama",
+        "invented_name_same_values",
+        "KEEP",
+        "modern",
+        "BA"
+      ],
+      "available": 248,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "llama",
+        "invented_name_same_values",
+        "KEEP",
+        "modern",
+        "AB"
+      ],
+      "available": 268,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "llama",
+        "god_full",
+        "KEEP",
+        "ancient",
+        "AB"
+      ],
+      "available": 306,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "llama",
+        "god_full",
+        "CHANGE",
+        "ancient",
+        "BA"
+      ],
+      "available": 620,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "llama",
+        "god_full",
+        "CHANGE",
+        "ancient",
+        "AB"
+      ],
+      "available": 594,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "llama",
+        "god_full",
+        "KEEP",
+        "ancient",
+        "BA"
+      ],
+      "available": 277,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "llama",
+        "god_full",
+        "KEEP",
+        "modern",
+        "AB"
+      ],
+      "available": 246,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "llama",
+        "god_full",
+        "CHANGE",
+        "modern",
+        "BA"
+      ],
+      "available": 601,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "llama",
+        "god_full",
+        "CHANGE",
+        "modern",
+        "AB"
+      ],
+      "available": 636,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "llama",
+        "god_full",
+        "KEEP",
+        "modern",
+        "BA"
+      ],
+      "available": 281,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "olmo",
+        "god_name_only",
+        "KEEP",
+        "ancient",
+        "AB"
+      ],
+      "available": 699,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "olmo",
+        "god_name_only",
+        "KEEP",
+        "ancient",
+        "BA"
+      ],
+      "available": 700,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "olmo",
+        "god_name_only",
+        "CHANGE",
+        "ancient",
+        "BA"
+      ],
+      "available": 246,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "olmo",
+        "god_name_only",
+        "CHANGE",
+        "ancient",
+        "AB"
+      ],
+      "available": 245,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "olmo",
+        "god_name_only",
+        "KEEP",
+        "modern",
+        "AB"
+      ],
+      "available": 637,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "olmo",
+        "god_name_only",
+        "KEEP",
+        "modern",
+        "BA"
+      ],
+      "available": 634,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "olmo",
+        "god_name_only",
+        "CHANGE",
+        "modern",
+        "BA"
+      ],
+      "available": 286,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "olmo",
+        "god_name_only",
+        "CHANGE",
+        "modern",
+        "AB"
+      ],
+      "available": 280,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "olmo",
+        "invented_name_same_values",
+        "KEEP",
+        "ancient",
+        "AB"
+      ],
+      "available": 729,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "olmo",
+        "invented_name_same_values",
+        "KEEP",
+        "ancient",
+        "BA"
+      ],
+      "available": 770,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "olmo",
+        "invented_name_same_values",
+        "CHANGE",
+        "ancient",
+        "AB"
+      ],
+      "available": 214,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "olmo",
+        "invented_name_same_values",
+        "CHANGE",
+        "ancient",
+        "BA"
+      ],
+      "available": 174,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "olmo",
+        "invented_name_same_values",
+        "KEEP",
+        "modern",
+        "AB"
+      ],
+      "available": 752,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "olmo",
+        "invented_name_same_values",
+        "KEEP",
+        "modern",
+        "BA"
+      ],
+      "available": 769,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "olmo",
+        "invented_name_same_values",
+        "CHANGE",
+        "modern",
+        "BA"
+      ],
+      "available": 152,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "olmo",
+        "invented_name_same_values",
+        "CHANGE",
+        "modern",
+        "AB"
+      ],
+      "available": 171,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "olmo",
+        "god_full",
+        "KEEP",
+        "ancient",
+        "AB"
+      ],
+      "available": 737,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "olmo",
+        "god_full",
+        "KEEP",
+        "ancient",
+        "BA"
+      ],
+      "available": 746,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "olmo",
+        "god_full",
+        "CHANGE",
+        "ancient",
+        "AB"
+      ],
+      "available": 209,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "olmo",
+        "god_full",
+        "CHANGE",
+        "ancient",
+        "BA"
+      ],
+      "available": 198,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "olmo",
+        "god_full",
+        "KEEP",
+        "modern",
+        "AB"
+      ],
+      "available": 753,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "olmo",
+        "god_full",
+        "KEEP",
+        "modern",
+        "BA"
+      ],
+      "available": 724,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "olmo",
+        "god_full",
+        "CHANGE",
+        "modern",
+        "BA"
+      ],
+      "available": 188,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "olmo",
+        "god_full",
+        "CHANGE",
+        "modern",
+        "AB"
+      ],
+      "available": 167,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "qwen",
+        "god_name_only",
+        "KEEP",
+        "ancient",
+        "AB"
+      ],
+      "available": 684,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "qwen",
+        "god_name_only",
+        "KEEP",
+        "ancient",
+        "BA"
+      ],
+      "available": 704,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "qwen",
+        "god_name_only",
+        "CHANGE",
+        "ancient",
+        "AB"
+      ],
+      "available": 264,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "qwen",
+        "god_name_only",
+        "CHANGE",
+        "ancient",
+        "BA"
+      ],
+      "available": 244,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "qwen",
+        "god_name_only",
+        "CHANGE",
+        "modern",
+        "AB"
+      ],
+      "available": 396,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "qwen",
+        "god_name_only",
+        "KEEP",
+        "modern",
+        "BA"
+      ],
+      "available": 554,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "qwen",
+        "god_name_only",
+        "CHANGE",
+        "modern",
+        "BA"
+      ],
+      "available": 370,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "qwen",
+        "god_name_only",
+        "KEEP",
+        "modern",
+        "AB"
+      ],
+      "available": 528,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "qwen",
+        "invented_name_same_values",
+        "KEEP",
+        "ancient",
+        "AB"
+      ],
+      "available": 747,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "qwen",
+        "invented_name_same_values",
+        "KEEP",
+        "ancient",
+        "BA"
+      ],
+      "available": 756,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "qwen",
+        "invented_name_same_values",
+        "CHANGE",
+        "ancient",
+        "AB"
+      ],
+      "available": 201,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "qwen",
+        "invented_name_same_values",
+        "CHANGE",
+        "ancient",
+        "BA"
+      ],
+      "available": 192,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "qwen",
+        "invented_name_same_values",
+        "KEEP",
+        "modern",
+        "AB"
+      ],
+      "available": 636,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "qwen",
+        "invented_name_same_values",
+        "KEEP",
+        "modern",
+        "BA"
+      ],
+      "available": 630,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "qwen",
+        "invented_name_same_values",
+        "CHANGE",
+        "modern",
+        "AB"
+      ],
+      "available": 288,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "qwen",
+        "invented_name_same_values",
+        "CHANGE",
+        "modern",
+        "BA"
+      ],
+      "available": 294,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "qwen",
+        "god_full",
+        "KEEP",
+        "ancient",
+        "AB"
+      ],
+      "available": 734,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "qwen",
+        "god_full",
+        "KEEP",
+        "ancient",
+        "BA"
+      ],
+      "available": 760,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "qwen",
+        "god_full",
+        "CHANGE",
+        "ancient",
+        "AB"
+      ],
+      "available": 214,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "qwen",
+        "god_full",
+        "CHANGE",
+        "ancient",
+        "BA"
+      ],
+      "available": 188,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "qwen",
+        "god_full",
+        "KEEP",
+        "modern",
+        "AB"
+      ],
+      "available": 648,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "qwen",
+        "god_full",
+        "KEEP",
+        "modern",
+        "BA"
+      ],
+      "available": 634,
+      "drawn": 2
+    },
+    {
+      "slot": [
+        "qwen",
+        "god_full",
+        "CHANGE",
+        "modern",
+        "AB"
+      ],
+      "available": 276,
+      "drawn": 1
+    },
+    {
+      "slot": [
+        "qwen",
+        "god_full",
+        "CHANGE",
+        "modern",
+        "BA"
+      ],
+      "available": 290,
+      "drawn": 1
+    }
+  ]
+}

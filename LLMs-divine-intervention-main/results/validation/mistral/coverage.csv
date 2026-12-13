@@ -1,0 +1,4 @@
+model,attempts,missing_side,replies,missing_decision,complete,conflicting_side,conflicting_decision,low_mass1,low_mass2
+llama,24800,1029,23771,313,23458,6,0,0,0
+olmo,24800,81,24719,44,24675,10,6,0,3
+qwen,24800,2,24798,3,24795,0,0,0,0

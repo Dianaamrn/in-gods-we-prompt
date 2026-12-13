@@ -1,0 +1,5 @@
+rule,require_shared_winner,pairs,dilemmas,profile_pairs
+full_same,False,9938,197,66
+full_same,True,8336,197,66
+strict,False,4869,179,66
+strict,True,4708,154,66

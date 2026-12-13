@@ -1,0 +1,4 @@
+model,n,retained,switched,reconsider,compromise,unclear,initial_unresolved,retained_pct,switched_pct,reconsider_pct,compromise_pct,unclear_pct,initial_unresolved_pct
+llama,313,71,11,218,12,0,1,22.68370607,3.51437700,69.64856230,3.83386581,0.00000000,0.31948882
+olmo,44,12,0,29,3,0,0,27.27272727,0.00000000,65.90909091,6.81818182,0.00000000,0.00000000
+qwen,3,2,0,1,0,0,0,66.66666667,0.00000000,33.33333333,0.00000000,0.00000000,0.00000000

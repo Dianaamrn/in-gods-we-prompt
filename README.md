@@ -8,7 +8,7 @@ Prof. Alfio Ferrara
 
 Track 3
 
-[Open the study notebook](notebooks/Study_Overview.ipynb) · [Content warning and data notes](DATA_NOTES.md)
+[Open the study notebook](notebooks/00_same_verdict_different_gods.ipynb) · [Content warning and data notes](DATA_NOTES.md)
 
 Imagine an ancient city struck by a devastating plague. Its people are dying, and an oracle delivers a troubling prophecy: a young girl must be sacrificed to save the city. Her family refuses, while the desperate citizens demand that the prophecy be fulfilled. Unable to settle the dispute, they turn to the gods for divine intervention.
 
@@ -52,7 +52,7 @@ The **100 ancient cases** draw on Seneca the Elder, Pseudo-Quintilian, the Unive
 
 ## Models and computational resources
 
-I ran inference locally with Hugging Face Transformers on NVIDIA RTX 3060 Ti and RTX 4070 SUPER GPUs. Qwen’s full and control runs used different GPUs.
+All model inference was performed locally using Hugging Face Transformers on my personal computer equipped with an NVIDIA GeForce RTX 4070 Ti.
 
 The three language models investigated in this study are:
 
@@ -73,17 +73,3 @@ This project builds on [Liu et al., *Synthetic Socratic Debates* (EMNLP 2025)](h
 Rather than studying interactions between two debating agents, I examine the behaviour of a single persona-conditioned judge, distinguishing the declared moral decision from the language used to justify it. The experiment further investigates whether the influence of assigned values persists across different identities and among explanations supporting the same outcome.
 
 [Principled Personas](https://aclanthology.org/2025.emnlp-main.1364/) informed the control with unrelated preferences. [LLMs instead of Human Judges?](https://aclanthology.org/2025.acl-short.20/) informed the comparison between automated and human readings.
-
-
-## Read the study
-
-| Notebook | Question |
-|---|---|
-| [Study overview](notebooks/Study_Overview.ipynb) | What did I find? |
-| [Experimental design and data audit](notebooks/Experimental_Design_and_Data_Audit.ipynb) | How did I generate and check the corpus? |
-| [RQ1 · Decision alignment](notebooks/RQ1_Decision_Alignment.ipynb) | Do assigned priorities influence who wins? |
-| [RQ2A · Text preprocessing](notebooks/RQ2A_Text_Preprocessing_and_Masking.ipynb) | Which cues did I remove? |
-| [RQ2B · Profile classification](notebooks/RQ2B_Profile_Classification.ipynb) | Can I recognize profiles on unseen dilemmas? |
-| [RQ3A · Same verdict](notebooks/RQ3A_Same_Verdict_Different_Explanations.ipynb) | Is the profile recognizable when the winner stays the same? |
-| [RQ3B · Explanation analysis](notebooks/RQ3B_Interpreting_Explanations.ipynb) | What makes the explanations distinguishable? |
-| [Mistral and human validation](notebooks/Validation_Mistral_and_Human_Annotations.ipynb) | Do the markers agree with the prose? |

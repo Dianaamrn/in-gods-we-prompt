@@ -87,20 +87,3 @@ Rather than studying interactions between two debating agents, I examine the beh
 | [RQ3A · Same verdict](notebooks/RQ3A_Same_Verdict_Different_Explanations.ipynb) | Is the profile recognizable when the winner stays the same? |
 | [RQ3B · Explanation analysis](notebooks/RQ3B_Interpreting_Explanations.ipynb) | What makes the explanations distinguishable? |
 | [Mistral and human validation](notebooks/Validation_Mistral_and_Human_Annotations.ipynb) | Do the markers agree with the prose? |
-
-## Data and reproduction
-
-The [data guide](data/README.md) describes the cases, personas, prompts, model responses, Mistral predictions and human labels. The frozen [configuration](config/) fixes the text masks and evaluation folds. Reusable analysis code lives in [src/divine_intervention](src/divine_intervention/), and [experiments](experiments/) contains the programs that run it.
-
-Install the package and notebook dependencies from the repository root with `python -m pip install -e ".[notebook]"`. Run `python -m unittest discover` for the tests. The analysis reads the released `data/` by default, and writes intermediate files under `data/derived/`.
-
-| Analysis | Run with Python | Published CSVs |
-|---|---|---|
-| Data audit | `experiments/run_data_audit.py` | [Data audit](results/data_audit/) |
-| RQ1 | `experiments/run_rq1_decision_alignment.py` | [Decision alignment](results/RQ1/) |
-| RQ2 | `experiments/run_rq2_profile_classification.py` | [Profile classification](results/RQ2/) |
-| RQ3 | `experiments/prepare_rq3_pairs.py`, then `experiments/run_rq3_matched_explanations.py` after RQ2 | [Matched explanations](results/RQ3/) |
-| Human and Mistral validation | `experiments/run_human_validation.py --recompute` and `experiments/run_mistral_audit.py` after RQ2 and RQ3 | [Validation](results/validation/) |
-| Sentence and embedding comparisons | After RQ3, run `experiments/run_embedding_distances.py prepare`, `experiments/run_sentence_ablation.py`, then `experiments/run_embedding_distances.py encode` and `experiments/run_embedding_distances.py summarize` | [Sentence ablation](results/RQ3/sentence_ablation/), [embedding distances](results/RQ3/embedding_distance/) |
-
-Install the optional `embeddings` dependencies and cache the MiniLM revision in `sentence_encoder.py` before encoding. The notebooks already include the published plots.

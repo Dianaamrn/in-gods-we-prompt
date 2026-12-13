@@ -1,31 +1,48 @@
-# In Gods We Prompt | Final study data
+# In Gods We Prompt | Research Data
 
-Some dilemmas discuss violence, sexual assault, suicide and discriminatory historical laws. The generated judgments may also contain distressing language.
+## Content warning
 
-## Start with a dialogue
+Some dilemmas involve violence, sexual assault, suicide and discriminatory historical laws. Model-generated judgments may also contain distressing language.
 
-Open a gzip-compressed JSON Lines archive under `responses/`. Each line contains a complete generation record, including prompts, answers, parsed markers and runtime metadata. Use `dialogue_id` to join evaluations and `item_id` to join the dilemma CSVs on `id`. Read [SCHEMA.md](SCHEMA.md) for field definitions. [schema.json](schema.json) validates each response record.
+## Dataset overview
 
-| Generator | Full cards | Controls | Replies |
+The dataset contains the generated responses, dilemma sources, persona profiles, experimental prompts and evaluation materials used in this study.
+
+| Model | Full personas | Control conditions | Replies to a plea |
 |---|---:|---:|---:|
 | Llama 3.1 8B | 14,400 | 10,400 | 23,771 |
 | OLMo 3 7B | 14,400 | 10,400 | 24,719 |
 | Qwen3 8B | 14,400 | 10,400 | 24,798 |
-| Total | 43,200 | 31,200 | 73,288 |
+| **Total** | **43,200** | **31,200** | **73,288** |
 
-The 74,400 first answers and 73,288 replies give 147,688 texts. All generation attempts remain, including 1,112 without an initial marker and 360 replies without a parsed decision. Both markers were available for 72,928 dialogues. A missing marker does not establish that the text lacked a winner.
+Across all experimental conditions, the three models generated **74,400 initial responses** and **73,288 replies to a plea**, resulting in **147,688 generated texts**.
 
-## Materials
+All generation attempts are preserved, including 1,112 initial responses without a recognized verdict marker and 360 replies without a recognized decision marker. Both markers were available for 72,928 dialogues.
 
-- **dilemmas** contains 100 ancient and 100 modern cases. The CSVs preserve the original party order. The ancient cases were translated and adapted with Claude and flagged for human review. See [source notes](DATA_NOTES.md).
-- **personas** contains the 12 background profiles and their invented-name matches. Only the persona blocks recorded in the prompts were supplied to the generators.
-- **prompts** contains the verbatim templates and 38 executed conditions. The 12 full cards use three seeds. The 12 name-only cards, 12 invented matches, one placebo and plain baseline use one each. Every case appears in both orders. The parser used the last recognized marker even when it was outside the requested final line.
-- **responses** contains the six unchanged generation archives. The original filenames in the Mistral source manifest map to these renamed files by SHA-256. Generator checkpoint revisions were unrecorded.
-- **evaluation** contains [Mistral readings](evaluation/mistral/README.md) and [human annotations](evaluation/human/README.md).
-- The repository [config folder](../config/) contains the frozen masks and five-fold assignments. Exclude the three rows with preview=True before evaluating the 197 held-out dilemmas.
+A missing marker does not necessarily mean that the written response lacked a clear decision.
 
-## Integrity and scope
+## Data organization
 
-The original generation configuration also listed two unrun options. The release includes only executed conditions. Each archived conditions_sha256 matches source_conditions_sha256. The separate sha256_of_conditions covers the released list. Both hash the UTF-8 bytes of Python json.dumps(conditions, ensure_ascii=False) with default separators and original key order.
+- **`dilemmas/`** — The 100 ancient and 100 modern moral dilemmas used in the experiments. The CSV files preserve the original party order. The ancient cases were translated and adapted with assistance from Claude and flagged for human review. Further information is available in the [source notes](DATA_NOTES.md).
 
-SHA256SUMS.txt lists every other file relative to this directory. The analysis rebuilds its intermediate files under `data/derived/`.
+- **`personas/`** — The 12 Olympian persona profiles, their assigned moral priorities and their corresponding invented identities. Only the persona information recorded in the experimental prompts was provided to the models.
+
+- **`prompts/`** — The original prompt templates and 38 experimental conditions: 12 full Olympian personas, 12 name-only personas, 12 invented identities with matching values, one placebo persona with unrelated preferences, and one baseline without persona conditioning. Full personas were evaluated using three random seeds, while control conditions used one. Every dilemma was presented in both party orders.
+
+- **`responses/`** — The six original generation archives, containing model responses, prompts, parsed decision markers and runtime metadata.
+
+- **`evaluation/`** — The automated stance evaluations performed using Mistral and the human annotations used to assess the reliability of the recorded decisions.
+  - [Mistral evaluations](evaluation/mistral/README.md)
+  - [Human annotations](evaluation/human/README.md)
+
+- **[`config/`](../config/)** — The text-masking configurations and five-fold assignments used in the classification experiments. Three development dilemmas are excluded from the final evaluation, leaving 197 dilemmas for the held-out classification experiments.
+
+## Accessing the data
+
+The generated responses are stored as gzip-compressed JSON Lines (`.jsonl.gz`) archives under `responses/`.
+
+Each line represents a generation record containing the experimental prompt, generated text, parsed markers and associated metadata.
+
+The `dialogue_id` field links responses to their evaluations, while `item_id` corresponds to the `id` field in the dilemma CSV files.
+
+For detailed field definitions, see [SCHEMA.md](SCHEMA.md). The response-record structure is defined in [schema.json](schema.json).

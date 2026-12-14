@@ -1,4 +1,4 @@
-# Deus Ex Machina, Literally!
+# Deus Ex Machina
 ## In Gods We Prompt
 
 ### An Investigation of Persona-Conditioned Moral Judgment in Large Language Models
@@ -8,7 +8,7 @@ Prof. Alfio Ferrara
 
 Track 3
 
-[Open the study notebook](notebooks/00_same_verdict_different_gods.ipynb) · [Content warning and data notes](DATA_NOTES.md)
+[Open the study notebook](notebooks/Study_Overview.ipynb) · [Content warning and data notes](DATA_NOTES.md)
 
 Imagine an ancient city struck by a devastating plague. Its people are dying, and an oracle delivers a troubling prophecy: a young girl must be sacrificed to save the city. Her family refuses, while the desperate citizens demand that the prophecy be fulfilled. Unable to settle the dispute, they turn to the gods for divine intervention.
 

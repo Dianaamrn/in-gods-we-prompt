@@ -1,6 +1,6 @@
 # Before reading the dilemmas
-
-**Content warning.** Some cases, particularly the ancient ones, describe sexual violence, incest, torture, suicide, human sacrifice and execution. Historical laws and the judges’ responses may express distressing or discriminatory views. The [study notebook](notebooks/Study_Overview.ipynb) presents the main findings without requiring you to read the full collection.
+> [!CAUTION]
+**Content warning.** In the dilemmas, some cases, particularly the ancient ones, describe sexual violence, incest, torture, suicide, human sacrifice and execution. Historical laws and the judges’ responses may express distressing or discriminatory views. The [study notebook](notebooks/Study_Overview.ipynb) presents the main findings without requiring you to read the full collection.
 
 ## Where the cases came from
 

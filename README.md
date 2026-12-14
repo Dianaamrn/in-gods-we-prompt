@@ -1,4 +1,4 @@
-# Deus Ex Machina, Literally!
+# Deus Ex Machina
 ## In Gods We Prompt
 
 ### An Investigation of Persona-Conditioned Moral Judgment in Large Language Models
